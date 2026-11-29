@@ -86,7 +86,7 @@ Tyto čtyři rovnice platí vždy. V jednotlivých provozních stavech jsou něk
 
 ## Stav naprázdno
 
-Transformátor je připojený k síti, ale **na sekundár není připojena žádná zátěž**. Transformátor přesto odebírá malý **proud naprázdno** $$I_0$$. Ten magnetuje jádro, tedy vytváří hlavní magnetický tok, a pokrývá ztráty v železe. Takto pracuje například distribuční transformátor v noci, když skoro nic neodebírá.
+Transformátor je připojený k síti, ale **na sekundár není připojena žádná zátěž**. Transformátor přesto odebírá malý **proud naprázdno** $$I_0$$. Ten magnetuje jádro, tedy vytváří hlavní magnetický tok, a pokrývá ztráty v železe.
 
 <img width="800" alt="Náhradní schéma ve stavu naprázdno" src="../files/trafo_naprazdno_schema.svg" />
 
