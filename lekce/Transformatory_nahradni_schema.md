@@ -19,11 +19,6 @@ Náhradní schéma se kreslí pro **jednu fázi**.
 
 <img width="800" alt="Úplné náhradní schéma transformátoru (T-článek)" src="../files/trafo_nahradni_schema_T.svg" />
 
-Schéma má tvar písmene **T**, a proto se mu říká *T-článek*:
-
-- **podélná větev** (vodorovné prvky) představuje **vinutí**, prochází jí proud zátěže,
-- **příčná větev** (svislé prvky uprostřed) představuje **jádro**, prochází jí proud naprázdno $$\overline{I}_0$$.
-
 ## Co představují jednotlivé součástky
 
 | Součástka | Fyzikální jev | Co způsobuje |
