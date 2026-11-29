@@ -86,6 +86,8 @@ Tyto čtyři rovnice platí vždy. V jednotlivých provozních stavech jsou něk
 
 ## Stav naprázdno
 
+Transformátor je připojený k síti, ale **na sekundár není připojena žádná zátěž**. Transformátor přesto odebírá malý **proud naprázdno** $$I_0$$. Ten magnetuje jádro, tedy vytváří hlavní magnetický tok, a pokrývá ztráty v železe. Takto pracuje například distribuční transformátor v noci, když skoro nic neodebírá.
+
 <img width="800" alt="Náhradní schéma ve stavu naprázdno" src="../files/trafo_naprazdno_schema.svg" />
 
 Na primár je připojeno **jmenovité napětí** a sekundár je **rozpojený**.
@@ -132,9 +134,32 @@ Proud naprázdno je malý (0,5 až 10 % jmenovitého proudu), proto jsou malé i
 
 <img width="600" alt="Fázorový diagram naprázdno" src="../files/trafo_fazor_naprazdno.svg" />
 
+### Měření naprázdno
+
+**Jak se měří:**
+
+- Primár připojíme přes **regulovatelný zdroj** (např. regulační autotransformátor) a nastavíme **jmenovité napětí** $$U_{1n}$$.
+- Sekundár necháme **rozpojený**. Připojíme na něj jen voltmetr, který má velký odpor a téměř neodebírá proud.
+- Na primáru měříme **napětí** $$U_1$$, **proud** $$I_0$$ a **příkon** $$P_0$$ (wattmetrem). Na sekundáru měříme **napětí** $$U_{20}$$.
+- Často měříme pro několik napětí (např. od 0,5 do 1,1 $$U_{1n}$$) a sestrojíme **charakteristiky naprázdno** $$I_0 = f(U_1)$$ a $$P_0 = f(U_1)$$.
+
+**Co je výstupem měření:**
+
+| Výsledek | Výpočet | Poznámka |
+|---|---|---|
+| převod | $$p = \dfrac{U_1}{U_{20}}$$ | sekundárem neteče proud, takže nejsou úbytky |
+| proud naprázdno | $$i_0 = \dfrac{I_0}{I_{1n}} \cdot 100\ \%$$ | obvykle 0,5 až 10 % |
+| **ztráty v železe** | $$\Delta P_{Fe} \approx P_0$$ | ztráty ve vinutí $$R_1 I_0^2$$ jsou při malém proudu zanedbatelné |
+| účiník naprázdno | $$\cos\varphi_0 = \dfrac{P_0}{U_1 I_0}$$ | malý, proud je převážně magnetizační |
+| prvky příčné větve | $$R_{Fe} = \dfrac{U_1^2}{P_0}, \quad X_\mu = \dfrac{U_1}{I_0 \sin\varphi_0}$$ | používáme $$U_1 \approx U_i$$ |
+
+Ztráty v železe závisí na napětí a frekvenci, ne na zatížení. Proto je stačí změřit **jednou při jmenovitém napětí** a platí pro jakékoli zatížení.
+
 ---
 
 ## Stav nakrátko
+
+**Sekundární svorky jsou spojené vodičem s téměř nulovým odporem**, výstupní napětí je proto nulové. Proud vinutími omezují jen malé odpory a rozptylové reaktance obou vinutí. Proto stačí malé napětí na primáru, aby tekl velký proud.
 
 <img width="800" alt="Náhradní schéma ve stavu nakrátko" src="../files/trafo_nakratko_schema.svg" />
 
@@ -156,6 +181,51 @@ $$
 $$
 
 **2. Co zmizí:** příčnou větev můžeme vynechat. Zbudou jen podélné prvky obou vinutí, kterými teče stejný proud.
+
+### Napětí nakrátko
+
+**Napětí nakrátko** $$U_k$$ je napětí, které musíme přivést na primár při **sekundáru spojeném nakrátko**, aby vinutími tekl **jmenovitý proud**. Udává se v procentech jmenovitého napětí a je uvedeno na štítku transformátoru:
+
+$$
+\large u_k = \frac{U_k}{U_{1n}} \cdot 100\ \%
+$$
+
+Napětí nakrátko je vlastně **úbytek napětí na podélných prvcích** (R₁, X₁σ, R₂′, X₂σ′) při jmenovitém proudu. Říká tedy, jak „měkký“ nebo „tvrdý“ je transformátor:
+
+- **malé $$u_k$$** znamená malý úbytek napětí při zatížení (napětí se se zátěží málo mění), ale **velký zkratový proud**,
+- **velké $$u_k$$** znamená větší úbytek napětí, ale zkratový proud je omezený.
+
+Ustálený zkratový proud při plném napětí určíme přímo z $$u_k$$:
+
+$$
+\large I_{kz} = I_n \cdot \frac{100\ \%}{u_k}
+$$
+
+Příklad: distribuční transformátor s $$u_k = 4\ \%$$ má zkratový proud $$I_{kz} = 100/4 \cdot I_n = 25\, I_n$$.
+
+Typické hodnoty: malé transformátory do 1 kVA mají $$u_k$$ přibližně 5 až 15 %, distribuční transformátory 4 až 6 %, velké přenosové 10 až 15 %. Svařovací transformátory mají $$u_k$$ záměrně velké, aby zkrat elektrodou nebyl nebezpečný. Transformátory pro **paralelní chod** musí mít $$u_k$$ přibližně stejné.
+
+### Měření nakrátko
+
+**Jak se měří:**
+
+- Sekundár **spojíme nakrátko** silným vodičem (případně přes ampérmetr).
+- Primár připojíme přes **regulovatelný zdroj** a napětí zvyšujeme **pozvolna od nuly**. Při jmenovitém napětí by tekl zkratový proud a transformátor by se poškodil.
+- Napětí zvyšujeme, dokud primárem neteče **jmenovitý proud** $$I_{1n}$$.
+- Měříme **napětí** $$U_k$$, **proud** $$I_k$$ a **příkon** $$P_k$$ (wattmetrem). Měříme rychle, aby se vinutí nezahřálo, a zapíšeme **teplotu vinutí**.
+
+**Co je výstupem měření:**
+
+| Výsledek | Výpočet | Poznámka |
+|---|---|---|
+| **napětí nakrátko** | $$u_k = \dfrac{U_k}{U_{1n}} \cdot 100\ \%$$ | údaj na štítku |
+| **ztráty ve vinutí** při jmenovitém proudu | $$\Delta P_{Cu,n} \approx P_k$$ | napětí je malé, ztráty v železe jsou zanedbatelné |
+| účiník nakrátko | $$\cos\varphi_k = \dfrac{P_k}{U_k I_k}$$ | |
+| impedance nakrátko | $$Z_k = \dfrac{U_k}{I_k}$$ | |
+| odpor nakrátko | $$R_k = \dfrac{P_k}{I_k^2} = R_1 + R_2'$$ | |
+| reaktance nakrátko | $$X_k = \sqrt{Z_k^2 - R_k^2} = X_{1\sigma} + X_{2\sigma}'$$ | |
+
+Změřené ztráty ve vinutí přepočítáme na **provozní teplotu** (obvykle 75 °C), protože odpor mědi roste s teplotou. Podrobněji je to popsáno v kapitole o ztrátách.
 
 ---
 
