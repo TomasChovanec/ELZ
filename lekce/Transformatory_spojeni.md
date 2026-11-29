@@ -54,8 +54,6 @@ $$
 
 Na štítcích skutečných transformátorů najdeme například: olejový distribuční transformátor **630 kVA, 22/0,4 kV, Dyn1** (výrobce BEZ) nebo **630 kVA, 10/0,42 kV, Dyn1, ONAN, uₖ = 4 %** (ELIN, vyrobeno v ČR). Naproti tomu v nabídkách ze zahraničí se objevuje **500 kVA, 10/0,4 kV, Dyn5** (France Transfo) nebo **1000 kVA, 20/0,4 kV, Dy11** (Siemens).
 
-> **Proč má distribuční transformátor na straně VN trojúhelník?** V domácnostech jsou spotřebiče jednofázové, takže fáze nejsou nikdy zatížené stejně. U zapojení Dyn se proud jedné fáze NN přenese do jedné cívky trojúhelníku VN, magnetické toky v jádře zůstanou vyrovnané a napětí jednotlivých fází se nerozladí. Trojúhelník navíc uzavře cestu proudům třetí harmonické, které vznikají při magnetování jádra.
-
 ## Paralelní chod transformátorů
 
 Když výkon jednoho transformátoru nestačí nebo když chceme zajistit, aby při poruše či údržbě jednoho z nich dodávka pokračovala, spojujeme transformátory **paralelně**: jejich primární svorky jsou připojené na společné přípojnice VN a sekundární na společné přípojnice NN.
