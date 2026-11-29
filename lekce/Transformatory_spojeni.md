@@ -71,10 +71,9 @@ Když výkon jednoho transformátoru nestačí nebo když chceme zajistit, aby p
 ## Kontrolní otázky
 
 1. Co znamená označení Dyn1? Popište význam každého znaku.
-2. Proč vzniká u zapojení Dy fázový posun 30°?
-3. Co je hodinový úhel a jak ho znázorníme pomocí hodin?
-4. Jaký fázový posun má transformátor Yd11? A Dyn5?
-5. Proč se distribuční transformátory zapojují nejčastěji Dyn? Proč se nehodí Yyn pro nesymetrickou zátěž?
-6. Vyjmenujte podmínky paralelního chodu transformátorů.
+1. Proč vzniká u zapojení Dy fázový posun 30°?
+1. Co je hodinový úhel a jak ho znázorníme pomocí hodin?
+1. Jaký fázový posun má transformátor Yd11? A Dyn5?
+1. Vyjmenujte podmínky paralelního chodu transformátorů.
 
 ### [Zpět na obsah](../README.md)
