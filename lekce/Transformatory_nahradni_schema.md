@@ -230,6 +230,28 @@ Změřené ztráty ve vinutí přepočítáme na **provozní teplotu** (obvykle 
 ---
 
 
+## Zatěžovací charakteristika
+
+**Zatěžovací charakteristika** ukazuje, jak se mění výstupní napětí $$U_2$$ se zatěžovacím proudem $$I_2$$ při stálém napětí $$U_1$$ a stálém účiníku zátěže.
+
+Proud zátěže teče podélnými prvky (R₁, X₁σ, R₂′, X₂σ′) a vytváří na nich úbytek napětí. Úbytek se k výstupnímu napětí přičítá **fázorově**, proto záleží na **charakteru zátěže**:
+
+- **induktivní zátěž**: napětí klesá nejvíce, protože úbytek na rozptylové reaktanci má velkou složku ve směru $$\overline{U}_2'$$,
+- **činná zátěž**: napětí klesá méně,
+- **kapacitní zátěž**: napětí může se zatížením dokonce **stoupat**.
+
+Vodorovná přímka patří **ideálnímu transformátoru** (bez odporů a bez rozptylu). Pokles napětí nezpůsobují jen ztráty: velkou část úbytku tvoří rozptylová reaktance, na které se činný výkon neztrácí.
+
+<img width="760" alt="Zatěžovací charakteristika pro různé cos φ" src="../files/trafo_zatezovaci_charakteristika.svg" />
+
+Charakteristika **není přesně přímka**, při konstantním cos φ je to část elipsy. Do jmenovitého proudu je ale úbytek malý (jednotky procent) a křivku lze nahradit přímkou. Proto se úbytek počítá přibližným vzorcem:
+
+$$
+\large \Delta u \approx \beta \,(u_R \cos\varphi + u_X \sin\varphi)
+$$
+
+kde $$\beta = I_2 / I_{2n}$$ je zatížení. Pro kapacitní zátěž dosazujeme $$\sin\varphi$$ záporný.
+
 ## Shrnutí tří stavů
 
 | | Naprázdno | Nakrátko (měření) | Při zatížení |
