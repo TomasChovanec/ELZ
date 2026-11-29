@@ -153,16 +153,6 @@ Proud naprázdno je malý (0,5 až 10 % jmenovitého proudu), proto jsou malé i
 
 <img width="600" alt="Fázorový diagram naprázdno" src="../files/trafo_fazor_naprazdno.svg" />
 
-Z diagramu je vidět, že proud $$\overline{I}_0$$ je skoro celý magnetizační: **účiník naprázdno je malý**.
-
-**Co nám dá měření naprázdno:** převod transformátoru ($$p = U_1 / U_{20}$$) a hlavně **ztráty v železe**. Celý příkon naprázdno se spotřebuje v jádře:
-
-$$
-\large P_0 \approx \Delta P_{Fe}
-$$
-
-Ztráty v železe vznikají stále, kdykoli je transformátor připojený k síti, i když nic nenapájí.
-
 ---
 
 ## Stav nakrátko
