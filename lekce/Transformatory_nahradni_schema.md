@@ -176,20 +176,6 @@ $$
 
 **2. Co zmizí:** příčnou větev můžeme vynechat. Zbudou jen podélné prvky obou vinutí, kterými teče stejný proud.
 
-**Co nám dá měření nakrátko:** příkon se spotřebuje ve vinutí, protože jádro je při malém napětí skoro bez ztrát:
-
-$$
-\large P_k \approx \Delta P_{Cu}
-$$
-
-Napětí nakrátko se udává v procentech jmenovitého napětí a je na **štítku** transformátoru:
-
-$$
-\large u_k = \frac{U_k}{U_{1N}} \cdot 100\ \%
-$$
-
-Typicky je $$u_k$$ 4 až 6 % u distribučních transformátorů. Napětí nakrátko říká, kolikrát je zkratový proud větší než jmenovitý: při $$u_k = 5\ \%$$ je zkratový proud **20× větší** než jmenovitý. Malé $$u_k$$ znamená malý úbytek napětí při zatížení, ale velký zkratový proud.
-
 ---
 
 
