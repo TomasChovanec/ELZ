@@ -66,7 +66,7 @@ Stejně tak v příčné větvi: proud $$\overline{I}_{Fe}$$ je **ve fázi** s n
 
 ## Rovnice náhradního schématu
 
-Pro náhradní schéma napíšeme Kirchhoffovy zákony. Úbytky napětí sčítáme jako fázory, tedy jako šipky.
+Pro náhradní schéma napíšeme Kirchhoffovy zákony. Úbytky napětí sčítáme jako fázory, tedy vektorově.
 
 **II. Kirchhoffův zákon (smyčky):**
 
