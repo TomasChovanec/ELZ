@@ -45,19 +45,6 @@ Náhradní schéma se kreslí pro **jednu fázi**.
 
 Písmeno σ (sigma) značí *rozptyl*, μ (mí) *magnetizaci* a Fe *železo*.
 
-## Fázory a jejich značení
-
-Napětí a proudy kreslíme jako **fázory**: šipky, jejichž délka je efektivní hodnota a úhel je fázový posun. Fázor označujeme **pruhem nad písmenem**, např. $$\overline{U}_1$$, $$\overline{I}_0$$.
-
-Na každé součástce vzniká **úbytek napětí** $$\Delta\overline{U}$$. Pro kreslení diagramů stačí znát dvě pravidla:
-
-| Součástka | Úbytek napětí | Směr fázoru úbytku |
-|---|---|---|
-| rezistor R | $$\Delta\overline{U}_R$$ | **ve fázi s proudem** (rovnoběžně s fázorem proudu) |
-| reaktance X (cívka) | $$\Delta\overline{U}_X$$ | **o 90° před proudem** (kolmo na proud, otočený proti směru hodinových ručiček) |
-
-Stejně tak v příčné větvi: proud $$\overline{I}_{Fe}$$ je **ve fázi** s napětím $$\overline{U}_i$$ a proud $$\overline{I}_\mu$$ je za napětím **o 90° zpožděný**.
-
 ## Rovnice náhradního schématu
 
 Pro náhradní schéma napíšeme Kirchhoffovy zákony. Úbytky napětí sčítáme jako fázory, tedy vektorově.
