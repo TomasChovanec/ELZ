@@ -71,13 +71,13 @@ Pro náhradní schéma napíšeme Kirchhoffovy zákony. Úbytky napětí sčít�
 a) primární smyčka: napětí zdroje se rozdělí na úbytky na primárním vinutí a indukované napětí
 
 $$
-\large \Delta\overline{U}_{R1} + \Delta\overline{U}_{X\sigma1} + \overline{U}_i = \overline{U}_1
+\large \overline{U}_1 = \Delta\overline{U}_{R1} + \Delta\overline{U}_{X\sigma1} + \overline{U}_i
 $$
 
 b) sekundární smyčka: indukované napětí se rozdělí na úbytky na sekundárním vinutí a výstupní napětí
 
 $$
-\large \Delta\overline{U}_{R2}' + \Delta\overline{U}_{X\sigma2}' + \overline{U}_2' = \overline{U}_i
+\large \overline{U}_i = \Delta\overline{U}_{R2}' + \Delta\overline{U}_{X\sigma2}' + \overline{U}_2'
 $$
 
 **I. Kirchhoffův zákon (uzly):**
