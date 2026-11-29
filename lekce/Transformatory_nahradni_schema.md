@@ -15,6 +15,21 @@ Náhradní schéma je **model**: obvod složený jen z rezistorů a reaktancí (
 - z modelu vidíme, kde vznikají ztráty a proč se mění výstupní napětí,
 - hodnoty součástek zjistíme dvěma měřeními: **naprázdno** a **nakrátko**.
 
+## Přepočet sekundární strany na primární
+
+Primár a sekundár skutečného transformátoru nejsou **galvanicky spojené** a pracují s různými napětími, např. 22 000 V a 400 V. Kdybychom je ve schématu jen spojili drátem, byla by to chyba. Proto **sekundární veličiny přepočítáme na primární stranu**, jako by měl sekundár stejný počet závitů jako primár ($$N_2' = N_1$$). Přepočtené veličiny značíme **čárkou**: $$U_2'$$, $$I_2'$$, $$R_2'$$...
+
+Přepočet využívá převod transformátoru a musí splnit jedinou podmínku: **výkony a ztráty se přepočtem nesmí změnit**.
+
+| Veličina | Přepočet | Proč |
+|---|---|---|
+| napětí | $$U_2' = p \cdot U_2$$ | napětí se transformuje jako počet závitů |
+| proud | $$I_2' = \dfrac{I_2}{p}$$ | aby zůstal stejný výkon $$U_2' I_2' = U_2 I_2$$ |
+| odpor | $$R_2' = p^2 \cdot R_2$$ | aby zůstaly stejné ztráty $$R_2' I_2'^2 = R_2 I_2^2$$ |
+| reaktance | $$X_{2\sigma}' = p^2 \cdot X_{2\sigma}$$ | stejný jalový výkon |
+| impedance zátěže | $$Z_z' = p^2 \cdot Z_z$$ | stejně jako odpor: $$Z = U/I$$, tedy $$p \cdot p$$ |
+
+
 Náhradní schéma se kreslí pro **jednu fázi**.
 
 <img width="800" alt="Úplné náhradní schéma transformátoru (T-článek)" src="../files/trafo_nahradni_schema_T.svg" />
@@ -29,20 +44,6 @@ Náhradní schéma se kreslí pro **jednu fázi**.
 | **X_μ** | **magnetování jádra**, vytváří hlavní tok Φ | odběr magnetizačního (jalového) proudu |
 
 Písmeno σ (sigma) značí *rozptyl*, μ (mí) *magnetizaci* a Fe *železo*.
-
-## Přepočet sekundární strany na primární
-
-Primár a sekundár skutečného transformátoru nejsou **galvanicky spojené** a pracují s různými napětími, např. 22 000 V a 400 V. Kdybychom je ve schématu jen spojili drátem, byla by to chyba. Proto **sekundární veličiny přepočítáme na primární stranu**, jako by měl sekundár stejný počet závitů jako primár ($$N_2' = N_1$$). Přepočtené veličiny značíme **čárkou**: $$U_2'$$, $$I_2'$$, $$R_2'$$...
-
-Přepočet využívá převod transformátoru a musí splnit jedinou podmínku: **výkony a ztráty se přepočtem nesmí změnit**.
-
-| Veličina | Přepočet | Proč |
-|---|---|---|
-| napětí | $$U_2' = p \cdot U_2$$ | napětí se transformuje jako počet závitů |
-| proud | $$I_2' = \dfrac{I_2}{p}$$ | aby zůstal stejný výkon $$U_2' I_2' = U_2 I_2$$ |
-| odpor | $$R_2' = p^2 \cdot R_2$$ | aby zůstaly stejné ztráty $$R_2' I_2'^2 = R_2 I_2^2$$ |
-| reaktance | $$X_{2\sigma}' = p^2 \cdot X_{2\sigma}$$ | stejný jalový výkon |
-| impedance zátěže | $$Z_z' = p^2 \cdot Z_z$$ | stejně jako odpor: $$Z = U/I$$, tedy $$p \cdot p$$ |
 
 ## Fázory a jejich značení
 
