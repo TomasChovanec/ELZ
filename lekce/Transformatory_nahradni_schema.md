@@ -29,7 +29,6 @@ Přepočet využívá převod transformátoru a musí splnit jedinou podmínku: 
 | reaktance | $$X_{2\sigma}' = p^2 \cdot X_{2\sigma}$$ | stejný jalový výkon |
 | impedance zátěže | $$Z_z' = p^2 \cdot Z_z$$ | stejně jako odpor: $$Z = U/I$$, tedy $$p \cdot p$$ |
 
-
 Náhradní schéma se kreslí pro **jednu fázi**.
 
 <img width="800" alt="Úplné náhradní schéma transformátoru (T-článek)" src="../files/trafo_nahradni_schema_T.svg" />
@@ -43,11 +42,10 @@ Náhradní schéma se kreslí pro **jednu fázi**.
 | **R_Fe** | hysterezní ztráty a ztráty vířivými proudy v jádře | **ztráty v železe** $$\Delta P_{Fe}$$, nezávisí na zatížení |
 | **X_μ** | **magnetování jádra**, vytváří hlavní tok Φ | odběr magnetizačního (jalového) proudu |
 
-Písmeno σ (sigma) značí *rozptyl*, μ (mí) *magnetizaci* a Fe *železo*.
 
 ## Rovnice náhradního schématu
 
-Pro náhradní schéma napíšeme Kirchhoffovy zákony. Úbytky napětí sčítáme jako fázory, tedy vektorově.
+Pro náhradní schéma napíšeme Kirchhoffovy zákony.
 
 **II. Kirchhoffův zákon (smyčky):**
 
