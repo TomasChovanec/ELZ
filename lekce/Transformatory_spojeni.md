@@ -43,14 +43,6 @@ $$
 
 <img width="800" alt="Hodinový úhel pro zapojení Yyn0, Dyn1, Dyn5 a Yd11" src="../files/trafo_hodinovy_uhel.svg" />
 
-<iframe
-  src="https://tomaschovanec.github.io/ELZ/files/hodinovy_uhel_applet.html"
-  width="100%" height="900"
-  style="border:0; max-width:900px;"
-  loading="lazy"
-  title="Hodinový úhel transformátoru">
-  </iframe>
-
 ### Nejčastější zapojení transformátorů
 
 | Zapojení | Posun | Kde se používá a proč |
@@ -86,11 +78,5 @@ Když výkon jednoho transformátoru nestačí nebo když chceme zajistit, aby p
 4. Jaký fázový posun má transformátor Yd11? A Dyn5?
 5. Proč se distribuční transformátory zapojují nejčastěji Dyn? Proč se nehodí Yyn pro nesymetrickou zátěž?
 6. Vyjmenujte podmínky paralelního chodu transformátorů.
-
-
-## Zdroje příkladů
-
-- Štítkové údaje transformátorů BEZ, ELIN, France Transfo a Siemens: inzeráty na [machineseeker](https://www.machineseeker.ie/bez-630kva+22%2F0%2C4kv/i-20853507) a [machineseeker – ELIN](https://www.machineseeker.nz/elin-630kva+10%2F0%2C42kv+dyn1/i-20827632)
-- Regulace napětí v distribuční soustavě (110 ± 8 × 2 % / 23 kV, rozsah 22,8 až 23,8 kV, odbočky 22 ± 2 × 2,5 % / 0,4 kV): [VUT Brno – závěrečná práce](https://dspace.vut.cz/server/api/core/bitstreams/231d04a6-e202-4b4c-b186-0bc24f761dcc/content)
 
 ### [Zpět na obsah](../README.md)
