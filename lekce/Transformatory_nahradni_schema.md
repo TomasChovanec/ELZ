@@ -141,7 +141,6 @@ Proud naprázdno je malý (0,5 až 10 % jmenovitého proudu), proto jsou malé i
 - Primár připojíme přes **regulovatelný zdroj** (např. regulační autotransformátor) a nastavíme **jmenovité napětí** $$U_{1n}$$.
 - Sekundár necháme **rozpojený**. Připojíme na něj jen voltmetr, který má velký odpor a téměř neodebírá proud.
 - Na primáru měříme **napětí** $$U_1$$, **proud** $$I_0$$ a **příkon** $$P_0$$ (wattmetrem). Na sekundáru měříme **napětí** $$U_{20}$$.
-- Často měříme pro několik napětí (např. od 0,5 do 1,1 $$U_{1n}$$) a sestrojíme **charakteristiky naprázdno** $$I_0 = f(U_1)$$ a $$P_0 = f(U_1)$$.
 
 **Co je výstupem měření:**
 
