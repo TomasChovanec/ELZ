@@ -224,8 +224,6 @@ Typické hodnoty: malé transformátory do 1 kVA mají $$u_k$$ přibližně 5 a�
 | odpor nakrátko | $$R_k = \dfrac{P_k}{I_k^2} = R_1 + R_2'$$ | |
 | reaktance nakrátko | $$X_k = \sqrt{Z_k^2 - R_k^2} = X_{1\sigma} + X_{2\sigma}'$$ | |
 
-Změřené ztráty ve vinutí přepočítáme na **provozní teplotu** (obvykle 75 °C), protože odpor mědi roste s teplotou. Podrobněji je to popsáno v kapitole o ztrátách.
-
 ---
 
 
