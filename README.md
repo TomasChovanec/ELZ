@@ -27,6 +27,7 @@ S jakýmikoli dotazy mě prosím kontaktujte na mailu [tomas.chovanec@frengp.cz]
 
 # Elektrické stroje
 - [Rychlé otázky](/lekce/Rychle_otazky.md)
+
 ## Transformátory
 - [Princip funkce](/lekce/Transformatory_uvod.md)
 - [Magnetický obvod transformátoru](/lekce/Transformatory_magneticky_obvod.md)
