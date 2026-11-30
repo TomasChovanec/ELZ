@@ -243,11 +243,6 @@ Vodorovná přímka patří **ideálnímu transformátoru** (bez odporů a bez r
 
 Charakteristika **není přesně přímka**, při konstantním cos φ je to část elipsy. Do jmenovitého proudu je ale úbytek malý (jednotky procent) a křivku lze nahradit přímkou. Proto se úbytek počítá přibližným vzorcem:
 
-$$
-\large \Delta u \approx \beta \,(u_R \cos\varphi + u_X \sin\varphi)
-$$
-
-kde $$\beta = I_2 / I_{2n}$$ je zatížení. Pro kapacitní zátěž dosazujeme $$\sin\varphi$$ záporný.
 
 ## Shrnutí tří stavů
 
