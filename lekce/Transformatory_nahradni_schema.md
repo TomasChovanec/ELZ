@@ -147,7 +147,6 @@ Proud naprázdno je malý (0,5 až 10 % jmenovitého proudu), proto jsou malé i
 | Výsledek | Výpočet | Poznámka |
 |---|---|---|
 | převod | $$p = \dfrac{U_1}{U_{20}}$$ | sekundárem neteče proud, takže nejsou úbytky |
-| proud naprázdno | $$i_0 = \dfrac{I_0}{I_{1n}} \cdot 100\ \%$$ | obvykle 0,5 až 10 % |
 | **ztráty v železe** | $$\Delta P_{Fe} \approx P_0$$ | ztráty ve vinutí $$R_1 I_0^2$$ jsou při malém proudu zanedbatelné |
 | účiník naprázdno | $$\cos\varphi_0 = \dfrac{P_0}{U_1 I_0}$$ | malý, proud je převážně magnetizační |
 | prvky příčné větve | $$R_{Fe} = \dfrac{U_1^2}{P_0}, \quad X_\mu = \dfrac{U_1}{I_0 \sin\varphi_0}$$ | používáme $$U_1 \approx U_i$$ |
