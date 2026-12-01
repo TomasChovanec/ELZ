@@ -23,25 +23,25 @@ Náhradní schéma se kreslí pro **jednu fázi**.
 
 | Součástka | Fyzikální jev | Co způsobuje |
 |---|---|---|
-| **R₁**, **R₂′** | odpor vodičů primárního a sekundárního vinutí | **ztráty ve vinutí** (v mědi) $$\Delta P_{Cu}$$, rostou se zatížením |
-| **X₁σ**, **X₂σ′** | **rozptylový tok**: část toku se uzavírá vzduchem kolem jednoho vinutí a neprochází druhým | **úbytek napětí** při zatížení, omezuje zkratový proud |
+| **R₁**, **R₂₁** | odpor vodičů primárního a sekundárního vinutí | **ztráty ve vinutí** (v mědi) $$\Delta P_{Cu}$$, rostou se zatížením |
+| **Xσ₁**, **Xσ₂₁** | **rozptylový tok**: část toku se uzavírá vzduchem kolem jednoho vinutí a neprochází druhým | **úbytek napětí** při zatížení, omezuje zkratový proud |
 | **R_Fe** | hysterezní ztráty a ztráty vířivými proudy v jádře | **ztráty v železe** $$\Delta P_{Fe}$$, nezávisí na zatížení |
 | **X_μ** | **magnetování jádra**, vytváří hlavní tok Φ | odběr magnetizačního (jalového) proudu |
 
 
 ## Přepočet sekundární strany na primární
 
-Primár a sekundár skutečného transformátoru nejsou **galvanicky spojené** a pracují s různými napětími, např. 22 000 V a 400 V. Kdybychom je ve schématu jen spojili drátem, byla by to chyba. Proto **sekundární veličiny přepočítáme na primární stranu**, jako by měl sekundár stejný počet závitů jako primár ($$N_2' = N_1$$). Přepočtené veličiny značíme **čárkou**: $$U_2'$$, $$I_2'$$, $$R_2'$$...
+Primár a sekundár skutečného transformátoru nejsou **galvanicky spojené** a pracují s různými napětími, např. 22 000 V a 400 V. Kdybychom je ve schématu jen spojili drátem, byla by to chyba. Proto **sekundární veličiny přepočítáme na primární stranu**, jako by měl sekundár stejný počet závitů jako primár ($$N_{21} = N_1$$). Přepočtené veličiny značíme **indexem 21** (veličina sekundáru 2 přepočtená na stranu 1): $$U_{21}$$, $$I_{21}$$, $$R_{21}$$...
 
 Přepočet využívá převod transformátoru a musí splnit jedinou podmínku: **výkony a ztráty se přepočtem nesmí změnit**.
 
 | Veličina | Přepočet | Proč |
 |---|---|---|
-| napětí | $$U_2' = p \cdot U_2$$ | napětí se transformuje jako počet závitů |
-| proud | $$I_2' = \dfrac{I_2}{p}$$ | aby zůstal stejný výkon $$U_2' I_2' = U_2 I_2$$ |
-| odpor | $$R_2' = p^2 \cdot R_2$$ | aby zůstaly stejné ztráty $$R_2' I_2'^2 = R_2 I_2^2$$ |
-| reaktance | $$X_{2\sigma}' = p^2 \cdot X_{2\sigma}$$ | stejný jalový výkon |
-| impedance zátěže | $$Z_z' = p^2 \cdot Z_z$$ | stejně jako odpor: $$Z = U/I$$, tedy $$p \cdot p$$ |
+| napětí | $$U_{21} = p \cdot U_2$$ | napětí se transformuje jako počet závitů |
+| proud | $$I_{21} = \dfrac{I_2}{p}$$ | aby zůstal stejný výkon $$U_{21} I_{21} = U_2 I_2$$ |
+| odpor | $$R_{21} = p^2 \cdot R_2$$ | aby zůstaly stejné ztráty $$R_{21} I_{21}^2 = R_2 I_2^2$$ |
+| reaktance | $$X_{\sigma21} = p^2 \cdot X_{\sigma2}$$ | stejný jalový výkon |
+| impedance zátěže | $$Z_{z21} = p^2 \cdot Z_z$$ | stejně jako odpor: $$Z = U/I$$, tedy $$p \cdot p$$ |
 
 ## Rovnice náhradního schématu
 
@@ -58,7 +58,7 @@ $$
 b) sekundární smyčka: indukované napětí se rozdělí na úbytky na sekundárním vinutí a výstupní napětí
 
 $$
-\large \overline{U}_i = \Delta\overline{U}_{R2}' + \Delta\overline{U}_{X\sigma2}' + \overline{U}_2'
+\large \overline{U}_i = \Delta\overline{U}_{R21} + \Delta\overline{U}_{X\sigma21} + \overline{U}_{21}
 $$
 
 **I. Kirchhoffův zákon (uzly):**
@@ -66,7 +66,7 @@ $$
 A) uzel, kde se primární proud dělí na proud jádrem a proud do sekundáru
 
 $$
-\large \overline{I}_1 = \overline{I}_0 + \overline{I}_2'
+\large \overline{I}_1 = \overline{I}_0 + \overline{I}_{21}
 $$
 
 B) uzel v příčné větvi, kde se proud naprázdno dělí na činnou a magnetizační složku
@@ -95,19 +95,19 @@ Na primár je připojeno **jmenovité napětí** a sekundár je **rozpojený**.
 **1. Co je nulové:** sekundárem neteče proud
 
 $$
-\large \overline{I}_2' = 0
+\large \overline{I}_{21} = 0
 $$
 
 **2. Co zmizí:** bez proudu nejsou na sekundárním vinutí úbytky
 
 $$
-\large \Delta\overline{U}_{R2}' = 0, \qquad \Delta\overline{U}_{X\sigma2}' = 0
+\large \Delta\overline{U}_{R21} = 0, \qquad \Delta\overline{U}_{X\sigma21} = 0
 $$
 
 **3. Zbylé rovnice:**
 
 $$
-\large \Rightarrow \quad \overline{I}_1 = \overline{I}_0, \qquad \overline{U}_2' = \overline{U}_i
+\large \Rightarrow \quad \overline{I}_1 = \overline{I}_0, \qquad \overline{U}_{21} = \overline{U}_i
 $$
 
 $$
@@ -169,13 +169,13 @@ Sekundární svorky jsou **spojené nakrátko**. Rozlišujeme:
 **1. Co je nulové:** výstupní napětí
 
 $$
-\large \overline{U}_2' = 0
+\large \overline{U}_{21} = 0
 $$
 
 Napětí $$\overline{U}_k$$ je malé, proto je malé i $$\overline{U}_i$$ a proud jádrem je zanedbatelný:
 
 $$
-\large \overline{I}_0 \approx 0 \quad \Rightarrow \quad \overline{I}_1 = \overline{I}_2' = \overline{I}_k
+\large \overline{I}_0 \approx 0 \quad \Rightarrow \quad \overline{I}_1 = \overline{I}_{21} = \overline{I}_k
 $$
 
 **2. Co zmizí:** příčnou větev můžeme vynechat. Zbudou jen podélné prvky obou vinutí, kterými teče stejný proud.
@@ -188,7 +188,7 @@ $$
 \large u_k = \frac{U_k}{U_{1n}} \cdot 100\ \%
 $$
 
-Napětí nakrátko je vlastně **úbytek napětí na podélných prvcích** (R₁, X₁σ, R₂′, X₂σ′) při jmenovitém proudu. Říká tedy, jak „měkký“ nebo „tvrdý“ je transformátor:
+Napětí nakrátko je vlastně **úbytek napětí na podélných prvcích** (R₁, Xσ₁, R₂₁, Xσ₂₁) při jmenovitém proudu. Říká tedy, jak „měkký“ nebo „tvrdý“ je transformátor:
 
 - **malé $$u_k$$** znamená malý úbytek napětí při zatížení (napětí se se zátěží málo mění), ale **velký zkratový proud**,
 - **velké $$u_k$$** znamená větší úbytek napětí, ale zkratový proud je omezený.
@@ -220,8 +220,8 @@ Typické hodnoty: malé transformátory do 1 kVA mají $$u_k$$ přibližně 5 a�
 | **ztráty ve vinutí** při jmenovitém proudu | $$\Delta P_{Cu,n} \approx P_k$$ | napětí je malé, ztráty v železe jsou zanedbatelné |
 | účiník nakrátko | $$\cos\varphi_k = \dfrac{P_k}{U_k I_k}$$ | |
 | impedance nakrátko | $$Z_k = \dfrac{U_k}{I_k}$$ | |
-| odpor nakrátko | $$R_k = \dfrac{P_k}{I_k^2} = R_1 + R_2'$$ | |
-| reaktance nakrátko | $$X_k = \sqrt{Z_k^2 - R_k^2} = X_{1\sigma} + X_{2\sigma}'$$ | |
+| odpor nakrátko | $$R_k = \dfrac{P_k}{I_k^2} = R_1 + R_{21}$$ | |
+| reaktance nakrátko | $$X_k = \sqrt{Z_k^2 - R_k^2} = X_{\sigma1} + X_{\sigma21}$$ | |
 
 ---
 
@@ -230,9 +230,9 @@ Typické hodnoty: malé transformátory do 1 kVA mají $$u_k$$ přibližně 5 a�
 
 **Zatěžovací charakteristika** ukazuje, jak se mění výstupní napětí $$U_2$$ se zatěžovacím proudem $$I_2$$ při stálém napětí $$U_1$$ a stálém účiníku zátěže.
 
-Proud zátěže teče podélnými prvky (R₁, X₁σ, R₂′, X₂σ′) a vytváří na nich úbytek napětí. Úbytek se k výstupnímu napětí přičítá **fázorově**, proto záleží na **charakteru zátěže**:
+Proud zátěže teče podélnými prvky (R₁, Xσ₁, R₂₁, Xσ₂₁) a vytváří na nich úbytek napětí. Úbytek se k výstupnímu napětí přičítá **fázorově**, proto záleží na **charakteru zátěže**:
 
-- **induktivní zátěž**: napětí klesá nejvíce, protože úbytek na rozptylové reaktanci má velkou složku ve směru $$\overline{U}_2'$$,
+- **induktivní zátěž**: napětí klesá nejvíce, protože úbytek na rozptylové reaktanci má velkou složku ve směru $$\overline{U}_{21}$$,
 - **činná zátěž**: napětí klesá méně,
 - **kapacitní zátěž**: napětí může se zatížením dokonce **stoupat**.
 
@@ -248,7 +248,7 @@ Charakteristika **není přesně přímka**, při konstantním cos φ je to čá
 | | Naprázdno | Nakrátko (měření) | Při zatížení |
 |---|---|---|---|
 | sekundár | rozpojený | zkratovaný | připojena zátěž |
-| co je nulové | $$\overline{I}_2' = 0$$ | $$\overline{U}_2' = 0$$, $$\overline{I}_0 \approx 0$$ | nic |
+| co je nulové | $$\overline{I}_{21} = 0$$ | $$\overline{U}_{21} = 0$$, $$\overline{I}_0 \approx 0$$ | nic |
 | co zanedbáme | úbytky na primáru | příčnou větev (jádro) | nic |
 | co dokážeme spočítat | převod, ztráty v železe | $$u_k$$, ztráty ve vinutí | úbytek napětí, účinnost |
 
