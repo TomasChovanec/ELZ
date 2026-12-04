@@ -51,7 +51,7 @@ Aby měla síť frekvenci **50 Hz**, musí se alternátor točit přesně synchr
 | | Rotor s vyniklými póly | Hladký (válcový) rotor |
 |---|---|---|
 | konstrukce | póly s cívkami jsou připevněné na náboji rotoru | budicí vinutí je uloženo v drážkách masivního ocelového válce |
-| počet pólů | mnoho (desítky) | obvykle 2, výjimečně 4 |
+| počet pólů | mnoho (desítky) | 2, u velkých jaderných bloků i 4 |
 | otáčky | malé (desítky až stovky min⁻¹) | velké (3000 nebo 1500 min⁻¹) |
 | tvar | velký průměr, krátký | malý průměr, dlouhý a štíhlý (kvůli odstředivé síle) |
 | pohon | vodní turbína, dieselový motor | parní nebo plynová turbína |
