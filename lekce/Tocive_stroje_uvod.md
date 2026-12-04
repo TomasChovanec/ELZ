@@ -82,7 +82,9 @@ Příklad: motor 1,5 kW s otáčkami 1440 min⁻¹ dává moment $$M = \dfrac{60
 
 ## Hlavní části točivého stroje
 
-<img width="900" alt="Hlavní části asynchronního motoru" src="../files/tocive_casti_motoru.svg" />
+<img width="800" alt="Řez asynchronním motorem s kotvou nakrátko" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Rotterdam_Ahoy_Europort_2011_%2814%29.JPG/960px-Rotterdam_Ahoy_Europort_2011_%2814%29.JPG" />
+
+*Řez uzavřeným asynchronním motorem s kotvou nakrátko: uprostřed rotor s klecí, kolem něj statorový svazek s vinutím, na kostře chladicí žebra. Foto: S. J. de Waard, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rotterdam_Ahoy_Europort_2011_(14).JPG), licence [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
 
 - **Stator** – nepohyblivá část:
   - **kostra** (litina nebo hliník) nese ostatní části a odvádí teplo, proto má **chladicí žebra**,
