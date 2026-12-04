@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" font-family="Segoe UI, Arial, sans-serif">
+<rect width="920" height="330" fill="#ffffff"/>
+<defs><marker id="aV" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2a78d6"/></marker><marker id="aI" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#eb6834"/></marker><marker id="aK" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1c1f26"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1baf7a"/></marker></defs>
+<circle cx="112" cy="165" r="95" fill="#e9ebef" stroke="#1c1f26" stroke-width="1.5"/>
+<circle cx="112" cy="165" r="70" fill="#fff" stroke="#1c1f26" stroke-width="1.2"/>
+<rect x="98.0" y="91.0" width="28" height="24" fill="#b45309" fill-opacity="0.9" stroke="#1c1f26" stroke-width="1" transform="rotate(0 112.0 103.0)"/>
+<text x="112.0" y="108.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">S</text>
+<rect x="160.0" y="153.0" width="28" height="24" fill="#d5d8de" fill-opacity="1" stroke="#1c1f26" stroke-width="1" transform="rotate(90 174.0 165.0)"/>
+<rect x="98.0" y="215.0" width="28" height="24" fill="#b45309" fill-opacity="0.9" stroke="#1c1f26" stroke-width="1" transform="rotate(-180 112.0 227.0)"/>
+<text x="111.99999999999999" y="232.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">N</text>
+<rect x="36.0" y="153.0" width="28" height="24" fill="#d5d8de" fill-opacity="1" stroke="#1c1f26" stroke-width="1" transform="rotate(-90 50.0 165.0)"/>
+<text x="112" y="61" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">A</text>
+<text x="224" y="170" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">B</text>
+<line x1="112.0" y1="199.0" x2="112.0" y2="165.0" stroke="#64a5e6" stroke-width="18" stroke-linecap="round"/>
+<line x1="112.0" y1="165.0" x2="112.0" y2="131.0" stroke="#e57373" stroke-width="18" stroke-linecap="round"/>
+<text x="112.0" y="136.0" font-size="12" fill="#1c1f26" text-anchor="middle" font-weight="bold">N</text>
+<text x="112.0" y="204.0" font-size="12" fill="#1c1f26" text-anchor="middle" font-weight="bold">S</text>
+<text x="112" y="292" font-size="14" fill="#1c1f26" text-anchor="middle" font-weight="bold">krok 1: A+</text>
+<circle cx="340" cy="165" r="95" fill="#e9ebef" stroke="#1c1f26" stroke-width="1.5"/>
+<circle cx="340" cy="165" r="70" fill="#fff" stroke="#1c1f26" stroke-width="1.2"/>
+<rect x="326.0" y="91.0" width="28" height="24" fill="#d5d8de" fill-opacity="1" stroke="#1c1f26" stroke-width="1" transform="rotate(0 340.0 103.0)"/>
+<rect x="388.0" y="153.0" width="28" height="24" fill="#7c3aed" fill-opacity="0.9" stroke="#1c1f26" stroke-width="1" transform="rotate(90 402.0 165.0)"/>
+<text x="402.0" y="170.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">S</text>
+<rect x="326.0" y="215.0" width="28" height="24" fill="#d5d8de" fill-opacity="1" stroke="#1c1f26" stroke-width="1" transform="rotate(-180 340.0 227.0)"/>
+<rect x="264.0" y="153.0" width="28" height="24" fill="#7c3aed" fill-opacity="0.9" stroke="#1c1f26" stroke-width="1" transform="rotate(-90 278.0 165.0)"/>
+<text x="278.0" y="170.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">N</text>
+<text x="340" y="61" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">A</text>
+<text x="452" y="170" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">B</text>
+<line x1="306.0" y1="165.0" x2="340.0" y2="165.0" stroke="#64a5e6" stroke-width="18" stroke-linecap="round"/>
+<line x1="340.0" y1="165.0" x2="374.0" y2="165.0" stroke="#e57373" stroke-width="18" stroke-linecap="round"/>
+<text x="374.0" y="170.0" font-size="12" fill="#1c1f26" text-anchor="middle" font-weight="bold">N</text>
+<text x="306.0" y="170.0" font-size="12" fill="#1c1f26" text-anchor="middle" font-weight="bold">S</text>
+<text x="340" y="292" font-size="14" fill="#1c1f26" text-anchor="middle" font-weight="bold">krok 2: B+</text>
+<circle cx="568" cy="165" r="95" fill="#e9ebef" stroke="#1c1f26" stroke-width="1.5"/>
+<circle cx="568" cy="165" r="70" fill="#fff" stroke="#1c1f26" stroke-width="1.2"/>
+<rect x="554.0" y="91.0" width="28" height="24" fill="#b45309" fill-opacity="0.9" stroke="#1c1f26" stroke-width="1" transform="rotate(0 568.0 103.0)"/>
+<text x="568.0" y="108.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">N</text>
+<rect x="616.0" y="153.0" width="28" height="24" fill="#d5d8de" fill-opacity="1" stroke="#1c1f26" stroke-width="1" transform="rotate(90 630.0 165.0)"/>
+<rect x="554.0" y="215.0" width="28" height="24" fill="#b45309" fill-opacity="0.9" stroke="#1c1f26" stroke-width="1" transform="rotate(-180 568.0 227.0)"/>
+<text x="568.0" y="232.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">S</text>
+<rect x="492.0" y="153.0" width="28" height="24" fill="#d5d8de" fill-opacity="1" stroke="#1c1f26" stroke-width="1" transform="rotate(-90 506.0 165.0)"/>
+<text x="568" y="61" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">A</text>
+<text x="680" y="170" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">B</text>
+<line x1="568.0" y1="131.0" x2="568.0" y2="165.0" stroke="#64a5e6" stroke-width="18" stroke-linecap="round"/>
+<line x1="568.0" y1="165.0" x2="568.0" y2="199.0" stroke="#e57373" stroke-width="18" stroke-linecap="round"/>
+<text x="568.0" y="204.0" font-size="12" fill="#1c1f26" text-anchor="middle" font-weight="bold">N</text>
+<text x="568.0" y="136.0" font-size="12" fill="#1c1f26" text-anchor="middle" font-weight="bold">S</text>
+<text x="568" y="292" font-size="14" fill="#1c1f26" text-anchor="middle" font-weight="bold">krok 3: A−</text>
+<circle cx="796" cy="165" r="95" fill="#e9ebef" stroke="#1c1f26" stroke-width="1.5"/>
+<circle cx="796" cy="165" r="70" fill="#fff" stroke="#1c1f26" stroke-width="1.2"/>
+<rect x="782.0" y="91.0" width="28" height="24" fill="#d5d8de" fill-opacity="1" stroke="#1c1f26" stroke-width="1" transform="rotate(0 796.0 103.0)"/>
+<rect x="844.0" y="153.0" width="28" height="24" fill="#7c3aed" fill-opacity="0.9" stroke="#1c1f26" stroke-width="1" transform="rotate(90 858.0 165.0)"/>
+<text x="858.0" y="170.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">N</text>
+<rect x="782.0" y="215.0" width="28" height="24" fill="#d5d8de" fill-opacity="1" stroke="#1c1f26" stroke-width="1" transform="rotate(-180 796.0 227.0)"/>
+<rect x="720.0" y="153.0" width="28" height="24" fill="#7c3aed" fill-opacity="0.9" stroke="#1c1f26" stroke-width="1" transform="rotate(-90 734.0 165.0)"/>
+<text x="734.0" y="170.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">S</text>
+<text x="796" y="61" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">A</text>
+<text x="908" y="170" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">B</text>
+<line x1="830.0" y1="165.0" x2="796.0" y2="165.0" stroke="#64a5e6" stroke-width="18" stroke-linecap="round"/>
+<line x1="796.0" y1="165.0" x2="762.0" y2="165.0" stroke="#e57373" stroke-width="18" stroke-linecap="round"/>
+<text x="762.0" y="170.0" font-size="12" fill="#1c1f26" text-anchor="middle" font-weight="bold">N</text>
+<text x="830.0" y="170.0" font-size="12" fill="#1c1f26" text-anchor="middle" font-weight="bold">S</text>
+<text x="796" y="292" font-size="14" fill="#1c1f26" text-anchor="middle" font-weight="bold">krok 4: B−</text>
+<text x="460.0" y="320" font-size="13" fill="#555" text-anchor="middle" font-weight="normal">Postupným spínáním fází A+, B+, A−, B− se rotor otáčí po krocích 90° (zjednodušený dvoufázový motor s magnetem)</text>
+</svg>
