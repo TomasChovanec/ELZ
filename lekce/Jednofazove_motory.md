@@ -53,7 +53,7 @@ Trojfázový asynchronní motor lze provozovat i na jednofázové síti. Vinutí
 
 - Kapacita běhového kondenzátoru je orientačně **70 µF na 1 kW** výkonu motoru (při 230 V, 50 Hz).
 - Motor dává jen asi **60 až 70 %** svého jmenovitého výkonu a má menší záběrný moment. Pro těžší rozběh se přidává rozběhový kondenzátor.
-- Směr otáčení se změní přepojením kondenzátoru na druhý vrchol trojúhelníku.
+- Směr otáčení se změní tak, že se kondenzátor odpojí od vodiče L a připojí na vodič N (druhý konec zůstane na třetím vrcholu trojúhelníku).
 - Použití: kutilské stroje (cirkulárky, brusky, míchačky) v místech bez trojfázové přípojky. Lepší řešení je **jednofázový frekvenční měnič** s trojfázovým výstupem, který dodá plný výkon a umožní řídit otáčky.
 
 ## Porovnání s trojfázovým motorem
