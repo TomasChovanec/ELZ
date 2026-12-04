@@ -135,33 +135,6 @@ $$
 
 Výsledek odpovídá údaji na štítku (rozdíl je dán zaokrouhlením proudu a účiníku).
 
-## Krytí elektrických strojů (IP)
-
-Stupeň krytí udává, jak je stroj chráněn proti **dotyku a vniknutí cizích těles** (první číslice) a proti **vniknutí vody** (druhá číslice). Označuje se písmeny **IP** (International Protection) a dvěma číslicemi, například **IP55**.
-
-| Číslice | 1. číslice – ochrana před dotykem a cizími tělesy | 2. číslice – ochrana před vodou |
-|---|---|---|
-| 0 | bez ochrany | bez ochrany |
-| 1 | tělesa větší než 50 mm (hřbet ruky) | svisle kapající voda |
-| 2 | tělesa větší než 12,5 mm (prst) | kapající voda při naklonění do 15° |
-| 3 | tělesa větší než 2,5 mm (nástroj) | kropení (déšť do 60° od svislice) |
-| 4 | tělesa větší než 1 mm (drát) | stříkající voda ze všech směrů |
-| 5 | chráněno před prachem (prach nesmí ovlivnit funkci) | tryskající voda |
-| 6 | prachotěsné | silně tryskající voda |
-| 7 | – | dočasné ponoření |
-| 8 | – | trvalé ponoření |
-| 9 | – | vysokotlaké čištění horkou vodou (značí se 9K) |
-
-Pokud se jedna z ochran neudává, píše se místo číslice **X** (například IPX4).
-
-Typické hodnoty u strojů:
-
-- **IP23** – otevřený stroj chlazený vzduchem procházejícím vnitřkem, do suchých a čistých prostor,
-- **IP44, IP54** – uzavřené motory pro běžné dílny a venkovní prostředí pod přístřeškem,
-- **IP55** – nejběžnější uzavřený průmyslový motor,
-- **IP65, IP66** – prašné a mokré provozy, potravinářství,
-- **IP68** – ponorná čerpadla.
-
 ## Chlazení, druhy provozu, tvary a izolace
 
 ### Chlazení (IC)
