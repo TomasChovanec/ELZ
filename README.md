@@ -40,6 +40,25 @@ S jakýmikoli dotazy mě prosím kontaktujte na mailu [tomas.chovanec@frengp.cz]
 ## Točivé stroje
 - [Úvod do točivých strojů](/lekce/Tocive_stroje_uvod.md)
 
+<!--- Nové kapitoly k motorům – po kontrole odkomentujte (smažte tento řádek a řádek s ukončením komentáře níže)
+- [Točivé magnetické pole](/lekce/Tocive_magneticke_pole.md)
+
+## Asynchronní motory
+- [Konstrukce a princip](/lekce/Asynchronni_motor_princip.md)
+- [Momentová charakteristika](/lekce/Asynchronni_motor_charakteristiky.md)
+- [Rozběh, řízení otáček a brzdění](/lekce/Asynchronni_motor_rozbeh.md)
+- [Jednofázové asynchronní motory](/lekce/Jednofazove_motory.md)
+
+## Synchronní stroje
+- [Alternátor](/lekce/Synchronni_stroje_alternator.md)
+- [Synchronní motor a motory s permanentními magnety](/lekce/Synchronni_motor.md)
+- [Krokové, lineární a servomotory](/lekce/Specialni_motory.md)
+
+## Stejnosměrné stroje
+- [Konstrukce, komutátor a dynamo](/lekce/Stejnosmerne_stroje_dynamo.md)
+- [Stejnosměrné motory a univerzální motor](/lekce/Stejnosmerne_motory.md)
+--->
+
 <!---
 
 
