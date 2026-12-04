@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Momentová charakteristika asynchronního motoru</title>
+<style>
+:root{
+  --bg:#ffffff; --panel:#ffffff; --text:#1c1f26; --muted:#6b7280; --line:#e5e7eb; --grid:#eef0f3;
+  --m:#2a78d6; --i:#eb6834; --load:#1baf7a; --ref:#b9bcc4; --pt:#1c1f26;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#15171c; --panel:#1b1e25; --text:#eceef2; --muted:#9aa1ad; --line:#2c303a; --grid:#242832;
+    --m:#60a5fa; --i:#fb923c; --load:#4ade80; --ref:#4b5160; --pt:#eceef2; }
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--text);font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;line-height:1.5;padding:16px}
+main{max-width:900px;margin:0 auto}
+h1{font-size:1.35rem;margin:0 0 4px}
+.sub{color:var(--muted);margin:0 0 14px;font-size:.95rem}
+.card{display:grid;grid-template-columns:3fr 2fr;border:1px solid var(--line);border-radius:16px;background:var(--panel);overflow:hidden}
+@media(max-width:760px){.card{grid-template-columns:1fr}}
+.pane{padding:14px}
+.pane+.pane{border-left:1px solid var(--line)}
+@media(max-width:760px){.pane+.pane{border-left:0;border-top:1px solid var(--line)}}
+canvas{width:100%;height:auto;display:block}
+.ctrl{display:grid;grid-template-columns:1fr 60px;gap:2px 10px;align-items:center;font-size:.9rem;margin-bottom:10px}
+.ctrl label{grid-column:1/3}
+.ctrl output{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+input[type=range]{width:100%}
+.opt{display:flex;flex-direction:column;gap:4px;font-size:.9rem;margin:6px 0 12px}
+.opt label{display:flex;gap:6px;align-items:center;cursor:pointer}
+table{width:100%;border-collapse:collapse;font-size:.88rem;font-variant-numeric:tabular-nums}
+td{padding:3px 0;border-bottom:1px solid var(--line)}
+td:last-child{text-align:right;font-weight:600}
+.note{font-size:.85rem;color:var(--muted);margin-top:10px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.82rem;color:var(--muted);margin:4px 0 0 4px}
+.sw{display:inline-block;width:14px;height:4px;border-radius:2px;vertical-align:middle;margin-right:5px}
+</style>
+</head>
+<body>
+<main>
+<h1>Momentová charakteristika asynchronního motoru</h1>
+<p class="sub">Moment a proud motoru v závislosti na otáčkách. Pracovní bod leží v průsečíku momentu motoru a zátěžného momentu.</p>
+<div class="card">
+  <div class="pane">
+    <canvas id="cm" width="560" height="330" aria-label="Momentová charakteristika"></canvas>
+    <div class="legend"><span><span class="sw" style="background:var(--m)"></span>moment motoru M</span><span><span class="sw" style="background:var(--load)"></span>zátěžný moment M<sub>zát</sub></span><span><span class="sw" style="background:var(--ref)"></span>výchozí motor</span></div>
+    <canvas id="ci" width="560" height="200" aria-label="Proudová charakteristika" style="margin-top:8px"></canvas>
+    <div class="legend"><span><span class="sw" style="background:var(--i)"></span>proud statoru I</span></div>
+  </div>
+  <div class="pane">
+    <div class="ctrl"><label for="k">odpor rotoru R<sub>2</sub> (násobek)</label><input id="k" type="range" min="0.5" max="8" step="0.1" value="1"><output id="ko"></output></div>
+    <div class="ctrl"><label for="u">napájecí napětí U (% U<sub>n</sub>)</label><input id="u" type="range" min="40" max="110" step="1" value="100"><output id="uo"></output></div>
+    <div class="ctrl"><label for="ml">zátěžný moment (× M<sub>n</sub>)</label><input id="ml" type="range" min="0" max="2.5" step="0.05" value="1"><output id="mlo"></output></div>
+    <div class="opt">
+      <label><input type="radio" name="lt" value="c" checked> <span>stálý zátěžný moment (jeřáb, dopravník)</span></label>
+      <label><input type="radio" name="lt" value="f"> <span>ventilátorový moment M<sub>zát</sub> ~ n² (čerpadlo, ventilátor)</span></label>
+      <label><input type="checkbox" id="deep"> <span>rotor s hlubokou drážkou (vliv vytlačení proudu)</span></label>
+    </div>
+    <table id="tab"></table>
+    <p class="note" id="note"></p>
+  </div>
+</div>
+</main>
+<script>
+const cs = getComputedStyle(document.documentElement), col = n => cs.getPropertyValue(n).trim();
+const $ = id => document.getElementById(id);
+// náhradní schéma v poměrných jednotkách (zjednodušené, příčná větev na svorkách)
+const R1 = 0.02, XK = 0.14, XM = 3.0, R2 = 0.035;
+function point(s, k, u, deep){
+  const r2 = R2 * k * (deep ? (1 + 1.3 * Math.abs(s)) : 1);
+  const re = R1 + r2 / s, im = XK, z2 = re*re + im*im;
+  const i2re = u * re / z2, i2im = -u * im / z2;       // I2 = U / (re + j·XK)
+  const i1re = i2re, i1im = i2im - u / XM;             // + magnetizační proud
+  const I2 = Math.sqrt(i2re*i2re + i2im*i2im);
+  return { M: I2*I2 * r2 / s, I: Math.hypot(i1re, i1im) };
+}
+const REF = point(0.04, 1, 1, false), MN = REF.M, IN = REF.I;
+function curve(k, u, deep){
+  const pts = [];
+  for (let j = 0; j <= 400; j++){ const n = j / 400 * 0.999, s = 1 - n; const p = point(s, k, u, deep); pts.push({ n, s, M: p.M / MN, I: p.I / IN }); }
+  return pts;
+}
+function load(n, ml, type){ return type === 'f' ? ml * n * n : ml; }
+function axes(ctx, W, H, L, B, ymax, ylab, ystep){
+  ctx.clearRect(0, 0, W, H);
+  ctx.font = '12px Segoe UI, sans-serif'; ctx.fillStyle = col('--muted'); ctx.strokeStyle = col('--grid'); ctx.lineWidth = 1;
+  const T = 26, X = n => L + (W - L - 14) * n, Y = v => H - B - (H - B - T) * v / ymax;
+  for (let v = 0; v <= ymax + 1e-9; v += ystep){ ctx.beginPath(); ctx.moveTo(L, Y(v)); ctx.lineTo(W - 14, Y(v)); ctx.stroke(); ctx.textAlign = 'right'; ctx.fillText(v.toFixed(v % 1 ? 1 : 0), L - 6, Y(v) + 4); }
+  for (let n = 0; n <= 1.0001; n += 0.2){ ctx.beginPath(); ctx.moveTo(X(n), T); ctx.lineTo(X(n), H - B); ctx.stroke(); ctx.textAlign = 'center'; ctx.fillText(Math.round(n * 100) + ' %', X(n), H - B + 16); }
+  ctx.textAlign = 'left'; ctx.fillText(ylab, 4, 12);
+  ctx.textAlign = 'right'; ctx.fillText('n / nₛ', W - 14, H - 4);
+  return { X, Y };
+}
+function line(ctx, pts, X, Y, key, c, w, dash){
+  ctx.strokeStyle = c; ctx.lineWidth = w; ctx.setLineDash(dash || []); ctx.beginPath();
+  pts.forEach((p, j) => { const x = X(p.n), y = Y(Math.min(p[key], 99)); j ? ctx.lineTo(x, y) : ctx.moveTo(x, y); });
+  ctx.stroke(); ctx.setLineDash([]);
+}
+function dot(ctx, x, y, c, r){ ctx.fillStyle = c; ctx.beginPath(); ctx.arc(x, y, r || 5, 0, 2 * Math.PI); ctx.fill(); }
+function draw(){
+  const k = +$('k').value, u = +$('u').value / 100, ml = +$('ml').value, deep = $('deep').checked;
+  const type = document.querySelector('input[name=lt]:checked').value;
+  $('ko').textContent = k.toFixed(1) + '×'; $('uo').textContent = Math.round(u * 100) + ' %'; $('mlo').textContent = ml.toFixed(2);
+  const pts = curve(k, u, deep), ref = curve(1, 1, false);
+  // moment
+  const cm = $('cm'), mx = cm.getContext('2d');
+  const A = axes(mx, cm.width, cm.height, 40, 26, 4, 'M / Mₙ', 0.5);
+  line(mx, ref, A.X, A.Y, 'M', col('--ref'), 2, [5, 4]);
+  line(mx, pts, A.X, A.Y, 'M', col('--m'), 3);
+  mx.strokeStyle = col('--load'); mx.lineWidth = 2.5; mx.beginPath();
+  for (let j = 0; j <= 100; j++){ const n = j / 100, x = A.X(n), y = A.Y(load(n, ml, type)); j ? mx.lineTo(x, y) : mx.moveTo(x, y); }
+  mx.stroke();
+  // význačné body
+  let imax = 0; pts.forEach((p, j) => { if (p.M > pts[imax].M) imax = j; });
+  const pz = pts[0], pk = pts[imax];
+  dot(mx, A.X(pz.n), A.Y(pz.M), col('--m')); dot(mx, A.X(pk.n), A.Y(pk.M), col('--m'));
+  mx.fillStyle = col('--m'); mx.font = 'bold 12px Segoe UI, sans-serif'; mx.textAlign = 'left';
+  mx.fillText('Mz', A.X(pz.n) + 8, A.Y(pz.M) - 6); mx.fillText('Mmax', A.X(pk.n) + 8, A.Y(pk.M) - 8);
+  // stabilní oblast vyznačit
+  mx.fillStyle = col('--muted'); mx.font = '11px Segoe UI, sans-serif'; mx.textAlign = 'center';
+  mx.fillText('nestabilní oblast', A.X(pk.n / 2), A.Y(3.75)); mx.fillText('stabilní', A.X((pk.n + 1) / 2), A.Y(3.75));
+  mx.strokeStyle = col('--ref'); mx.setLineDash([2, 3]); mx.beginPath(); mx.moveTo(A.X(pk.n), 26); mx.lineTo(A.X(pk.n), cm.height - 26); mx.stroke(); mx.setLineDash([]);
+  // pracovní bod: nejvyšší otáčky, kde M motoru klesá pod zátěž
+  let wp = null;
+  for (let j = pts.length - 1; j > 0; j--){
+    const d1 = pts[j].M - load(pts[j].n, ml, type), d0 = pts[j - 1].M - load(pts[j - 1].n, ml, type);
+    if (d1 <= 0 && d0 > 0){ wp = pts[j]; break; }
+  }
+  const startOK = pts[0].M > load(0, ml, type);
+  // proud
+  const ci = $('ci'), ix = ci.getContext('2d');
+  const B2 = axes(ix, ci.width, ci.height, 40, 26, 8, 'I / Iₙ', 2);
+  line(ix, ref, B2.X, B2.Y, 'I', col('--ref'), 2, [5, 4]);
+  line(ix, pts, B2.X, B2.Y, 'I', col('--i'), 3);
+  dot(ix, B2.X(pz.n), B2.Y(pz.I), col('--i'));
+  ix.fillStyle = col('--i'); ix.font = 'bold 12px Segoe UI, sans-serif'; ix.textAlign = 'left'; ix.fillText('Iz', B2.X(pz.n) + 8, B2.Y(pz.I) + 4);
+  let rows = [['záběrný moment M<sub>z</sub> / M<sub>n</sub>', pz.M.toFixed(2)], ['záběrový proud I<sub>z</sub> / I<sub>n</sub>', pz.I.toFixed(1)],
+              ['maximální (zvratný) moment / M<sub>n</sub>', pk.M.toFixed(2)], ['zvratný skluz s<sub>k</sub>', (pk.s * 100).toFixed(0) + ' %']];
+  let note = '';
+  if (wp && startOK){
+    dot(mx, A.X(wp.n), A.Y(wp.M), col('--pt'), 6); dot(ix, B2.X(wp.n), B2.Y(wp.I), col('--pt'), 6);
+    rows.push(['pracovní bod: skluz s', (wp.s * 100).toFixed(1) + ' %'], ['otáčky (4 póly, 50 Hz)', Math.round(1500 * wp.n) + ' min⁻¹'], ['proud I / I<sub>n</sub>', wp.I.toFixed(2)]);
+    if (wp.I > 1.15) note = 'Proud je větší než jmenovitý – motor je přetížený a bude se přehřívat.';
+  } else if (!startOK){
+    note = 'Záběrný moment je menší než zátěžný moment: motor se <b>nerozběhne</b>, stojí a odebírá záběrový proud.';
+    rows.push(['pracovní bod', '–']);
+  } else {
+    note = 'Zátěžný moment je větší než maximální moment: motor se <b>zastaví</b> (překlopí se přes zvrat).';
+    rows.push(['pracovní bod', '–']);
+  }
+  if (deep) note += (note ? ' ' : '') + 'Hluboká drážka zvětšuje odpor rotoru jen při rozběhu (vysoká frekvence v rotoru): záběrný moment roste, záběrový proud klesá a za chodu zůstává skluz malý.';
+  $('tab').innerHTML = rows.map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('');
+  $('note').innerHTML = note;
+}
+document.querySelectorAll('input').forEach(e => e.addEventListener('input', draw));
+draw();
+</script>
+</body>
+</html>
