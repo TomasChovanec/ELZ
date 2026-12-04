@@ -37,6 +37,9 @@ S jakýmikoli dotazy mě prosím kontaktujte na mailu [tomas.chovanec@frengp.cz]
 - [Hodinový úhel, paralelní chod](/lekce/Transformatory_spojeni.md)
 - [Speciální transformátory](/lekce/Transformatory_specialni.md)
 
+## Točivé stroje
+- [Úvod do točivých strojů](/lekce/Tocive_stroje_uvod.md)
+
 <!---
 
 
