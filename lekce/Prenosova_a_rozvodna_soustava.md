@@ -32,9 +32,9 @@ Vodiče venkovních vedení musí dobře vést proud a zároveň vydržet velkou
 
 ## Svazkové vodiče
 
-U vedení 220 kV a 400 kV tvoří jednu fázi **svazek 2, 3 nebo 4 vodičů**, které drží ve vzdálenosti asi 40 cm od sebe **distanční rozpěrky**. V ČR se na vedeních 400 kV používají nejčastěji **svazky tří vodičů AlFe**.
+U vedení 220 kV a 400 kV tvoří jednu fázi **svazek 2 nebo 3 vodičů**, které drží ve vzdálenosti asi 40 cm od sebe **distanční rozpěrky**. V ČR se na vedeních 400 kV používají **svazky tří vodičů AlFe**.
 
-<img width="860" alt="Svazkové vodiče" src="../files/svazkove_vodice.svg" />
+<img width="660" alt="Svazkové vodiče" src="../files/svazkove_vodice.svg" />
 
 Důvody použití svazkových vodičů:
 
@@ -120,7 +120,7 @@ Rozvodny mohou být **venkovní** (vzduch jako izolace, potřebují velkou ploch
 
 <details>
 <summary>Zobrazit odpověď</summary>
-<p>Jedna fáze tvořená 2 až 4 vodiči drženými distančními rozpěrkami ve vzdálenosti asi 40 cm. Svazek se chová jako vodič velkého průměru: omezuje korónu (ztráty a rušení), zmenšuje indukčnost vedení a zvětšuje jeho přenosovou schopnost.</p>
+<p>Jedna fáze tvořená 2 nebo 3 vodiči drženými distančními rozpěrkami ve vzdálenosti asi 40 cm. Svazek se chová jako vodič velkého průměru: omezuje korónu (ztráty a rušení), zmenšuje indukčnost vedení a zvětšuje jeho přenosovou schopnost.</p>
 </details>
 
 ---
