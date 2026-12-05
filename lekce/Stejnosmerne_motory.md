@@ -70,7 +70,7 @@ Sériový motor funguje i **na střídavý proud**. Kotvou i budicím vinutím t
 
 <img width="640" alt="Rozebraná vrtačka s univerzálním motorem" src="https://upload.wikimedia.org/wikipedia/commons/f/f0/Drill_Open.JPG" />
 
-*Otevřená elektrická vrtačka: uprostřed kotva univerzálního motoru s komutátorem, kolem ní stator s budicím vinutím, vpředu převodovka a vzadu kartáče. Foto: Quichot, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Drill_Open.JPG), volné dílo (public domain).*
+*Otevřená elektrická vrtačka s univerzálním motorem: je vidět kotva s komutátorem a stator s budicím vinutím. Foto: Quichot, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Drill_Open.JPG), volné dílo (public domain).*
 
 Úpravy pro střídavý proud: **celý magnetický obvod** (i stator) je **složený z plechů** kvůli vířivým proudům, budicí vinutí má málo závitů (aby jeho reaktance příliš neomezovala proud).
 
