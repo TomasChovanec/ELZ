@@ -56,7 +56,7 @@ Elektrárna se rozbíhá při rychlosti asi 3 m/s, jmenovitého výkonu dosáhne
 - **Síťová (on-grid)** elektrárna dodává přebytky do sítě přes **obousměrný elektroměr**. **Ostrovní (off-grid)** systém není připojen k síti a potřebuje **baterie** (chaty, odlehlá místa).
 - **Hybridní** systém kombinuje obojí – s baterií, která ukládá polední přebytky na večer.
 
-V ČR je instalováno přes 5 GW fotovoltaických elektráren, převážně na střechách rodinných domů a firem, a výkon stále rychle roste. Fotovoltaika vyrobila v roce 2025 asi 4,7 TWh.
+Instalovaný výkon fotovoltaických elektráren v ČR už převýšil výkon jaderných elektráren (přes 4 GW), většina je na střechách rodinných domů a firem, a stále rychle roste. Fotovoltaika vyrobila v roce 2025 asi 4,7 TWh.
 
 - **Výhody**: bez paliva, emisí a hluku, bez pohyblivých částí, výroba v místě spotřeby, klesající cena.
 - **Nevýhody**: výroba jen ve dne a hlavně v létě (v ČR se ročně vyrobí asi 1000 až 1100 kWh z 1 kWp), nemožnost řídit výrobu, polední přebytky v síti, střídače přes měniče nedodávají setrvačnost.
