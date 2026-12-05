@@ -44,9 +44,9 @@ input[type=range]{width:120px}
 <div class="card">
   <div class="pane"><canvas id="stator" width="440" height="440" aria-label="Stator se třemi cívkami a výsledným polem"></canvas>
     <div class="legend">
-      <span><span class="sw" style="background:var(--u)"></span>pole cívky U</span>
-      <span><span class="sw" style="background:var(--v)"></span>pole cívky V</span>
-      <span><span class="sw" style="background:var(--w)"></span>pole cívky W</span>
+      <span><span class="sw" style="background:var(--u)"></span>cívky U</span>
+      <span><span class="sw" style="background:var(--v)"></span>cívky V</span>
+      <span><span class="sw" style="background:var(--w)"></span>cívky W</span>
       <span><span class="sw" style="background:var(--res)"></span>výsledné pole</span>
     </div>
   </div>
@@ -102,55 +102,64 @@ function drawStator(th){
   sx.fillStyle = col('--stator'); sx.beginPath(); sx.arc(cx, cy, R, 0, 2*Math.PI); sx.arc(cx, cy, r, 0, 2*Math.PI, true); sx.fill();
   const names = ['U', 'V', 'W'], cc = [col('--u'), col('--v'), col('--w')];
   const i = currents(th);
-  if (p === 1){
-    for (let k = 0; k < 3; k++){
-      const a = AX[k], ca = Math.cos(a), sa = -Math.sin(a);
-      // cívka – dvě strany na obvodu
+  const P = (ang) => [cx + Math.cos(ang), cy - Math.sin(ang)];
+  // cívky: každá fáze má p cívek, osa cívky j je v úhlu (AX[k] + 2πj)/p, cívka zabírá 180°/p
+  for (let k = 0; k < 3; k++){
+    for (let j = 0; j < p; j++){
+      const axis = (AX[k] + 2*Math.PI*j) / p;
       for (const sgn of [1, -1]){
-        const ang = a + sgn*Math.PI/2, x = cx + (r - 2)*Math.cos(ang), y = cy - (r - 2)*Math.sin(ang);
-        sx.fillStyle = cc[k]; sx.beginPath(); sx.arc(x, y, 11, 0, 2*Math.PI); sx.fill();
-        const cur = i[k]*sgn;  // tečka = proud ven z nákresny
+        const ang = axis + sgn*Math.PI/(2*p);
+        const x = cx + (r - 2)*Math.cos(ang), y = cy - (r - 2)*Math.sin(ang);
+        const rad = p === 1 ? 11 : (p === 2 ? 9 : 8);
+        sx.fillStyle = cc[k]; sx.beginPath(); sx.arc(x, y, rad, 0, 2*Math.PI); sx.fill();
+        const cur = i[k]*sgn;   // tečka = proud před nákresnu, křížek = za nákresnu
         sx.strokeStyle = col('--panel'); sx.fillStyle = col('--panel'); sx.lineWidth = 2;
         if (Math.abs(cur) > 0.15){
-          if (cur > 0){ sx.beginPath(); sx.arc(x, y, 3, 0, 2*Math.PI); sx.fill(); }
-          else { sx.beginPath(); sx.moveTo(x-5, y-5); sx.lineTo(x+5, y+5); sx.moveTo(x-5, y+5); sx.lineTo(x+5, y-5); sx.stroke(); }
+          const q = rad*0.45;
+          if (cur > 0){ sx.beginPath(); sx.arc(x, y, 2.6, 0, 2*Math.PI); sx.fill(); }
+          else { sx.beginPath(); sx.moveTo(x-q, y-q); sx.lineTo(x+q, y+q); sx.moveTo(x-q, y+q); sx.lineTo(x+q, y-q); sx.stroke(); }
         }
       }
-      // osa cívky a popisek
-      sx.save(); sx.strokeStyle = cc[k]; sx.globalAlpha = .35; sx.setLineDash([4, 5]);
-      sx.beginPath(); sx.moveTo(cx - r*ca, cy - r*sa); sx.lineTo(cx + r*ca, cy + r*sa); sx.stroke(); sx.restore();
-      sx.fillStyle = cc[k]; sx.font = 'bold 15px Segoe UI, sans-serif'; sx.textAlign = 'center'; sx.textBaseline = 'middle';
-      sx.fillText(names[k], cx + (R + 14)*ca, cy + (R + 14)*sa);
-      // pole jednotlivé cívky
-      arrow(sx, cx, cy, cx + S*i[k]*ca, cy + S*i[k]*sa, cc[k], 3);
+      // osa cívky a popisek fáze
+      const ca = Math.cos(axis), sa = -Math.sin(axis);
+      if (p === 1){
+        sx.save(); sx.strokeStyle = cc[k]; sx.globalAlpha = .35; sx.setLineDash([4, 5]);
+        sx.beginPath(); sx.moveTo(cx - r*ca, cy - r*sa); sx.lineTo(cx + r*ca, cy + r*sa); sx.stroke(); sx.restore();
+      }
+      if (p === 1){ sx.fillStyle = cc[k]; sx.font = 'bold 15px Segoe UI, sans-serif'; sx.textAlign = 'center'; sx.textBaseline = 'middle';
+        sx.fillText(names[k], cx + (R + 14)*ca, cy + (R + 14)*sa); }
     }
-    let bx = 0, by = 0;
-    for (let k = 0; k < 3; k++){ bx += i[k]*Math.cos(AX[k]); by += i[k]*Math.sin(AX[k]); }
+  }
+  // výsledné pole
+  let bx = 0, by = 0;
+  for (let k = 0; k < 3; k++){ bx += i[k]*Math.cos(AX[k]); by += i[k]*Math.sin(AX[k]); }
+  const el = Math.atan2(by, bx), mag = Math.hypot(bx, by);
+  if (p === 1){
+    for (let k = 0; k < 3; k++) arrow(sx, cx, cy, cx + S*i[k]*Math.cos(AX[k]), cy - S*i[k]*Math.sin(AX[k]), cc[k], 3);
     if ($('single').checked){
-      // dvě protiběžná pole poloviční velikosti
       arrow(sx, cx, cy, cx + S*0.5*Math.cos(th), cy - S*0.5*Math.sin(th), col('--res'), 2, [5, 4]);
       arrow(sx, cx, cy, cx + S*0.5*Math.cos(-th), cy - S*0.5*Math.sin(-th), col('--res'), 2, [5, 4]);
     }
-    arrow(sx, cx, cy, cx + S*bx, cy - S*by, col('--res'), 5);
-    // stopa konce vektoru
-    sx.save(); sx.strokeStyle = col('--res'); sx.globalAlpha = .25; sx.setLineDash([3, 4]);
-    sx.beginPath(); sx.arc(cx, cy, S*1.5, 0, 2*Math.PI); sx.stroke(); sx.restore();
-  } else {
-    // vícepólový stroj: póly výsledného pole na obvodu, otáčejí se p× pomaleji
-    let bx = 0, by = 0;
-    for (let k = 0; k < 3; k++){ bx += i[k]*Math.cos(AX[k]); by += i[k]*Math.sin(AX[k]); }
-    const el = Math.atan2(by, bx), mag = Math.hypot(bx, by), mech = el / p;
-    for (let k = 0; k < 2*p; k++){
-      const ang = mech + k*Math.PI/p, x = cx + (r - 40)*Math.cos(ang), y = cy - (r - 40)*Math.sin(ang);
-      const isN = k % 2 === 0;
-      sx.fillStyle = isN ? '#e57373' : '#64a5e6'; sx.globalAlpha = Math.min(1, .3 + mag/1.5);
-      sx.beginPath(); sx.arc(x, y, 22, 0, 2*Math.PI); sx.fill(); sx.globalAlpha = 1;
-      sx.fillStyle = '#1c1f26'; sx.font = 'bold 16px Segoe UI, sans-serif'; sx.textAlign = 'center'; sx.textBaseline = 'middle';
+  }
+  // šipky výsledného pole: p šipek míří k severním pólům statoru
+  for (let j = 0; j < p; j++){
+    const a = el/p + 2*Math.PI*j/p;
+    arrow(sx, cx, cy, cx + S*mag*Math.cos(a), cy - S*mag*Math.sin(a), col('--res'), 5);
+  }
+  sx.save(); sx.strokeStyle = col('--res'); sx.globalAlpha = .25; sx.setLineDash([3, 4]);
+  sx.beginPath(); sx.arc(cx, cy, S*1.5, 0, 2*Math.PI); sx.stroke(); sx.restore();
+  // póly výsledného pole na vnitřním obvodu statoru
+  if (mag > 0.3){
+    for (let j = 0; j < 2*p; j++){
+      const a = el/p + Math.PI*j/p, isN = j % 2 === 0;
+      const x = cx + 176*Math.cos(a), y = cy - 176*Math.sin(a);
+      sx.fillStyle = isN ? '#d9534f' : '#3b82c4'; sx.beginPath(); sx.arc(x, y, 11, 0, 2*Math.PI); sx.fill(); sx.fillStyle = '#fff'; sx.font = 'bold 13px Segoe UI, sans-serif'; sx.textAlign = 'center'; sx.textBaseline = 'middle';
       sx.fillText(isN ? 'N' : 'S', x, y);
     }
-    arrow(sx, cx, cy, cx + 95*Math.cos(mech), cy - 95*Math.sin(mech), col('--res'), 4);
+  }
+  if (p > 1){
     sx.fillStyle = col('--muted'); sx.font = '13px Segoe UI, sans-serif'; sx.textAlign = 'center';
-    sx.fillText(`${2*p} póly – za 1 periodu proudu se pole otočí o 1/${p} otáčky`, cx, cy + R + 30 > W ? W - 8 : W - 8);
+    sx.fillText(`${2*p} póly – za 1 periodu proudu se pole otočí o 1/${p} otáčky`, cx, W - 8);
   }
 }
 function drawPlot(th){
