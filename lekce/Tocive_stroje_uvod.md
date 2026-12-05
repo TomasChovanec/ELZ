@@ -102,7 +102,7 @@ Příklad: motor 1,5 kW s otáčkami 1440 min⁻¹ dává moment $$M = \dfrac{60
 
 ## Štítek stroje
 
-Každý stroj má **výkonový štítek** s jmenovitými hodnotami. **Jmenovité hodnoty** jsou hodnoty, pro které je stroj navržen a při kterých může trvale pracovat, aniž by se přehřál.
+Každý stroj má **výrobní štítek** s jmenovitými hodnotami. **Jmenovité hodnoty** jsou hodnoty, pro které je stroj navržen a při kterých může trvale pracovat, aniž by se přehřál.
 
 <img width="600" alt="Štítek asynchronního motoru" src="../files/tocive_stitek.svg" />
 
