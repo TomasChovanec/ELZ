@@ -134,19 +134,33 @@ $$
 
 ### 2. Úbytek napětí
 
-Na odporu dlouhého vedení vzniká **úbytek napětí** a spotřebič dostane nižší napětí. V instalacích NN se doporučuje úbytek **do 3 % pro světelné a 5 % pro ostatní okruhy**.
+Na odporu a reaktanci dlouhého vedení vzniká **úbytek napětí** a spotřebič dostane nižší napětí. V instalacích NN se doporučuje úbytek **do 3 % pro světelné a 5 % pro ostatní okruhy**.
 
-Úbytek napětí jednofázového vedení délky $$l$$ (proud teče tam i zpět):
+Vodič délky $$l$$ má odpor $$R = \rho \cdot l / S$$ a reaktanci $$X = x \cdot l$$, kde $$x$$ je reaktance na jednotku délky (kabely NN asi 0,08 Ω/km, venkovní vedení asi 0,35 Ω/km).
 
-$$
-\large \Delta U = \frac{2 \cdot \rho \cdot l \cdot I}{S}
-$$
-
-a trojfázového vedení (při symetrickém zatížení):
+Úbytek napětí **jednofázového** vedení (proud teče fázovým vodičem tam a středním vodičem zpět, proto 2):
 
 $$
-\large \Delta U = \frac{\sqrt{3} \cdot \rho \cdot l \cdot I \cdot \cos\varphi}{S}
+\large \Delta U = 2 \cdot I \cdot (R \cos\varphi + X \sin\varphi)
 $$
+
+Úbytek **sdruženého** napětí **trojfázového** vedení při symetrickém zatížení (středním vodičem proud neteče, √3 je přepočet z fázového na sdružené napětí):
+
+$$
+\large \Delta U = \sqrt{3} \cdot I \cdot (R \cos\varphi + X \sin\varphi)
+$$
+
+Úbytek fázového napětí je $$I \cdot (R \cos\varphi + X \sin\varphi)$$. Výsledek porovnáváme se sdruženým napětím 400 V, resp. fázovým 230 V.
+
+Vztahy jsou přibližné: počítají rozdíl **velikostí** napětí na začátku a na konci vedení. Činná složka proudu vytváří úbytek hlavně na odporu R, jalová složka na reaktanci X.
+
+U kabelů NN malých průřezů (do asi 25 mm²) je X mnohem menší než R a člen $$X \sin\varphi$$ lze zanedbat. Pro odporovou zátěž ($$\cos\varphi = 1$$) pak platí jednoduché vztahy:
+
+$$
+\large \Delta U_{1f} = \frac{2 \cdot \rho \cdot l \cdot I}{S} \qquad \Delta U_{3f} = \frac{\sqrt{3} \cdot \rho \cdot l \cdot I}{S}
+$$
+
+Výpočet s $$\cos\varphi = 1$$ dává u malých průřezů bezpečný (horní) odhad úbytku.
 
 **Příklad:** přívod do dílny délky 40 m, proud 16 A, Cu 2,5 mm²:
 
