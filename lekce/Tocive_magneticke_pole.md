@@ -90,17 +90,6 @@ Směr otáčení pole závisí na **pořadí fází** (sledu fází). Pokud **pr
 
 Prohodit všechny tři fáze „dokola“ (L1 → L2 → L3 → L1) směr nezmění, sled fází zůstane stejný.
 
-## Pulzující pole a jednofázové motory
-
-Jedna cívka napájená jednofázovým proudem vytváří jen **pulzující pole**. Takové pole se dá matematicky rozložit na **dvě točivá pole poloviční velikosti, která se otáčejí proti sobě**. Stojící rotor je oběma poli tažen stejně silně na opačné strany, a proto se **sám nerozběhne**. Pokud ho ale roztočíme rukou, převládne pole otáčející se ve směru pohybu a motor se rozběhne do tohoto směru.
-
-Aby jednofázový motor vytvořil točivé pole sám, musí splnit obě podmínky ze začátku kapitoly. Používá se proto:
-
-- **pomocná fáze**: druhé vinutí posunuté o 90° prostorově, jehož proud je fázově posunutý **kondenzátorem**,
-- **stíněný pól**: část pólu je obepnutá závitem nakrátko, ve kterém se indukuje proud a tok pod ním se zpožďuje.
-
-Podrobněji se jednofázovými motory zabývá samostatná kapitola.
-
 ## Otázky k opakování
 
 **Jaké dvě podmínky musí být splněny, aby vzniklo točivé magnetické pole?**
@@ -153,15 +142,6 @@ Podrobněji se jednofázovými motory zabývá samostatná kapitola.
 <details>
 <summary>Zobrazit odpověď</summary>
 <p>Prohodím libovolné dva fázové přívody. Změní se sled fází a pole se začne otáčet opačně.</p>
-</details>
-
----
-
-**Proč se jednofázový motor bez pomocné fáze sám nerozběhne?**
-
-<details>
-<summary>Zobrazit odpověď</summary>
-<p>Jedna cívka vytváří jen pulzující pole, které lze rozložit na dvě stejně velká pole otáčející se proti sobě. Na stojící rotor působí obě stejně silně opačným směrem, takže výsledný moment je nulový.</p>
 </details>
 
 ---
