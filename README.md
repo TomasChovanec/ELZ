@@ -61,6 +61,24 @@ S jakýmikoli dotazy mě prosím kontaktujte na mailu [tomas.chovanec@frengp.cz]
 
 --->
 
+<!--- Elektroenergetika – po kontrole odkomentujte
+
+# Elektroenergetika
+- [Elektroenergetika a elektrizační soustava](/lekce/Elektrizacni_soustava.md)
+- [Denní odběrový diagram](/lekce/Denni_odberovy_diagram.md)
+- [Přenos a rozvod elektrické energie](/lekce/Prenosova_a_rozvodna_soustava.md)
+- [Způsoby provozování sítí podle uzlu zdroje](/lekce/Zpusoby_provozovani_siti.md)
+
+## Elektrárny
+- [Tepelné a jaderné elektrárny](/lekce/Elektrarny_tepelne_a_jaderne.md)
+- [Vodní elektrárny a turbíny](/lekce/Vodni_elektrarny.md)
+- [Větrné, fotovoltaické a biomasové elektrárny](/lekce/Alternativni_zdroje.md)
+
+## Vodiče a kabely
+- [Vodiče a kabely](/lekce/Vodice_a_kabely.md)
+
+--->
+
 <!---
 
 
