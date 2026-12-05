@@ -19,20 +19,16 @@ $$
 
 Každá cívka sama vytváří **pulzující pole**: má stálý směr (v ose cívky) a jeho velikost se mění se proudem, včetně změny znaménka. Pole všech tří cívek se ve středu statoru **vektorově sčítají**.
 
-<img width="900" alt="Výsledné pole ve čtyřech okamžicích" src="../files/tocive_pole_okamziky.svg" />
+<img width="980" alt="Průběhy proudů a póly statoru v sedmi okamžicích" src="../files/tocive_pole_prubehy.svg" />
 
-Na obrázku je výsledné pole ve čtyřech okamžicích:
+Na obrázku jsou průběhy proudů a stav statoru v sedmi okamžicích po 60°. Pól, jehož cívkou teče kladný proud, je severní (**N**), pól se záporným proudem jižní (**S**). Výsledné pole (modrá šipka) míří od N k S.
 
-- **t1 (0°)**: proud $$i_U$$ je největší, $$i_V$$ a $$i_W$$ jsou poloviční a záporné. Výsledné pole míří ve směru osy cívky U.
-- **t2 (60°)**: největší záporný proud má $$i_W$$, pole se pootočilo o 60°.
-- **t3 (120°)**: největší je $$i_V$$, pole míří ve směru osy cívky V.
-- **t4 (180°)**: pole se otočilo o půl otáčky.
+- **1**: $$i_U$$ je kladný, $$i_W$$ záporný, $$i_V$$ je nulový. Pól U je N, pól W je S.
+- **2**: $$i_U$$ je nulový, $$i_V$$ kladný, $$i_W$$ stále záporný. Pól N se přesunul z U na V, pole se pootočilo o 60°.
+- **3 až 6**: póly N a S se stejně střídavě posouvají dál, pole se v každém kroku pootočí o 60°.
+- **7**: stejný stav jako v okamžiku 1 – uplynula jedna perioda proudu.
 
 Za jednu periodu proudu se pole otočí o **celou otáčku**. Jeho velikost je přitom stále stejná, a to **1,5násobek** největšího pole jedné cívky.
-
-Stejný děj s póly statoru: v každém okamžiku je pól s kladným proudem severní (N), pól se záporným proudem jižní (S). Mezi dvěma sousedními okamžiky (60°) se dvojice N–S posune o jeden pól a výsledné pole se pootočí o 60°.
-
-<img width="980" alt="Průběhy proudů a póly statoru v sedmi okamžicích" src="../files/tocive_pole_prubehy.svg" />
 
 **Podmínky vzniku točivého pole:**
 
