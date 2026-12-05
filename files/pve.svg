@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" font-family="Segoe UI, Arial, sans-serif">
+<rect width="900" height="360" fill="#ffffff"/>
+<defs><marker id="aV" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2a78d6"/></marker><marker id="aI" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#eb6834"/></marker><marker id="aK" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1c1f26"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1baf7a"/></marker><marker id="mk4fa3e0" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4fa3e0"/></marker><marker id="mkd9534f" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9534f"/></marker></defs>
+<path d="M20,330 L20,110 L150,90 L260,110 L560,300 L880,300 L880,330 Z" fill="#e8e3d6" stroke="#1c1f26" stroke-width="1.5"/><path d="M40,105 Q100,140 170,100 L170,92 L40,92 Z" fill="#4fa3e0" fill-opacity="0.6"/><text x="105" y="80" font-size="13" fill="#1c1f26" text-anchor="middle" font-weight="bold">horní nádrž</text>
+<path d="M640,300 Q720,320 820,300 L820,292 L640,292 Z" fill="#4fa3e0" fill-opacity="0.6"/><text x="730" y="280" font-size="13" fill="#1c1f26" text-anchor="middle" font-weight="bold">dolní nádrž</text>
+<line x1="150.0" y1="108.0" x2="540.0" y2="300.0" stroke="#555" stroke-width="8"/>
+<rect x="520" y="285" width="60" height="40" rx="6" fill="#f4f5f7" stroke="#1c1f26" stroke-width="2"/><text x="550" y="310" font-size="12" fill="#1c1f26" text-anchor="middle" font-weight="bold">T/Č</text>
+<text x="550" y="345" font-size="12" fill="#1c1f26" text-anchor="middle" font-weight="normal">strojovna: reverzní turbína + motorgenerátor</text>
+<polyline points="300,150 420,210" fill="none" stroke="#4fa3e0" stroke-width="3" marker-end="url(#mk4fa3e0)"/>
+<text x="330" y="140" font-size="12" fill="#2a78d6" text-anchor="start" font-weight="normal">výroba ve špičce</text>
+<polyline points="440,260 320,200" fill="none" stroke="#d9534f" stroke-width="3" marker-end="url(#mkd9534f)"/>
+<text x="260" y="250" font-size="12" fill="#d9534f" text-anchor="start" font-weight="normal">čerpání při přebytku</text>
+<text x="450" y="30" font-size="15" fill="#1c1f26" text-anchor="middle" font-weight="bold">Přečerpávací vodní elektrárna</text>
+<text x="450" y="52" font-size="12" fill="#555" text-anchor="middle" font-weight="normal">spád H mezi hladinami, účinnost celého cyklu asi 75 %</text>
+</svg>
