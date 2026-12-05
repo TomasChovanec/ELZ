@@ -57,6 +57,10 @@ Nevýhody: moment při rozběhu je jen třetinový, takže Y/D se nehodí pro t�
 
 Softstartér plynule zvyšuje napětí na motoru pomocí **tyristorů** (fázové řízení, podobně jako stmívač). Proud i moment rostou postupně, rozběh je plynulý a bez rázů. Umí také **plynulý doběh**, který u čerpadel zabraňuje vodnímu rázu. Po rozběhu se tyristory obvykle přemostí stykačem. Softstartér **nemění frekvenci**, takže neumí řídit otáčky.
 
+Tyristor v každé půlperiodě sepne až se zpožděním o **úhel sepnutí α** a část sinusovky „ořízne“. Na začátku rozběhu je α velký a na motor se dostane jen malá část napětí. Během rozběhu se α zmenšuje, až motor dostane plné napětí sítě.
+
+<img width="980" alt="Fázové řízení napětí softstartérem při rozběhu" src="../files/softstarter_prubeh.svg" />
+
 ### Frekvenční měnič
 
 Frekvenční měnič mění **frekvenci i napětí** napájení motoru. Motor se rozbíhá od nízké frekvence, a proto má **malý proud a přitom plný moment**. Měnič je dnes nejběžnějším způsobem rozběhu i řízení otáček (viz dále).
