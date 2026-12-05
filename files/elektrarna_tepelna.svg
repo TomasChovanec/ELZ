@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="1000" height="470" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1000" height="470" fill="#ffffff"/>
+<defs><marker id="aV" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2a78d6"/></marker><marker id="aI" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#eb6834"/></marker><marker id="aK" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1c1f26"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1baf7a"/></marker><marker id="mkd9534f" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9534f"/></marker><marker id="mk2a78d6" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a78d6"/></marker><marker id="mk8a8f99" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a8f99"/></marker><marker id="mk6b4f3a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b4f3a"/></marker></defs>
+<rect x="20" y="330" width="110" height="50" rx="8" fill="#e9e2d8" stroke="#1c1f26" stroke-width="2"/><text x="75.0" y="355.0" font-size="13" fill="#1c1f26" text-anchor="middle" font-weight="bold">uhlí</text>
+<text x="75.0" y="372.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">zásobník</text>
+<rect x="160" y="330" width="90" height="50" rx="8" fill="#e9e2d8" stroke="#1c1f26" stroke-width="2"/><text x="205.0" y="360.0" font-size="13" fill="#1c1f26" text-anchor="middle" font-weight="bold">mlýn</text>
+<polyline points="130,355 158,355" fill="none" stroke="#6b4f3a" stroke-width="3" marker-end="url(#mk6b4f3a)"/>
+<rect x="280" y="110" width="150" height="280" rx="8" fill="#fbe3d6" stroke="#1c1f26" stroke-width="2"/><text x="355" y="135" font-size="15" fill="#1c1f26" text-anchor="middle" font-weight="bold">KOTEL</text>
+<polyline points="250,355 278,355" fill="none" stroke="#6b4f3a" stroke-width="3" marker-end="url(#mk6b4f3a)"/>
+<text x="355" y="370" font-size="11" fill="#1c1f26" text-anchor="middle" font-weight="normal">spalovací</text>
+<text x="355" y="384" font-size="11" fill="#1c1f26" text-anchor="middle" font-weight="normal">komora</text>
+<line x1="300.0" y1="170.0" x2="300.0" y2="320.0" stroke="#2a78d6" stroke-width="3"/>
+<line x1="328.0" y1="170.0" x2="328.0" y2="320.0" stroke="#2a78d6" stroke-width="3"/>
+<line x1="356.0" y1="170.0" x2="356.0" y2="320.0" stroke="#2a78d6" stroke-width="3"/>
+<line x1="384.0" y1="170.0" x2="384.0" y2="320.0" stroke="#2a78d6" stroke-width="3"/>
+<line x1="412.0" y1="170.0" x2="412.0" y2="320.0" stroke="#2a78d6" stroke-width="3"/>
+<text x="355" y="160" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">výparník a přehřívák</text>
+<polyline points="410,170 410,90 520,90 520,200" fill="none" stroke="#d9534f" stroke-width="3" marker-end="url(#mkd9534f)"/>
+<text x="470" y="82" font-size="12" fill="#d9534f" text-anchor="middle" font-weight="normal">přehřátá pára ≈ 540 °C</text>
+<path d="M505,218 L575,200 L575,280 L505,262 Z" fill="#dfe3ea" stroke="#1c1f26" stroke-width="2"/><text x="540" y="245" font-size="12" fill="#1c1f26" text-anchor="middle" font-weight="bold">turbína</text>
+<line x1="575.0" y1="240.0" x2="605.0" y2="240.0" stroke="#1c1f26" stroke-width="5"/>
+<circle cx="630" cy="240" r="25" fill="#fff" stroke="#1c1f26" stroke-width="2"/><text x="630" y="246" font-size="17" fill="#1c1f26" text-anchor="middle" font-weight="bold">G</text>
+<line x1="655.0" y1="240.0" x2="680.0" y2="240.0" stroke="#1c1f26" stroke-width="2"/>
+<circle cx="689.2" cy="240" r="13" fill="none" stroke="#1c1f26" stroke-width="2"/><circle cx="704.8" cy="240" r="13" fill="none" stroke="#1c1f26" stroke-width="2"/>
+<line x1="713.0" y1="240.0" x2="745.0" y2="240.0" stroke="#1c1f26" stroke-width="2"/>
+<text x="697" y="218" font-size="11" fill="#1c1f26" text-anchor="middle" font-weight="normal">blokové trafo</text>
+<text x="747" y="256" font-size="11" fill="#1c1f26" text-anchor="start" font-weight="normal">do sítě</text>
+<rect x="510" y="330" width="100" height="60" rx="8" fill="#e3eefb" stroke="#1c1f26" stroke-width="2"/><text x="560.0" y="365.0" font-size="13" fill="#1c1f26" text-anchor="middle" font-weight="bold">kondenzátor</text>
+<polyline points="575,280 575,328" fill="none" stroke="#d9534f" stroke-width="3" marker-end="url(#mkd9534f)"/>
+<polyline points="510,375 450,375 450,300 432,300" fill="none" stroke="#2a78d6" stroke-width="3" marker-end="url(#mk2a78d6)"/>
+<text x="485" y="410" font-size="11" fill="#2a78d6" text-anchor="middle" font-weight="normal">napájecí čerpadlo</text>
+<circle cx="465" cy="375" r="10" fill="#fff" stroke="#2a78d6" stroke-width="2"/><path d="M800,390 Q790,320 815,260 L885,260 Q910,320 900,390 Z" fill="#eef0f3" stroke="#1c1f26" stroke-width="2"/><text x="850" y="330" font-size="12" fill="#1c1f26" text-anchor="middle" font-weight="bold">chladicí</text>
+<text x="850" y="346" font-size="12" fill="#1c1f26" text-anchor="middle" font-weight="bold">věž</text>
+<polyline points="610,345 800,345" fill="none" stroke="#2a78d6" stroke-width="2.5" marker-end="url(#mk2a78d6)"/>
+<polyline points="800,380 610,380" fill="none" stroke="#2a78d6" stroke-width="2.5" marker-end="url(#mk2a78d6)"/>
+<text x="705" y="338" font-size="11" fill="#2a78d6" text-anchor="middle" font-weight="normal">teplá chladicí voda</text>
+<text x="705" y="398" font-size="11" fill="#2a78d6" text-anchor="middle" font-weight="normal">ochlazená voda</text>
+<path d="M830,250 q-8,-15 0,-30 q8,-15 0,-30" fill="none" stroke="#8a8f99" stroke-width="2"/><path d="M850,250 q-8,-15 0,-30 q8,-15 0,-30" fill="none" stroke="#8a8f99" stroke-width="2"/><path d="M870,250 q-8,-15 0,-30 q8,-15 0,-30" fill="none" stroke="#8a8f99" stroke-width="2"/><polyline points="355,108 355,50 600,50" fill="none" stroke="#8a8f99" stroke-width="3" stroke-dasharray="7 4" marker-end="url(#mk8a8f99)"/>
+<rect x="600" y="25" width="120" height="50" rx="8" fill="#eef0f3" stroke="#1c1f26" stroke-width="2"/><text x="660.0" y="50.0" font-size="13" fill="#1c1f26" text-anchor="middle" font-weight="bold">odlučovač</text>
+<text x="660.0" y="67.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">popílku</text>
+<polyline points="720,50 745,50" fill="none" stroke="#8a8f99" stroke-width="3" stroke-dasharray="7 4" marker-end="url(#mk8a8f99)"/>
+<rect x="745" y="25" width="110" height="50" rx="8" fill="#eef0f3" stroke="#1c1f26" stroke-width="2"/><text x="800.0" y="50.0" font-size="13" fill="#1c1f26" text-anchor="middle" font-weight="bold">odsíření</text>
+<text x="800.0" y="67.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">(+ DeNOx)</text>
+<polyline points="855,50 900,50" fill="none" stroke="#8a8f99" stroke-width="3" stroke-dasharray="7 4" marker-end="url(#mk8a8f99)"/>
+<rect x="900" y="10" width="30" height="190" fill="#d5d8de" stroke="#1c1f26" stroke-width="2"/><text x="915" y="220" font-size="12" fill="#1c1f26" text-anchor="middle" font-weight="normal">komín</text>
+<text x="470" y="30" font-size="12" fill="#8a8f99" text-anchor="middle" font-weight="normal">spaliny</text>
+<polyline points="210,270 278,270" fill="none" stroke="#5ec4c4" stroke-width="2.5" marker-end="url(#mk5ec4c4)"/>
+<text x="210" y="262" font-size="11" fill="#3b9a9a" text-anchor="middle" font-weight="normal">vzduch</text>
+<text x="500" y="460" font-size="12" fill="#555" text-anchor="middle" font-weight="normal">červeně: pára, modře: voda, šedě: spaliny</text>
+</svg>
