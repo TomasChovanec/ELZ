@@ -88,12 +88,14 @@ Pro kabely se běžně používá české značení, např. **CYKY-J 3×2,5**:
 | **Y** | izolace žil z **PVC** (**X** – zesíťovaný polyetylen, **E** – polyetylen) |
 | **K** | **kabel** (**S** – šňůra) |
 | **Y** | plášť z **PVC** (**H** – bezhalogenový) |
+| **Lo** | **plochý (oválný)** tvar – kabel bez tohoto písmene je kulatý |
 | **-J** | kabel **se zelenožlutou žílou** (**-O** – bez zelenožluté žíly) |
 | **3×2,5** | počet žil × průřez v mm² |
 
 Příklady:
 
 - **CYKY-J 3×2,5** – měděný kabel s PVC izolací a pláštěm, 3 žíly 2,5 mm² včetně zelenožluté; zásuvkové okruhy v domovních rozvodech,
+- **CYKYLo-J 3×1,5** – plochý kabel pro světelné okruhy, vhodný pod omítku,
 - **CYKY-J 5×10** – trojfázový přívod (L1, L2, L3, N, PE),
 - **AYKY-J 4×120** – hliníkový kabel velkého průřezu pro přípojky a rozvody v zemi,
 - **CYSY 3×1,5** – ohebná šňůra pro připojení spotřebiče,
