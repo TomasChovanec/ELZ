@@ -38,6 +38,7 @@ S jakýmikoli dotazy mě prosím kontaktujte na mailu [tomas.chovanec@frengp.cz]
 - [Speciální transformátory](/lekce/Transformatory_specialni.md)
 
 <!---
+--->
 
 ## Točivé stroje
 - [Úvod do točivých strojů](/lekce/Tocive_stroje_uvod.md)
@@ -59,7 +60,7 @@ S jakýmikoli dotazy mě prosím kontaktujte na mailu [tomas.chovanec@frengp.cz]
 - [Konstrukce, komutátor a dynamo](/lekce/Stejnosmerne_stroje_dynamo.md)
 - [Stejnosměrné motory a univerzální motor](/lekce/Stejnosmerne_motory.md)
 
---->
+
 
 # Elektroenergetika
 - [Elektroenergetika a elektrizační soustava](/lekce/Elektrizacni_soustava.md)
