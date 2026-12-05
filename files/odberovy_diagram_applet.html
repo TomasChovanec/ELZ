@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Denní odběrový diagram</title>
+<style>
+:root{
+  --bg:#ffffff; --panel:#ffffff; --text:#1c1f26; --muted:#6b7280; --line:#e5e7eb; --grid:#eef0f3;
+  --nuc:#7c3aed; --coal:#6b4f3a; --hydro:#2a78d6; --wind:#5ec4c4; --solar:#f2b705; --gas:#eb6834; --pve:#1baf7a; --imp:#b9bcc4; --load:#1c1f26;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#15171c; --panel:#1b1e25; --text:#eceef2; --muted:#9aa1ad; --line:#2c303a; --grid:#242832; --load:#eceef2; --coal:#a07b5c; }
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--text);font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;line-height:1.5;padding:16px}
+main{max-width:920px;margin:0 auto}
+h1{font-size:1.35rem;margin:0 0 4px}
+.sub{color:var(--muted);margin:0 0 14px;font-size:.95rem}
+.card{border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:14px}
+canvas{width:100%;height:auto;display:block}
+.controls{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:12px;font-size:.92rem;align-items:center}
+.controls label{display:flex;gap:6px;align-items:center}
+select{font:inherit;padding:4px 8px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--text)}
+input[type=range]{width:150px}
+output{color:var(--muted);font-variant-numeric:tabular-nums;min-width:52px;display:inline-block}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.84rem;margin-top:8px;color:var(--muted)}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:5px}
+.note{font-size:.88rem;color:var(--muted);margin-top:10px}
+</style>
+</head>
+<body>
+<main>
+<h1>Denní odběrový diagram</h1>
+<p class="sub">Spotřeba během dne a zdroje, které ji kryjí. Model je zjednodušený, hodnoty odpovídají řádově české elektrizační soustavě.</p>
+<div class="card">
+  <canvas id="c" width="880" height="420" aria-label="Denní odběrový diagram"></canvas>
+  <div class="legend" id="legend"></div>
+  <div class="controls">
+    <label>období <select id="season"><option value="w">zima</option><option value="s">léto</option></select></label>
+    <label>den <select id="day"><option value="wd">pracovní den</option><option value="we">víkend</option></select></label>
+    <label>výkon fotovoltaiky <input id="pv" type="range" min="0" max="12" step="0.5" value="4.5"><output id="pvo"></output></label>
+    <label>počasí <select id="sky"><option value="1">jasno</option><option value="0.45">polojasno</option><option value="0.12">zataženo</option></select></label>
+  </div>
+  <p class="note" id="note"></p>
+</div>
+</main>
+<script>
+const cs = getComputedStyle(document.documentElement), col = n => cs.getPropertyValue(n).trim();
+const $ = id => document.getElementById(id);
+const SRC = [
+  ['nuc', 'jaderné'], ['hydro', 'průtočné vodní'], ['wind', 'větrné'], ['solar', 'fotovoltaika'],
+  ['coal', 'uhelné'], ['gas', 'plynové'], ['pve', 'PVE – výroba'], ['imp', 'dovoz']
+];
+$('legend').innerHTML = SRC.map(s => `<span><span class="sw" style="background:var(--${s[0]})"></span>${s[1]}</span>`).join('') +
+  '<span><span class="sw" style="background:none;border:2px dashed var(--pve)"></span>PVE – čerpání, vývoz</span>' +
+  '<span><span class="sw" style="background:var(--load);height:3px"></span>spotřeba</span>';
+function demand(h, season, day){
+  // tvar zatížení: noční minimum, ranní nárůst, polední a večerní maximum
+  const base = season === 'w' ? 7.2 : 5.9, amp = season === 'w' ? 3.2 : 2.3;
+  const g = (x, m, s) => Math.exp(-((x - m) ** 2) / (2 * s * s));
+  let shape = 0.62 * (1 / (1 + Math.exp(-(h - 6.5) * 1.6))) * (1 / (1 + Math.exp((h - 22.5) * 1.2)))
+            + 0.25 * g(h, 11, 2.2) + (season === 'w' ? 0.38 : 0.12) * g(h, 18, 1.6);
+  let d = base + amp * shape;
+  if (day === 'we') d = base * 0.97 + (d - base) * 0.55;
+  return d;
+}
+function solar(h, season, pv, sky){
+  const len = season === 'w' ? 8.5 : 15.5, noon = 12.5, k = season === 'w' ? 0.35 : 0.72;
+  const x = (h - noon) / (len / 2);
+  return Math.abs(x) >= 1 ? 0 : pv * k * sky * Math.cos(x * Math.PI / 2) ** 1.5;
+}
+function dispatch(season, day, pv, sky){
+  const out = [];
+  for (let i = 0; i <= 96; i++){
+    const h = i / 4, D = demand(h, season, day);
+    const r = { h, D, nuc: 3.9, hydro: 0.25, wind: season === 'w' ? 0.35 : 0.15, solar: solar(h, season, pv, sky) };
+    let rest = D - r.nuc - r.hydro - r.wind - r.solar;
+    const cmin = season === 'w' ? 1.6 : 0.9, cmax = season === 'w' ? 4.2 : 2.6;
+    r.coal = Math.min(Math.max(rest, cmin), cmax); rest -= r.coal;
+    r.gas = Math.min(Math.max(rest, 0), 1.2); rest -= r.gas;
+    r.pve = Math.min(Math.max(rest, 0), 1.17); rest -= r.pve;
+    r.imp = Math.max(rest, 0); rest -= r.imp;
+    r.pump = Math.min(Math.max(-rest, 0), 1.2); r.exp = Math.max(-rest - r.pump, 0);
+    out.push(r);
+  }
+  return out;
+}
+function draw(){
+  const season = $('season').value, day = $('day').value, pv = +$('pv').value, sky = +$('sky').value;
+  $('pvo').textContent = pv.toFixed(1).replace('.', ',') + ' GW';
+  const data = dispatch(season, day, pv, sky);
+  const c = $('c'), x = c.getContext('2d'), W = c.width, H = c.height, L = 52, R = W - 130, T = 18, B = H - 34;
+  const ymax = 14, ymin = -3;
+  const X = h => L + (R - L) * h / 24, Y = v => B - (B - T) * (v - ymin) / (ymax - ymin);
+  x.clearRect(0, 0, W, H);
+  x.font = '12px Segoe UI, sans-serif'; x.fillStyle = col('--muted'); x.strokeStyle = col('--grid'); x.lineWidth = 1;
+  for (let v = ymin; v <= ymax; v += 2){ x.beginPath(); x.moveTo(L, Y(v)); x.lineTo(R, Y(v)); x.stroke(); x.textAlign = 'right'; x.fillText(v, L - 6, Y(v) + 4); }
+  for (let h = 0; h <= 24; h += 3){ x.textAlign = 'center'; x.fillText(h + ' h', X(h), B + 18); }
+  x.textAlign = 'left'; x.fillText('P [GW]', 4, 12);
+  // skládané plochy
+  let acc = data.map(() => 0);
+  SRC.forEach(([k]) => {
+    x.fillStyle = col('--' + k); x.beginPath();
+    data.forEach((r, i) => { const yy = Y(acc[i] + r[k]); i ? x.lineTo(X(r.h), yy) : x.moveTo(X(r.h), yy); });
+    for (let i = data.length - 1; i >= 0; i--) x.lineTo(X(data[i].h), Y(acc[i]));
+    x.closePath(); x.fill();
+    data.forEach((r, i) => acc[i] += r[k]);
+  });
+  // čerpání a vývoz pod nulou
+  let neg = data.map(() => 0);
+  [['pump', '--pve'], ['exp', '--imp']].forEach(([k, cvar]) => {
+    x.save(); x.fillStyle = col(cvar); x.globalAlpha = 0.35; x.beginPath();
+    data.forEach((r, i) => { const yy = Y(neg[i] - r[k]); i ? x.lineTo(X(r.h), yy) : x.moveTo(X(r.h), yy); });
+    for (let i = data.length - 1; i >= 0; i--) x.lineTo(X(data[i].h), Y(neg[i]));
+    x.closePath(); x.fill(); x.restore();
+    data.forEach((r, i) => neg[i] -= r[k]);
+  });
+  x.strokeStyle = col('--text'); x.lineWidth = 1; x.beginPath(); x.moveTo(L, Y(0)); x.lineTo(R, Y(0)); x.stroke();
+  // spotřeba
+  x.strokeStyle = col('--load'); x.lineWidth = 3; x.beginPath();
+  data.forEach((r, i) => { i ? x.lineTo(X(r.h), Y(r.D)) : x.moveTo(X(r.h), Y(r.D)); }); x.stroke();
+  // pásma
+  const Ds = data.map(r => r.D), dmin = Math.min(...Ds), dmax = Math.max(...Ds), davg = Ds.reduce((a, b) => a + b) / Ds.length;
+  x.setLineDash([6, 5]); x.lineWidth = 1.2; x.strokeStyle = col('--text');
+  [dmin, davg].forEach(v => { x.beginPath(); x.moveTo(L, Y(v)); x.lineTo(R, Y(v)); x.stroke(); });
+  x.setLineDash([]);
+  // závorky pásem vpravo od grafu
+  const bands = [[0, dmin, 'základní'], [dmin, davg, 'pološpičkové'], [davg, dmax, 'špičkové']];
+  let lastY = 1e9;
+  bands.forEach(([a0, a1, t]) => {
+    const y0 = Y(a0), y1 = Y(a1), bx = R + 10;
+    x.strokeStyle = col('--text'); x.lineWidth = 1.5; x.beginPath();
+    x.moveTo(bx, y0 - 1); x.lineTo(bx + 6, y0 - 1); x.lineTo(bx + 6, y1 + 1); x.lineTo(bx, y1 + 1); x.stroke();
+    let ym = Math.min((y0 + y1) / 2 + 4, lastY - 15); lastY = ym;
+    x.fillStyle = col('--text'); x.font = 'bold 12px Segoe UI, sans-serif'; x.textAlign = 'left';
+    x.fillText(t, bx + 12, ym);
+  });
+  x.font = '11px Segoe UI, sans-serif'; x.fillStyle = col('--muted'); x.fillText('pásma zatížení', R + 10, T + 4);
+  const pumpE = data.reduce((a, r) => a + r.pump, 0) / 4, expE = data.reduce((a, r) => a + r.exp, 0) / 4, impE = data.reduce((a, r) => a + r.imp, 0) / 4;
+  let n = `Spotřeba: minimum ${dmin.toFixed(1).replace('.', ',')} GW, maximum ${dmax.toFixed(1).replace('.', ',')} GW, za den ${(Ds.reduce((a, b) => a + b) / 4).toFixed(0)} GWh.`;
+  if (pumpE > 0.1) n += ` Přebytky v poledne: PVE čerpají ${pumpE.toFixed(1).replace('.', ',')} GWh`;
+  if (expE > 0.1) n += `, dalších ${expE.toFixed(1).replace('.', ',')} GWh se musí vyvézt (nebo omezit výrobu).`; else if (pumpE > 0.1) n += '.';
+  if (impE > 0.1) n += ` Ve špičce chybí ${impE.toFixed(1).replace('.', ',')} GWh – dovoz ze zahraničí.`;
+  $('note').textContent = n;
+}
+document.querySelectorAll('select,input').forEach(e => e.addEventListener('input', draw));
+draw();
+</script>
+</body>
+</html>
