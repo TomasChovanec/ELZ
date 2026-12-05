@@ -49,18 +49,9 @@ Aby byly indukčnosti všech tří fází na dlouhém vedení stejné, fáze se 
 
 Stožáry nesou vodiče a udržují předepsané vzdálenosti vodičů od země a mezi sebou. Pro vysoká napětí jsou **ocelové příhradové**, pro VN a NN také **betonové a dřevěné**. Podle funkce rozlišujeme stožáry **nosné** (na rovných úsecích), **kotevní a rohové** (zachycují tah vodičů na koncích úseků a v lomech trasy) a **odbočné**.
 
-Podle tvaru (rozmístění vodičů) se stožáry pojmenovávají:
+Tvar stožáru závisí na napětí a počtu vedení (jednoduché, dvojité). Příklady:
 
 <img width="960" alt="Typy stožárů venkovních vedení" src="../files/stozary.svg" />
-
-| Tvar | Popis | Použití |
-|---|---|---|
-| **portál** | dva sloupy a příčník, vodiče vedle sebe ve vodorovné rovině | rozvodny, VN |
-| **jedle** | tři konzoly nad sebou, nahoru se zužují | dvojitá vedení 110 kV, 220 kV |
-| **soudek** | tři konzoly, prostřední nejširší | dvojitá vedení 110 kV, 220 kV |
-| **donau** | dvě konzoly: nahoře kratší se dvěma vodiči, dole delší se čtyřmi vodiči | dvojitá vedení 110 kV a 220 kV, nejčastější tvar |
-| **delta** | vodiče vedle sebe v jedné rovině, hlava stožáru tvaru V | jednoduchá vedení 400 kV |
-| **kočka** | prostřední fáze uprostřed „okna“ v hlavě stožáru, krajní fáze na bocích (hlava připomíná kočičí hlavu) | jednoduchá vedení 400 kV |
 
 Na vrcholu stožárů vysokých napětí jsou **zemnicí lana**. Chrání vodiče před přímým zásahem blesku a často obsahují optická vlákna pro komunikaci (lano OPGW).
 
@@ -130,15 +121,6 @@ Rozvodny mohou být **venkovní** (vzduch jako izolace, potřebují velkou ploch
 <details>
 <summary>Zobrazit odpověď</summary>
 <p>Ionizace vzduchu v silném elektrickém poli na povrchu vodiče vysokého napětí. Projevuje se praskáním a světélkováním, způsobuje ztráty energie a rušení rádiového příjmu.</p>
-</details>
-
----
-
-**Vyjmenuj tvary stožárů a uveď, pro jaká napětí se používají.**
-
-<details>
-<summary>Zobrazit odpověď</summary>
-<p>Portál (rozvodny, VN), jedle a soudek (dvojitá vedení 110 a 220 kV), donau (dvojitá vedení 110 a 220 kV), delta a kočka (vedení 400 kV).</p>
 </details>
 
 ---
