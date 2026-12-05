@@ -61,8 +61,6 @@ S jakýmikoli dotazy mě prosím kontaktujte na mailu [tomas.chovanec@frengp.cz]
 
 --->
 
-<!--- Elektroenergetika – po kontrole odkomentujte
-
 # Elektroenergetika
 - [Elektroenergetika a elektrizační soustava](/lekce/Elektrizacni_soustava.md)
 - [Denní odběrový diagram](/lekce/Denni_odberovy_diagram.md)
@@ -76,6 +74,10 @@ S jakýmikoli dotazy mě prosím kontaktujte na mailu [tomas.chovanec@frengp.cz]
 
 ## Vodiče a kabely
 - [Vodiče a kabely](/lekce/Vodice_a_kabely.md)
+
+<!--- Elektroenergetika – po kontrole odkomentujte
+
+
 
 --->
 
