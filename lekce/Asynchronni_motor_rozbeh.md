@@ -69,6 +69,14 @@ Frekvenční měnič mění **frekvenci i napětí** napájení motoru. Motor se
 
 Do obvodu rotoru se přes kroužky zařadí **spouštěcí odpory**. Zvětší se odpor rotoru, záběrový proud se zmenší a záběrný moment zvětší (viz kapitola o momentové charakteristice). Během rozběhu se odpory postupně vyřazují, až se kroužky spojí nakrátko.
 
+**Co kdyby se odpory po rozběhu nevyřadily?** Motor by běžel dál, ale:
+
+- **otáčky by byly nižší** – s větším odporem rotoru roste skluz, momentová charakteristika je „měkčí“ a otáčky víc klesají se zatížením,
+- **účinnost by byla špatná** – ve spouštěcích odporech se trvale ztrácí výkon úměrný skluzu (ztráty v rotorovém obvodu jsou s · P<sub>δ</sub>, kde P<sub>δ</sub> je výkon přenášený ze statoru do rotoru); např. při skluzu 20 % se pětina tohoto výkonu mění v odporech na teplo,
+- **spouštěcí odpory by se přehřály** – jsou dimenzované jen na krátkodobý provoz během rozběhu, při trvalém zatížení by se mohly spálit.
+
+Dříve se toho záměrně využívalo k **řízení otáček** (regulační odpory u jeřábů), za cenu velkých ztrát. Dnes se otáčky řídí frekvenčním měničem.
+
 ## Řízení otáček
 
 Ze vztahu pro otáčky asynchronního motoru plynou tři možnosti, jak otáčky měnit:
