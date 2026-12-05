@@ -32,20 +32,6 @@ $$
 
 Účinnost uhelných elektráren je jen asi **35 až 40 %** (nové bloky s nadkritickými parametry páry až kolem 43 %). Většina tepla odchází v kondenzátoru do chladicí vody a do ovzduší. Důvodem je fyzikální omezení přeměny tepla na práci: čím vyšší je teplota páry a čím nižší teplota v kondenzátoru, tím vyšší je účinnost.
 
-Účinnost se zvyšuje:
-
-- **vyššími parametry páry** (teplota a tlak),
-- **přihříváním** páry mezi díly turbíny,
-- **kombinovanou výrobou elektřiny a tepla** (**teplárny**, kogenerace) – teplo z kondenzace páry se využije pro dálkové vytápění. Celková účinnost využití paliva dosahuje 70 až 85 %.
-
-### Kotle
-
-| Druh kotle | Princip | Použití |
-|---|---|---|
-| **roštový** | kusové palivo hoří na pohyblivém roštu | malé kotle, teplárny, spalování biomasy a odpadu |
-| **práškový** | jemně semleté uhlí se vfukuje do spalovací komory a hoří v letu | velké elektrárny |
-| **fluidní** | palivo s pískem a vápencem se vznáší v proudu vzduchu („vře“), hoří při nižší teplotě asi 850 °C | teplárny; vápenec váže síru přímo v kotli, vzniká méně oxidů dusíku, lze spalovat horší paliva |
-
 ### Paroplynové elektrárny
 
 Paroplynová elektrárna spojuje dva cykly:
