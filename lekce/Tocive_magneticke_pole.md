@@ -30,6 +30,10 @@ Na obrázku je výsledné pole ve čtyřech okamžicích:
 
 Za jednu periodu proudu se pole otočí o **celou otáčku**. Jeho velikost je přitom stále stejná, a to **1,5násobek** největšího pole jedné cívky.
 
+Stejný děj s póly statoru: v každém okamžiku je pól s kladným proudem severní (N), pól se záporným proudem jižní (S). Mezi dvěma sousedními okamžiky (60°) se dvojice N–S posune o jeden pól a výsledné pole se pootočí o 60°.
+
+<img width="980" alt="Průběhy proudů a póly statoru v sedmi okamžicích" src="../files/tocive_pole_prubehy.svg" />
+
 **Podmínky vzniku točivého pole:**
 
 1. alespoň dvě cívky, jejichž osy jsou **prostorově posunuté**,
