@@ -7,7 +7,7 @@
 
 Točivý elektrický stroj přeměňuje **elektrickou energii na mechanickou** (motor) nebo **mechanickou na elektrickou** (generátor). Na rozdíl od transformátoru má **pohyblivou část – rotor**, která se otáčí uvnitř nepohyblivého **statoru**. Mezi nimi je úzká **vzduchová mezera**, přes kterou se energie přenáší magnetickým polem.
 
-Točivé stroje jsou všude kolem nás: elektromotory spotřebují zhruba **polovinu veškeré elektrické energie** vyrobené ve světě (čerpadla, ventilátory, kompresory, dopravníky, výtahy, vozidla) a téměř veškerou elektřinu vyrábějí **generátory** v elektrárnách.
+Točivé stroje jsou všude kolem nás: elektromotory spotřebují zhruba **polovinu veškeré elektrické energie** vyrobené ve světě (čerpadla, ventilátory, kompresory, dopravníky, výtahy, vozidla) a většinu elektřiny (přibližně 90 %) vyrábějí **generátory** v tepelných, jaderných, vodních a větrných elektrárnách. Bez točivých strojů pracují jen fotovoltaické elektrárny, ve kterých se energie slunečního záření přeměňuje na elektrickou energii ve fotovoltaických článcích.
 
 ## Rozdělení točivých strojů
 
