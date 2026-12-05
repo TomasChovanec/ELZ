@@ -56,6 +56,9 @@ input[type=range]{width:120px}
       <label>rychlost <input id="speed" type="range" min="0.05" max="1" step="0.05" value="0.3"></label>
     </div>
     <div class="controls">
+      <label>okamžik ωt <input id="tm" type="range" min="0" max="360" step="1" value="0" style="width:200px"> <span id="tmv" style="min-width:3.2em">0°</span></label>
+    </div>
+    <div class="controls">
       <label><input type="checkbox" id="swap"> prohodit fáze V a W</label>
       <label><input type="checkbox" id="single"> jen jedna fáze (cívka U)</label>
     </div>
@@ -75,6 +78,7 @@ const pl = document.getElementById('plot'), px = pl.getContext('2d');
 let t = 0, running = true, last = null;
 const $ = id => document.getElementById(id);
 $('play').onclick = () => { running = !running; $('play').textContent = running ? '⏸ Zastavit' : '▶ Spustit'; };
+$('tm').addEventListener('input', () => { running = false; $('play').textContent = '▶ Spustit'; t = +$('tm').value*Math.PI/180; });
 const AX = [0, 2*Math.PI/3, 4*Math.PI/3];          // osy cívek U, V, W (proti směru hodin)
 function currents(th){
   const swap = $('swap').checked, single = $('single').checked;
@@ -200,6 +204,9 @@ function frame(ts){
   const dt = (ts - last)/1000; last = ts;
   if (running) t += dt*2*Math.PI*(+$('speed').value);
   drawStator(t); drawPlot(t);
+  const dg = Math.round(((t*180/Math.PI) % 360 + 360) % 360) % 360;
+  if (running) $('tm').value = dg;
+  $('tmv').textContent = dg + '°';
   requestAnimationFrame(frame);
 }
 requestAnimationFrame(frame);
