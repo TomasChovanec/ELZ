@@ -45,6 +45,9 @@ kde:
 
 Je to jiný zápis Faradayova zákona, který známe z transformátoru: pohybem vodiče se mění tok, který „obepíná“ obvod. Směr indukovaného napětí určíme **pravidlem pravé ruky**: siločáry vstupují do dlaně, palec ukazuje směr pohybu, prsty ukazují směr indukovaného proudu.
 
+<img width="560" alt="Pravidlo pravé ruky" src="../files/pravidlo_prave_ruky.svg" />
+
+
 Jakmile obvodem začne indukovaný proud téct, působí na vodič síla **proti směru pohybu** (Lenzův zákon). Proto se generátor při větším odběru proudu „těžší“ otáčí a turbína musí dodat více mechanického výkonu.
 
 ### Motorový princip – síla na vodič s proudem
