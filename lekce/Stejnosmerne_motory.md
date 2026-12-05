@@ -68,6 +68,10 @@ Směr otáčení se změní obrácením **buď proudu kotvy, nebo budicího prou
 
 Sériový motor funguje i **na střídavý proud**. Kotvou i budicím vinutím teče stejný proud, takže když se změní polarita napětí, změní se **současně** směr proudu v kotvě i směr toku. Součin $$\Phi \cdot I_a$$, a tedy i moment, má **stále stejný směr**. Motor, který může pracovat na stejnosměrný i střídavý proud, se nazývá **univerzální**.
 
+<img width="640" alt="Rozebraná vrtačka s univerzálním motorem" src="https://upload.wikimedia.org/wikipedia/commons/f/f0/Drill_Open.JPG" />
+
+*Otevřená elektrická vrtačka: uprostřed kotva univerzálního motoru s komutátorem, kolem ní stator s budicím vinutím, vpředu převodovka a vzadu kartáče. Foto: Quichot, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Drill_Open.JPG), volné dílo (public domain).*
+
 Úpravy pro střídavý proud: **celý magnetický obvod** (i stator) je **složený z plechů** kvůli vířivým proudům, budicí vinutí má málo závitů (aby jeho reaktance příliš neomezovala proud).
 
 Vlastnosti:

@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="Segoe UI, Arial, sans-serif">
-<rect width="900" height="400" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" font-family="Segoe UI, Arial, sans-serif">
+<rect width="900" height="440" fill="#ffffff"/>
 <defs><marker id="aV" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2a78d6"/></marker><marker id="aI" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#eb6834"/></marker><marker id="aK" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1c1f26"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1baf7a"/></marker></defs>
 <text x="190" y="30" font-size="17" fill="#1c1f26" text-anchor="middle" font-weight="bold">Zapojení do hvězdy (Y)</text>
 <rect x="60" y="90" width="260" height="190" rx="12" fill="#f4f5f7" stroke="#1c1f26" stroke-width="2"/>
@@ -22,10 +22,10 @@
 <text x="190" y="264" font-size="14" fill="#1c1f26" text-anchor="middle" font-weight="normal">U2</text>
 <circle cx="270" cy="230" r="13" fill="#fff" stroke="#1c1f26" stroke-width="2"/>
 <text x="270" y="264" font-size="14" fill="#1c1f26" text-anchor="middle" font-weight="normal">V2</text>
-<line x1="190" y1="340" x2="190.0" y2="302.0" stroke="#eb6834" stroke-width="3"/>
-<line x1="190" y1="340" x2="157.1" y2="359.0" stroke="#eb6834" stroke-width="3"/>
-<line x1="190" y1="340" x2="222.9" y2="359.0" stroke="#eb6834" stroke-width="3"/>
-<text x="260" y="345" font-size="13" fill="#555" text-anchor="start" font-weight="normal">konce U2, V2, W2 spojené do uzlu</text>
+<path d="M170.0,360.0 L170.0,354.2 a7.7,7.7 0 0 1 0.0,-15.5 a7.7,7.7 0 0 1 0.0,-15.5 a7.7,7.7 0 0 1 0.0,-15.5 L170.0,302.0" fill="none" stroke="#eb6834" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M170.0,360.0 L165.0,362.9 a7.7,7.7 0 0 1 -13.4,7.7 a7.7,7.7 0 0 1 -13.4,7.7 a7.7,7.7 0 0 1 -13.4,7.7 L119.8,389.0" fill="none" stroke="#eb6834" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M170.0,360.0 L175.0,362.9 a7.7,7.7 0 0 1 13.4,7.7 a7.7,7.7 0 0 1 13.4,7.7 a7.7,7.7 0 0 1 13.4,7.7 L220.2,389.0" fill="none" stroke="#eb6834" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="250" y="365" font-size="13" fill="#555" text-anchor="start" font-weight="normal">U2, V2, W2 spojené v uzlu</text>
 <text x="640" y="30" font-size="17" fill="#1c1f26" text-anchor="middle" font-weight="bold">Zapojení do trojúhelníku (D)</text>
 <rect x="510" y="90" width="260" height="190" rx="12" fill="#f4f5f7" stroke="#1c1f26" stroke-width="2"/>
 <line x1="560" y1="50" x2="560" y2="126" stroke="#1c1f26" stroke-width="2"/>
@@ -49,7 +49,9 @@
 <text x="640" y="264" font-size="14" fill="#1c1f26" text-anchor="middle" font-weight="normal">U2</text>
 <circle cx="720" cy="230" r="13" fill="#fff" stroke="#1c1f26" stroke-width="2"/>
 <text x="720" y="264" font-size="14" fill="#1c1f26" text-anchor="middle" font-weight="normal">V2</text>
-<polygon points="640.0,300.0 605.4,360.0 674.6,360.0" fill="none" stroke="#eb6834" stroke-width="3"/>
-<text x="710" y="345" font-size="13" fill="#555" text-anchor="start" font-weight="normal">U1–W2, V1–U2, W1–V2</text>
-<line x1="450" y1="20" x2="450" y2="380" stroke="#ddd"/>
+<path d="M620.0,302.0 L612.5,315.1 a11.7,11.7 0 0 1 -11.7,20.3 a11.7,11.7 0 0 1 -11.7,20.3 a11.7,11.7 0 0 1 -11.7,20.3 L569.8,389.0" fill="none" stroke="#eb6834" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M569.8,389.0 L584.8,389.0 a11.7,11.7 0 0 1 23.4,0.0 a11.7,11.7 0 0 1 23.4,0.0 a11.7,11.7 0 0 1 23.4,0.0 L670.2,389.0" fill="none" stroke="#eb6834" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M670.2,389.0 L662.7,375.9 a11.7,11.7 0 0 1 -11.7,-20.3 a11.7,11.7 0 0 1 -11.7,-20.3 a11.7,11.7 0 0 1 -11.7,-20.3 L620.0,302.0" fill="none" stroke="#eb6834" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="700" y="365" font-size="13" fill="#555" text-anchor="start" font-weight="normal">U1–W2, V1–U2, W1–V2</text>
+<line x1="450" y1="20" x2="450" y2="420" stroke="#ddd"/>
 </svg>

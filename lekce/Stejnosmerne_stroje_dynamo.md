@@ -19,6 +19,10 @@ Stejnosměrný stroj má oproti střídavým strojům **opačné uspořádání*
 - **Komutátor**: válec složený z měděných **lamel** vzájemně izolovaných slídou nebo plastem.
 - **Kartáče** z uhlíku nebo grafitu (s příměsí mědi), přitlačované pružinami ke komutátoru. Přivádějí proud do kotvy.
 
+<img width="640" alt="Rozebraný malý stejnosměrný motor" src="https://upload.wikimedia.org/wikipedia/commons/0/0d/Brushed_dc_motor_assembly.jpg" />
+
+*Rozebraný malý stejnosměrný motor: kotva s vinutím a komutátorem, kartáče a stator s permanentními magnety. Foto: Iliakriv, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brushed_dc_motor_assembly.jpg), licence [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
+
 Označení svorek: kotva **A1–A2**, pomocné póly **B1–B2**, kompenzační vinutí **C1–C2**, sériové buzení **D1–D2**, derivační buzení **E1–E2**, cizí buzení **F1–F2**.
 
 ## Funkce komutátoru
@@ -26,6 +30,12 @@ Označení svorek: kotva **A1–A2**, pomocné póly **B1–B2**, kompenzační 
 V závitu otáčejícím se v magnetickém poli se indukuje **střídavé napětí**: když závit projde neutrální rovinou, směr pohybu vodičů vůči pólům se obrátí. **Komutátor** připojuje konce závitu ke kartáčům tak, že se **v okamžiku, kdy se mění směr napětí v závitu, prohodí i lamely pod kartáči**. Na kartáčích je proto napětí **stále stejné polarity**.
 
 <img width="900" alt="Funkce komutátoru" src="../files/ss_komutator.svg" />
+
+Na obrázku je motor se dvěma póly a jednou cívkou (strany **a** a **b**). Strana **a** je připojena k lamele **1**, strana **b** k lamele **2**. Kartáč **+** se dotýká vždy horní lamely, kartáč **−** dolní.
+
+- **Poloha 1**: proud teče z kartáče + do lamely 1, stranou a za nákresnu, stranou b zpět a přes lamelu 2 do kartáče −. Na stranu pod pólem N působí síla dolů, na stranu pod pólem S nahoru, rotor se otáčí proti směru hodinových ručiček.
+- **Poloha 2** (po půl otáčce): strany cívky si vyměnily místa, ale zároveň se pod kartáči vyměnily i lamely. Proud teď teče stranou b (pod pólem N) za nákresnu a stranou a (pod pólem S) před nákresnu. Vodič pod pólem N má tedy proud **vždy stejným směrem** a moment má stále stejný směr.
+- Lamely se pod kartáči přepínají v okamžiku, kdy jsou strany cívky v **neutrální rovině** (mezi póly), kde se v nich neindukuje napětí.
 
 - U **dynama** pracuje komutátor jako **mechanický usměrňovač**: mění střídavé napětí indukované ve vinutí kotvy na stejnosměrné.
 - U **motoru** pracuje jako **mechanický střídač**: přepíná směr proudu ve vodičích kotvy tak, aby vodiče pod severním pólem měly vždy proud jedním směrem a pod jižním opačným. Síly pak působí stále stejným směrem otáčení.

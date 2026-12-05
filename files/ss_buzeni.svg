@@ -13,11 +13,11 @@
 <line x1="150.0" y1="70.0" x2="150.0" y2="129.0" stroke="#1c1f26" stroke-width="2"/>
 <line x1="150.0" y1="201.0" x2="150.0" y2="270.0" stroke="#1c1f26" stroke-width="2"/>
 <line x1="150.0" y1="270.0" x2="45.0" y2="270.0" stroke="#1c1f26" stroke-width="2"/>
-<rect x="211" y="120" width="18" height="90" rx="6" fill="#7c3aed" fill-opacity="0.85" stroke="#1c1f26"/>
+<path d="M220.0,120.0 L220.0,123.6 a8.3,8.3 0 0 1 0.0,16.6 a8.3,8.3 0 0 1 0.0,16.6 a8.3,8.3 0 0 1 0.0,16.6 a8.3,8.3 0 0 1 0.0,16.6 a8.3,8.3 0 0 1 0.0,16.6 L220.0,210.0" fill="none" stroke="#7c3aed" stroke-width="3" stroke-linejoin="round"/>
 <line x1="220.0" y1="120.0" x2="220.0" y2="95.0" stroke="#1c1f26" stroke-width="2"/>
 <line x1="220.0" y1="210.0" x2="220.0" y2="235.0" stroke="#1c1f26" stroke-width="2"/>
 <circle cx="220" cy="90" r="5" fill="#fff" stroke="#1c1f26" stroke-width="2"/><circle cx="220" cy="240" r="5" fill="#fff" stroke="#1c1f26" stroke-width="2"/>
-<text x="234" y="170" font-size="12" fill="#555" text-anchor="start" font-weight="normal">F1–F2</text>
+<text x="246" y="170" font-size="12" fill="#555" text-anchor="start" font-weight="normal">F1–F2</text>
 <text x="220" y="262" font-size="12" fill="#555" text-anchor="middle" font-weight="normal">zvláštní zdroj</text>
 <text x="125" y="305" font-size="12" fill="#555" text-anchor="middle" font-weight="normal">buzení nezávislé na kotvě</text>
 <text x="353" y="28" font-size="15" fill="#1c1f26" text-anchor="middle" font-weight="bold">derivační (paralelní)</text>
@@ -33,7 +33,7 @@
 <line x1="378.0" y1="201.0" x2="378.0" y2="270.0" stroke="#1c1f26" stroke-width="2"/>
 <line x1="378.0" y1="270.0" x2="273.0" y2="270.0" stroke="#1c1f26" stroke-width="2"/>
 <line x1="318.0" y1="70.0" x2="318.0" y2="120.0" stroke="#1c1f26" stroke-width="2"/>
-<rect x="309" y="120" width="18" height="90" rx="6" fill="#7c3aed" fill-opacity="0.85" stroke="#1c1f26"/>
+<path d="M318.0,120.0 L318.0,123.6 a8.3,8.3 0 0 1 0.0,16.6 a8.3,8.3 0 0 1 0.0,16.6 a8.3,8.3 0 0 1 0.0,16.6 a8.3,8.3 0 0 1 0.0,16.6 a8.3,8.3 0 0 1 0.0,16.6 L318.0,210.0" fill="none" stroke="#7c3aed" stroke-width="3" stroke-linejoin="round"/>
 <line x1="318.0" y1="210.0" x2="318.0" y2="270.0" stroke="#1c1f26" stroke-width="2"/>
 <circle cx="318" cy="70" r="3.5" fill="#1c1f26"/><circle cx="318" cy="270" r="3.5" fill="#1c1f26"/>
 <text x="332" y="245" font-size="12" fill="#555" text-anchor="start" font-weight="normal">E1–E2</text>
@@ -47,7 +47,7 @@
 <text x="638" y="143" font-size="12" fill="#555" text-anchor="start" font-weight="normal">A1</text>
 <text x="638" y="197" font-size="12" fill="#555" text-anchor="start" font-weight="normal">A2</text>
 <line x1="501.0" y1="70.0" x2="536.0" y2="70.0" stroke="#1c1f26" stroke-width="2"/>
-<rect x="536" y="61" width="60" height="18" rx="6" fill="#1baf7a" fill-opacity="0.85" stroke="#1c1f26"/>
+<path d="M536.0,70.0 L538.4,70.0 a6.9,6.9 0 0 0 13.8,0.0 a6.9,6.9 0 0 0 13.8,0.0 a6.9,6.9 0 0 0 13.8,0.0 a6.9,6.9 0 0 0 13.8,0.0 L596.0,70.0" fill="none" stroke="#1baf7a" stroke-width="3" stroke-linejoin="round"/>
 <line x1="596.0" y1="70.0" x2="606.0" y2="70.0" stroke="#1c1f26" stroke-width="2"/>
 <line x1="606.0" y1="70.0" x2="606.0" y2="129.0" stroke="#1c1f26" stroke-width="2"/>
 <line x1="606.0" y1="201.0" x2="606.0" y2="270.0" stroke="#1c1f26" stroke-width="2"/>
@@ -63,7 +63,7 @@
 <text x="866" y="143" font-size="12" fill="#555" text-anchor="start" font-weight="normal">A1</text>
 <text x="866" y="197" font-size="12" fill="#555" text-anchor="start" font-weight="normal">A2</text>
 <line x1="729.0" y1="70.0" x2="789.0" y2="70.0" stroke="#1c1f26" stroke-width="2"/>
-<rect x="789" y="61" width="50" height="18" rx="6" fill="#1baf7a" fill-opacity="0.85" stroke="#1c1f26"/>
+<path d="M789.0,70.0 L791.0,70.0 a5.8,5.8 0 0 0 11.5,0.0 a5.8,5.8 0 0 0 11.5,0.0 a5.8,5.8 0 0 0 11.5,0.0 a5.8,5.8 0 0 0 11.5,0.0 L839.0,70.0" fill="none" stroke="#1baf7a" stroke-width="3" stroke-linejoin="round"/>
 <line x1="839.0" y1="70.0" x2="874.0" y2="70.0" stroke="#1c1f26" stroke-width="2"/>
 <line x1="874.0" y1="70.0" x2="874.0" y2="100.0" stroke="#1c1f26" stroke-width="2"/>
 <line x1="874.0" y1="100.0" x2="834.0" y2="100.0" stroke="#1c1f26" stroke-width="2"/>
@@ -71,7 +71,7 @@
 <line x1="834.0" y1="201.0" x2="834.0" y2="270.0" stroke="#1c1f26" stroke-width="2"/>
 <line x1="834.0" y1="270.0" x2="729.0" y2="270.0" stroke="#1c1f26" stroke-width="2"/>
 <line x1="764.0" y1="70.0" x2="764.0" y2="125.0" stroke="#1c1f26" stroke-width="2"/>
-<rect x="755" y="125" width="18" height="80" rx="6" fill="#7c3aed" fill-opacity="0.85" stroke="#1c1f26"/>
+<path d="M764.0,125.0 L764.0,128.2 a7.4,7.4 0 0 1 0.0,14.7 a7.4,7.4 0 0 1 0.0,14.7 a7.4,7.4 0 0 1 0.0,14.7 a7.4,7.4 0 0 1 0.0,14.7 a7.4,7.4 0 0 1 0.0,14.7 L764.0,205.0" fill="none" stroke="#7c3aed" stroke-width="3" stroke-linejoin="round"/>
 <line x1="764.0" y1="205.0" x2="764.0" y2="270.0" stroke="#1c1f26" stroke-width="2"/>
 <circle cx="764" cy="70" r="3.5" fill="#1c1f26"/><circle cx="764" cy="270" r="3.5" fill="#1c1f26"/>
 <text x="814" y="50" font-size="11" fill="#1baf7a" text-anchor="middle" font-weight="normal">sériové</text>
