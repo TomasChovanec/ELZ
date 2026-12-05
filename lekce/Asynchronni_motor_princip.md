@@ -35,6 +35,10 @@ Rotor tvoří **svazek plechů** nalisovaný na hřídeli, v jehož drážkách 
 - Zařazením odporů do rotoru se **zmenší záběrový proud a zvětší záběrný moment**. Po rozběhu se odpory vyřadí a kroužky se spojí nakrátko.
 - Používá se u velkých motorů s těžkým rozběhem (jeřáby, drtiče, mlýny). Dnes ho většinou nahrazuje motor nakrátko s frekvenčním měničem.
 
+<img width="640" alt="Kroužky a kartáče elektromotoru" src="https://upload.wikimedia.org/wikipedia/commons/d/da/Schleifringeinheit.jpg" />
+
+*Kroužky na hřídeli a kartáče přitlačované pružinami. Foto: WWSS1, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Schleifringeinheit.jpg), licence [CC BY-SA 3.0 DE](https://creativecommons.org/licenses/by-sa/3.0/de/).*
+
 ### Svorkovnice a zapojení vinutí
 
 Trojfázový motor má na svorkovnici **6 svorek**: začátky vinutí **U1, V1, W1** a konce **U2, V2, W2**. Konce jsou na svorkovnici **posunuté o jednu pozici** (W2, U2, V2), takže obě zapojení se dají udělat **třemi stejnými propojkami**:
