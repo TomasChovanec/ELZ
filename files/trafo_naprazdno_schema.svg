@@ -11,7 +11,7 @@
 <text x="165" y="68" font-size="18" fill="#1c1f26" text-anchor="middle" font-weight="normal" font-style="italic">R<tspan dy="5" font-size="12" font-style="normal">1</tspan></text>
 <text x="270" y="60" font-size="18" fill="#1c1f26" text-anchor="middle" font-weight="normal" font-style="italic">X<tspan dy="5" font-size="12" font-style="normal">σ1</tspan></text>
 <path d="M92,83 L108,90 L92,97 z" fill="#eb6834"/>
-<text x="100" y="76" font-size="18" fill="#eb6834" text-anchor="middle" font-weight="normal" font-style="italic">I<tspan dy="5" font-size="12" font-style="normal">0</tspan></text>
+<text x="100" y="76" font-size="18" fill="#eb6834" text-anchor="middle" font-weight="normal" font-style="italic">I<tspan dy="5" font-size="12" font-style="normal">1</tspan></text>
 <circle cx="380" cy="90" r="4" fill="#1c1f26"/>
 <polyline points="380,90 380,140" fill="none" stroke="#1c1f26" stroke-width="2"/>
 <polyline points="330,140 430,140" fill="none" stroke="#1c1f26" stroke-width="2"/>
