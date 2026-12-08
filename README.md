@@ -38,7 +38,7 @@ S jakýmikoli dotazy mě prosím kontaktujte na mailu [tomas.chovanec@frengp.cz]
 - [Speciální transformátory](/lekce/Transformatory_specialni.md)
 
 <!---
---->
+
 
 ## Točivé stroje
 - [Úvod do točivých strojů](/lekce/Tocive_stroje_uvod.md)
@@ -76,14 +76,6 @@ S jakýmikoli dotazy mě prosím kontaktujte na mailu [tomas.chovanec@frengp.cz]
 ## Vodiče a kabely
 - [Vodiče a kabely](/lekce/Vodice_a_kabely.md)
 
-<!--- Elektroenergetika – po kontrole odkomentujte
-
-
-
 --->
 
-<!---
-
-
---->
 
