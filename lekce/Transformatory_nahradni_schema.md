@@ -17,6 +17,8 @@ Náhradní schéma je **model**: obvod složený jen z rezistorů a reaktancí (
 
 Náhradní schéma se kreslí pro **jednu fázi**.
 
+> **Důležité:** Jakékoliv náhradní schéma **nemá napodobovat fyzikální model** transformátoru. Jeho úkolem je **chovat se stejně v elektrickém světě**. Slouží tedy k předpovědím napětí, proudů a dalších elektrických veličin, třeba v obvodových simulacích.
+
 <img width="800" alt="Úplné náhradní schéma transformátoru (T-článek)" src="../files/trafo_nahradni_schema_T.svg" />
 
 ## Co představují jednotlivé součástky
