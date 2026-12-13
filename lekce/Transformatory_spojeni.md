@@ -58,8 +58,6 @@ Cívka VN na sloupku U je připojená mezi vodiče U a V. Proud **I<sub>1</sub>*
 
 Klesne jen napětí zatížené fáze **u**, a to o obvyklý úbytek na impedanci nakrátko, stejně jako při souměrném zatížení. Nulový vodič lze proto zatěžovat i velkým proudem. To je hlavní důvod, proč jsou distribuční transformátory 22/0,4 kV v ČR zapojené **Dyn1**.
 
-<img width="600"  alt="image" src="https://github.com/user-attachments/assets/d5ea30da-4a34-4cb5-bc7d-4175d7b90dec" />
-
 ## Paralelní chod transformátorů
 
 Když výkon jednoho transformátoru nestačí nebo když chceme zajistit, aby při poruše či údržbě jednoho z nich dodávka pokračovala, spojujeme transformátory **paralelně**: jejich primární svorky jsou připojené na společné přípojnice VN a sekundární na společné přípojnice NN.
@@ -73,6 +71,8 @@ Když výkon jednoho transformátoru nestačí nebo když chceme zajistit, aby p
 | 3. **stejný sled fází** a správné propojení svorek | zkrat mezi fázemi |
 | 4. **přibližně stejné napětí nakrátko** uₖ (rozdíl nejvýše asi 10 %) | transformátor s menším uₖ se přetěžuje, druhý zůstává nevyužitý |
 
+## Příklad štítku distribučního transformátoru
+<img width="600"  alt="image" src="https://github.com/user-attachments/assets/d5ea30da-4a34-4cb5-bc7d-4175d7b90dec" />
 
 ## Kontrolní otázky
 
