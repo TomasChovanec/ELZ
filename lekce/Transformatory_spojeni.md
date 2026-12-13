@@ -74,6 +74,8 @@ Když výkon jednoho transformátoru nestačí nebo když chceme zajistit, aby p
 ## Příklad štítku distribučního transformátoru
 <img width="600"  alt="image" src="https://github.com/user-attachments/assets/d5ea30da-4a34-4cb5-bc7d-4175d7b90dec" />
 
+*Zdroj obrázku: https://projekty-fotovoltaika.cz/reference/kioskova-trafostanice-policka/*
+
 ## Kontrolní otázky
 
 1. Co znamená označení Dyn1? Popište význam každého znaku.
