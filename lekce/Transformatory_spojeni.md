@@ -43,15 +43,6 @@ $$
 
 <img width="800" alt="Zapojení vinutí a fázorové diagramy transformátorů Yy0, Yy6, Dy1 a Dy11" src="../files/trafo_hodinovy_uhel.svg" />
 
-### Nejčastější zapojení transformátorů
-
-| Zapojení | Posun | Kde se používá a proč |
-|---|---|---|
-| **Yyn0** | 0° | malé distribuční transformátory. Nesymetrickou zátěž ale snáší špatně: proud nulového vodiče nemá na straně VN odpovídající protiproud a napětí jednotlivých fází se rozladí |
-| **Yzn1**, **Yzn11** | 30°, 330° | menší distribuční transformátory. Lomená hvězda rozdělí zátěž jedné fáze na dva sloupky, takže dobře snáší nesymetrii |
-| **Dyn1** | 30° | distribuční transformátory 22/0,4 kV v ČR. Trojúhelník na straně VN vyrovnává nesymetrické zatížení fází na straně NN |
-| **YNd1**, **YNd11** | 30°, 330° | blokové transformátory v elektrárnách: generátor je připojený na trojúhelník, uzel VN je vyvedený a uzemněný |
-
 Na štítcích skutečných transformátorů najdeme například: olejový distribuční transformátor **630 kVA, 22/0,4 kV, Dyn1** (výrobce BEZ) nebo **630 kVA, 10/0,42 kV, Dyn1, ONAN, uₖ = 4 %** (ELIN, vyrobeno v ČR). Naproti tomu v nabídkách ze zahraničí se objevuje **500 kVA, 10/0,4 kV, Dyn5** (France Transfo) nebo **1000 kVA, 20/0,4 kV, Dy11** (Siemens).
 
 ## Nesymetrické zatížení: proč distribuční trafa zapojujeme Dyn, a ne Yyn
@@ -78,16 +69,7 @@ Cívka VN na sloupku U je připojená mezi vodiče U a V. Proud **I<sub>1</sub>*
 
 To je hlavní důvod, proč jsou distribuční transformátory 22/0,4 kV v ČR zapojené **Dyn1**.
 
-### Srovnání
-
-| | **Yyn** | **Dyn** |
-|---|---|---|
-| napětí na cívce VN | fázové (√3× menší) | sdružené |
-| nároky na izolaci VN | menší | větší |
-| cena | levnější | dražší |
-| nesymetrická zátěž | snáší špatně, posun uzlu | snáší dobře |
-| hodinový úhel | 0 nebo 6 | 1, 5, 7 nebo 11 |
-| typické použití | menší transformátory s malou nesymetrií | distribuční transformátory VN/NN |
+<img width="600"  alt="image" src="https://github.com/user-attachments/assets/d5ea30da-4a34-4cb5-bc7d-4175d7b90dec" />
 
 ## Paralelní chod transformátorů
 
