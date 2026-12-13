@@ -28,15 +28,15 @@ Hodinový úhel udává, **o kolik je fázor napětí strany NN zpožděný za o
 
 U zapojení **Yy0** je každá cívka NN navinutá na stejném sloupku jako cívka VN a napětí na ní je ve fázi s fázovým napětím VN. Fáze se nemění, posun je 0°. Pokud prohodíme začátky a konce cívek na jedné straně, napětí se obrátí a k posunu se přičte **180°** a dostaneme zapojení Yy6. 
 
-U zapojení **Dy** je cívka VN na sloupku připojená mezi dva vodiče, tedy na **sdružené napětí** (například mezi A a B). Napětí cívky NN na stejném sloupku je s tímto sdruženým napětím ve fázi. Sdružené napětí je ale vůči fázovému napětí posunuté o **30°**. Proto má výstupní fázové napětí vůči vstupnímu fázovému posun 30°. Na tom, jestli trojúhelník uzavřeme jako A–B nebo A–C, závisí, zda posun bude +30°, nebo −30°. Pokud navíc prohodíme začátky a konce cívek na jedné straně, napětí se obrátí a k posunu se přičte 180°. Proto existuje Dyn1 i Dyn7, Dyn11 i Dyn5.
+U zapojení **Dy** je cívka VN na sloupku připojená mezi dva vodiče, tedy na **sdružené napětí** (například mezi A a B). Napětí cívky NN na stejném sloupku je s tímto sdruženým napětím ve fázi. Sdružené napětí je ale vůči fázovému napětí posunuté o **30°**. Proto má výstupní fázové napětí vůči vstupnímu fázovému posun 30°. 
+
+Na tom, jestli trojúhelník uzavřeme jako A–B nebo A–C, závisí, zda posun bude +30°, nebo −30°. Pokud navíc prohodíme začátky a konce cívek na jedné straně, napětí se obrátí a k posunu se přičte 180°. Proto existuje Dyn1 i Dyn7, Dyn11 i Dyn5.
 
 $$
 \large \text{fázový posun} = \text{hodinový úhel} \times 30°
 $$
 
 <img width="800" alt="Zapojení vinutí a fázorové diagramy transformátorů Yy0, Yy6, Dy1 a Dy11" src="../files/trafo_hodinovy_uhel.svg" />
-
-Na štítcích skutečných transformátorů najdeme například: olejový distribuční transformátor **630 kVA, 22/0,4 kV, Dyn1** (výrobce BEZ) nebo **630 kVA, 10/0,42 kV, Dyn1, ONAN, uₖ = 4 %** (ELIN, vyrobeno v ČR). Naproti tomu v nabídkách ze zahraničí se objevuje **500 kVA, 10/0,4 kV, Dyn5** (France Transfo) nebo **1000 kVA, 20/0,4 kV, Dy11** (Siemens).
 
 ## Nesymetrické zatížení: proč distribuční trafa zapojujeme Dyn, a ne Yyn
 
