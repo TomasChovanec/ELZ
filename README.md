@@ -37,8 +37,6 @@ S jakýmikoli dotazy mě prosím kontaktujte na mailu [tomas.chovanec@frengp.cz]
 - [Hodinový úhel, paralelní chod](/lekce/Transformatory_spojeni.md)
 - [Speciální transformátory](/lekce/Transformatory_specialni.md)
 
-<!---
-
 
 ## Točivé stroje
 - [Úvod do točivých strojů](/lekce/Tocive_stroje_uvod.md)
@@ -50,6 +48,8 @@ S jakýmikoli dotazy mě prosím kontaktujte na mailu [tomas.chovanec@frengp.cz]
 - [Momentová charakteristika](/lekce/Asynchronni_motor_charakteristiky.md)
 - [Rozběh, řízení otáček a brzdění](/lekce/Asynchronni_motor_rozbeh.md)
 - [Jednofázové asynchronní motory](/lekce/Jednofazove_motory.md)
+
+<!---
 
 ## Synchronní stroje
 - [Alternátor](/lekce/Synchronni_stroje_alternator.md)
