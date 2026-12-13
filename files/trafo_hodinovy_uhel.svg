@@ -1,0 +1,248 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 930" width="960" height="930" font-family="Segoe UI, Arial, sans-serif">
+<rect width="960" height="930" fill="#ffffff"/>
+<defs><marker id="mB" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2a78d6"/></marker><marker id="mG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1baf7a"/></marker><marker id="mK" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1c1f26"/></marker></defs>
+<rect x="10" y="10" width="460" height="420" rx="10" fill="none" stroke="#e1e0d9" stroke-width="1.2"/>
+<text x="30.0" y="42.0" font-size="22" fill="#1c1f26" text-anchor="start" font-weight="bold" font-style="normal">Yy0</text>
+<g transform="translate(0,0)">
+<path d="M80,95 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16" fill="none" stroke="#1baf7a" stroke-width="2"/>
+<path d="M145,95 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16" fill="none" stroke="#1baf7a" stroke-width="2"/>
+<path d="M210,95 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16" fill="none" stroke="#1baf7a" stroke-width="2"/>
+<polyline points="80.0,95.0 80.0,80.0 210.0,80.0 210.0,95.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<circle cx="145.0" cy="80.0" r="3.5" fill="#1c1f26"/>
+<polyline points="145.0,80.0 145.0,95.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<polyline points="80.0,159.0 80.0,200.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<circle cx="80" cy="200" r="4.5" fill="#fff" stroke="#1c1f26" stroke-width="1.5"/>
+<text x="90.0" y="205.0" font-size="14" fill="#1baf7a" text-anchor="start" font-weight="bold" font-style="normal">u</text>
+<polyline points="145.0,159.0 145.0,200.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<circle cx="145" cy="200" r="4.5" fill="#fff" stroke="#1c1f26" stroke-width="1.5"/>
+<text x="155.0" y="205.0" font-size="14" fill="#1baf7a" text-anchor="start" font-weight="bold" font-style="normal">v</text>
+<polyline points="210.0,159.0 210.0,200.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<circle cx="210" cy="200" r="4.5" fill="#fff" stroke="#1c1f26" stroke-width="1.5"/>
+<text x="220.0" y="205.0" font-size="14" fill="#1baf7a" text-anchor="start" font-weight="bold" font-style="normal">w</text>
+<polyline points="40.0,98.0 40.0,154.0" fill="none" stroke="#1c1f26" stroke-width="1.6" marker-end="url(#mK)"/>
+<text x="30.0" y="104.0" font-size="13" fill="#1c1f26" text-anchor="end" font-weight="bold" font-style="normal">Z</text>
+<text x="30.0" y="156.0" font-size="13" fill="#1c1f26" text-anchor="end" font-weight="bold" font-style="normal">K</text>
+<text x="276.0" y="130.0" font-size="14" fill="#1baf7a" text-anchor="start" font-weight="bold" font-style="normal">NN</text>
+<rect x="58" y="185" width="212" height="80" fill="none" stroke="#555" stroke-width="1.2" stroke-dasharray="7 5"/>
+<circle cx="80" cy="250" r="4.5" fill="#fff" stroke="#1c1f26" stroke-width="1.5"/>
+<text x="90.0" y="255.0" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="bold" font-style="normal">U</text>
+<polyline points="80.0,254.0 80.0,295.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<path d="M80,295 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16" fill="none" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="145" cy="250" r="4.5" fill="#fff" stroke="#1c1f26" stroke-width="1.5"/>
+<text x="155.0" y="255.0" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="bold" font-style="normal">V</text>
+<polyline points="145.0,254.0 145.0,295.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<path d="M145,295 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16" fill="none" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="210" cy="250" r="4.5" fill="#fff" stroke="#1c1f26" stroke-width="1.5"/>
+<text x="220.0" y="255.0" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="bold" font-style="normal">W</text>
+<polyline points="210.0,254.0 210.0,295.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<path d="M210,295 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16" fill="none" stroke="#2a78d6" stroke-width="2"/>
+<polyline points="80.0,359.0 80.0,382.0 210.0,382.0 210.0,359.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<circle cx="145.0" cy="382.0" r="3.5" fill="#1c1f26"/>
+<polyline points="145.0,359.0 145.0,382.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<polyline points="40.0,356.0 40.0,300.0" fill="none" stroke="#1c1f26" stroke-width="1.6" marker-end="url(#mK)"/>
+<text x="30.0" y="360.0" font-size="13" fill="#1c1f26" text-anchor="end" font-weight="bold" font-style="normal">Z</text>
+<text x="30.0" y="306.0" font-size="13" fill="#1c1f26" text-anchor="end" font-weight="bold" font-style="normal">K</text>
+<text x="276.0" y="332.0" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="bold" font-style="normal">VN</text>
+</g>
+<polyline points="378.0,215.0 378.0,145.0" fill="none" stroke="#2a78d6" stroke-width="2.4" marker-end="url(#mB)"/>
+<text x="378.0" y="134.0" font-size="15" fill="#2a78d6" text-anchor="middle" font-weight="bold" font-style="normal">U</text>
+<polyline points="378.0,215.0 438.6,250.0" fill="none" stroke="#2a78d6" stroke-width="2.4" marker-end="url(#mB)"/>
+<text x="452.5" y="263.0" font-size="15" fill="#2a78d6" text-anchor="middle" font-weight="bold" font-style="normal">V</text>
+<polyline points="378.0,215.0 317.4,250.0" fill="none" stroke="#2a78d6" stroke-width="2.4" marker-end="url(#mB)"/>
+<text x="303.5" y="263.0" font-size="15" fill="#2a78d6" text-anchor="middle" font-weight="bold" font-style="normal">W</text>
+<polyline points="378.0,215.0 378.0,171.0" fill="none" stroke="#1baf7a" stroke-width="2.4" marker-end="url(#mG)"/>
+<text x="363.0" y="182.9" font-size="14" fill="#1baf7a" text-anchor="middle" font-weight="bold" font-style="normal">u</text>
+<polyline points="378.0,215.0 416.1,237.0" fill="none" stroke="#1baf7a" stroke-width="2.4" marker-end="url(#mG)"/>
+<text x="417.6" y="225.6" font-size="14" fill="#1baf7a" text-anchor="middle" font-weight="bold" font-style="normal">v</text>
+<polyline points="378.0,215.0 339.9,237.0" fill="none" stroke="#1baf7a" stroke-width="2.4" marker-end="url(#mG)"/>
+<text x="353.4" y="251.5" font-size="14" fill="#1baf7a" text-anchor="middle" font-weight="bold" font-style="normal">w</text>
+<circle cx="378" cy="215" r="3.5" fill="#fff" stroke="#1c1f26" stroke-width="1.5"/>
+<text x="378.0" y="322.0" font-size="15" fill="#1c1f26" text-anchor="middle" font-weight="bold" font-style="normal">0° = 0 h</text>
+<rect x="490" y="10" width="460" height="420" rx="10" fill="none" stroke="#e1e0d9" stroke-width="1.2"/>
+<text x="510.0" y="42.0" font-size="22" fill="#1c1f26" text-anchor="start" font-weight="bold" font-style="normal">Yy6</text>
+<g transform="translate(0,0)">
+<path d="M560,95 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16" fill="none" stroke="#1baf7a" stroke-width="2"/>
+<path d="M625,95 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16" fill="none" stroke="#1baf7a" stroke-width="2"/>
+<path d="M690,95 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16" fill="none" stroke="#1baf7a" stroke-width="2"/>
+<polyline points="560.0,159.0 560.0,172.0 690.0,172.0 690.0,159.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<circle cx="625.0" cy="172.0" r="3.5" fill="#1c1f26"/>
+<polyline points="625.0,159.0 625.0,172.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<polyline points="560.0,95.0 560.0,82.0 590.0,82.0 590.0,200.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<circle cx="590" cy="200" r="4.5" fill="#fff" stroke="#1c1f26" stroke-width="1.5"/>
+<text x="600.0" y="205.0" font-size="14" fill="#1baf7a" text-anchor="start" font-weight="bold" font-style="normal">u</text>
+<polyline points="625.0,95.0 625.0,82.0 655.0,82.0 655.0,200.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<circle cx="655" cy="200" r="4.5" fill="#fff" stroke="#1c1f26" stroke-width="1.5"/>
+<text x="665.0" y="205.0" font-size="14" fill="#1baf7a" text-anchor="start" font-weight="bold" font-style="normal">v</text>
+<polyline points="690.0,95.0 690.0,82.0 720.0,82.0 720.0,200.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<circle cx="720" cy="200" r="4.5" fill="#fff" stroke="#1c1f26" stroke-width="1.5"/>
+<text x="730.0" y="205.0" font-size="14" fill="#1baf7a" text-anchor="start" font-weight="bold" font-style="normal">w</text>
+<text x="625.0" y="192.0" font-size="10" fill="#1c1f26" text-anchor="middle" font-weight="normal" font-style="normal"></text>
+<polyline points="520.0,98.0 520.0,154.0" fill="none" stroke="#1c1f26" stroke-width="1.6" marker-end="url(#mK)"/>
+<text x="510.0" y="104.0" font-size="13" fill="#1c1f26" text-anchor="end" font-weight="bold" font-style="normal">Z</text>
+<text x="510.0" y="156.0" font-size="13" fill="#1c1f26" text-anchor="end" font-weight="bold" font-style="normal">K</text>
+<text x="756.0" y="130.0" font-size="14" fill="#1baf7a" text-anchor="start" font-weight="bold" font-style="normal">NN</text>
+<rect x="538" y="185" width="212" height="80" fill="none" stroke="#555" stroke-width="1.2" stroke-dasharray="7 5"/>
+<circle cx="560" cy="250" r="4.5" fill="#fff" stroke="#1c1f26" stroke-width="1.5"/>
+<text x="570.0" y="255.0" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="bold" font-style="normal">U</text>
+<polyline points="560.0,254.0 560.0,295.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<path d="M560,295 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16" fill="none" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="625" cy="250" r="4.5" fill="#fff" stroke="#1c1f26" stroke-width="1.5"/>
+<text x="635.0" y="255.0" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="bold" font-style="normal">V</text>
+<polyline points="625.0,254.0 625.0,295.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<path d="M625,295 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16" fill="none" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="690" cy="250" r="4.5" fill="#fff" stroke="#1c1f26" stroke-width="1.5"/>
+<text x="700.0" y="255.0" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="bold" font-style="normal">W</text>
+<polyline points="690.0,254.0 690.0,295.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<path d="M690,295 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16" fill="none" stroke="#2a78d6" stroke-width="2"/>
+<polyline points="560.0,359.0 560.0,382.0 690.0,382.0 690.0,359.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<circle cx="625.0" cy="382.0" r="3.5" fill="#1c1f26"/>
+<polyline points="625.0,359.0 625.0,382.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<polyline points="520.0,356.0 520.0,300.0" fill="none" stroke="#1c1f26" stroke-width="1.6" marker-end="url(#mK)"/>
+<text x="510.0" y="360.0" font-size="13" fill="#1c1f26" text-anchor="end" font-weight="bold" font-style="normal">Z</text>
+<text x="510.0" y="306.0" font-size="13" fill="#1c1f26" text-anchor="end" font-weight="bold" font-style="normal">K</text>
+<text x="756.0" y="332.0" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="bold" font-style="normal">VN</text>
+</g>
+<polyline points="858.0,215.0 858.0,145.0" fill="none" stroke="#2a78d6" stroke-width="2.4" marker-end="url(#mB)"/>
+<text x="858.0" y="134.0" font-size="15" fill="#2a78d6" text-anchor="middle" font-weight="bold" font-style="normal">U</text>
+<polyline points="858.0,215.0 918.6,250.0" fill="none" stroke="#2a78d6" stroke-width="2.4" marker-end="url(#mB)"/>
+<text x="932.5" y="263.0" font-size="15" fill="#2a78d6" text-anchor="middle" font-weight="bold" font-style="normal">V</text>
+<polyline points="858.0,215.0 797.4,250.0" fill="none" stroke="#2a78d6" stroke-width="2.4" marker-end="url(#mB)"/>
+<text x="783.5" y="263.0" font-size="15" fill="#2a78d6" text-anchor="middle" font-weight="bold" font-style="normal">W</text>
+<polyline points="858.0,215.0 858.0,259.0" fill="none" stroke="#1baf7a" stroke-width="2.4" marker-end="url(#mG)"/>
+<text x="873.0" y="257.1" font-size="14" fill="#1baf7a" text-anchor="middle" font-weight="bold" font-style="normal">u</text>
+<polyline points="858.0,215.0 819.9,193.0" fill="none" stroke="#1baf7a" stroke-width="2.4" marker-end="url(#mG)"/>
+<text x="818.4" y="214.4" font-size="14" fill="#1baf7a" text-anchor="middle" font-weight="bold" font-style="normal">v</text>
+<polyline points="858.0,215.0 896.1,193.0" fill="none" stroke="#1baf7a" stroke-width="2.4" marker-end="url(#mG)"/>
+<text x="882.6" y="188.5" font-size="14" fill="#1baf7a" text-anchor="middle" font-weight="bold" font-style="normal">w</text>
+<circle cx="858" cy="215" r="3.5" fill="#fff" stroke="#1c1f26" stroke-width="1.5"/>
+<path d="M858.0,149.0 A66,66 0 0 1 858.0,281.0" fill="none" stroke="#1c1f26" stroke-width="1.4" marker-end="url(#mK)"/>
+<text x="858.0" y="322.0" font-size="15" fill="#1c1f26" text-anchor="middle" font-weight="bold" font-style="normal">180° = 6 h</text>
+<rect x="10" y="450" width="460" height="420" rx="10" fill="none" stroke="#e1e0d9" stroke-width="1.2"/>
+<text x="30.0" y="482.0" font-size="22" fill="#1c1f26" text-anchor="start" font-weight="bold" font-style="normal">Dy1</text>
+<g transform="translate(0,440)">
+<path d="M80,95 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16" fill="none" stroke="#1baf7a" stroke-width="2"/>
+<path d="M145,95 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16" fill="none" stroke="#1baf7a" stroke-width="2"/>
+<path d="M210,95 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16" fill="none" stroke="#1baf7a" stroke-width="2"/>
+<polyline points="80.0,95.0 80.0,80.0 210.0,80.0 210.0,95.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<circle cx="145.0" cy="80.0" r="3.5" fill="#1c1f26"/>
+<polyline points="145.0,80.0 145.0,95.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<polyline points="80.0,159.0 80.0,200.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<circle cx="80" cy="200" r="4.5" fill="#fff" stroke="#1c1f26" stroke-width="1.5"/>
+<text x="90.0" y="205.0" font-size="14" fill="#1baf7a" text-anchor="start" font-weight="bold" font-style="normal">u</text>
+<polyline points="145.0,159.0 145.0,200.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<circle cx="145" cy="200" r="4.5" fill="#fff" stroke="#1c1f26" stroke-width="1.5"/>
+<text x="155.0" y="205.0" font-size="14" fill="#1baf7a" text-anchor="start" font-weight="bold" font-style="normal">v</text>
+<polyline points="210.0,159.0 210.0,200.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<circle cx="210" cy="200" r="4.5" fill="#fff" stroke="#1c1f26" stroke-width="1.5"/>
+<text x="220.0" y="205.0" font-size="14" fill="#1baf7a" text-anchor="start" font-weight="bold" font-style="normal">w</text>
+<polyline points="40.0,98.0 40.0,154.0" fill="none" stroke="#1c1f26" stroke-width="1.6" marker-end="url(#mK)"/>
+<text x="30.0" y="104.0" font-size="13" fill="#1c1f26" text-anchor="end" font-weight="bold" font-style="normal">Z</text>
+<text x="30.0" y="156.0" font-size="13" fill="#1c1f26" text-anchor="end" font-weight="bold" font-style="normal">K</text>
+<text x="276.0" y="130.0" font-size="14" fill="#1baf7a" text-anchor="start" font-weight="bold" font-style="normal">NN</text>
+<rect x="58" y="185" width="212" height="80" fill="none" stroke="#555" stroke-width="1.2" stroke-dasharray="7 5"/>
+<circle cx="80" cy="250" r="4.5" fill="#fff" stroke="#1c1f26" stroke-width="1.5"/>
+<text x="90.0" y="255.0" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="bold" font-style="normal">U</text>
+<polyline points="80.0,254.0 80.0,295.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<path d="M80,295 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16" fill="none" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="145" cy="250" r="4.5" fill="#fff" stroke="#1c1f26" stroke-width="1.5"/>
+<text x="155.0" y="255.0" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="bold" font-style="normal">V</text>
+<polyline points="145.0,254.0 145.0,295.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<path d="M145,295 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16" fill="none" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="210" cy="250" r="4.5" fill="#fff" stroke="#1c1f26" stroke-width="1.5"/>
+<text x="220.0" y="255.0" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="bold" font-style="normal">W</text>
+<polyline points="210.0,254.0 210.0,295.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<path d="M210,295 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16" fill="none" stroke="#2a78d6" stroke-width="2"/>
+<polyline points="80.0,280.0 112.0,280.0 112.0,376.0 145.0,376.0 145.0,359.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<circle cx="80.0" cy="280.0" r="3.5" fill="#1c1f26"/>
+<polyline points="145.0,280.0 177.0,280.0 177.0,376.0 210.0,376.0 210.0,359.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<circle cx="145.0" cy="280.0" r="3.5" fill="#1c1f26"/>
+<polyline points="210.0,280.0 242.0,280.0 242.0,396.0 80.0,396.0 80.0,359.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<circle cx="210.0" cy="280.0" r="3.5" fill="#1c1f26"/>
+<polyline points="40.0,356.0 40.0,300.0" fill="none" stroke="#1c1f26" stroke-width="1.6" marker-end="url(#mK)"/>
+<text x="30.0" y="360.0" font-size="13" fill="#1c1f26" text-anchor="end" font-weight="bold" font-style="normal">Z</text>
+<text x="30.0" y="306.0" font-size="13" fill="#1c1f26" text-anchor="end" font-weight="bold" font-style="normal">K</text>
+<text x="276.0" y="332.0" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="bold" font-style="normal">VN</text>
+</g>
+<polyline points="317.4,690.0 378.0,585.0" fill="none" stroke="#2a78d6" stroke-width="2.4" marker-end="url(#mB)"/>
+<polyline points="378.0,585.0 438.6,690.0" fill="none" stroke="#2a78d6" stroke-width="2.4" marker-end="url(#mB)"/>
+<polyline points="438.6,690.0 317.4,690.0" fill="none" stroke="#2a78d6" stroke-width="2.4" marker-end="url(#mB)"/>
+<polyline points="378.0,655.0 378.0,585.0" fill="none" stroke="#2a78d6" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="326.9" y="630.5" font-size="15" fill="#2a78d6" text-anchor="middle" font-weight="bold" font-style="normal">U</text>
+<text x="429.1" y="630.5" font-size="15" fill="#2a78d6" text-anchor="middle" font-weight="bold" font-style="normal">V</text>
+<text x="378.0" y="719.0" font-size="15" fill="#2a78d6" text-anchor="middle" font-weight="bold" font-style="normal">W</text>
+<polyline points="378.0,655.0 400.0,616.9" fill="none" stroke="#1baf7a" stroke-width="2.4" marker-end="url(#mG)"/>
+<text x="383.6" y="620.4" font-size="14" fill="#1baf7a" text-anchor="middle" font-weight="bold" font-style="normal">u</text>
+<polyline points="378.0,655.0 400.0,693.1" fill="none" stroke="#1baf7a" stroke-width="2.4" marker-end="url(#mG)"/>
+<text x="409.5" y="684.6" font-size="14" fill="#1baf7a" text-anchor="middle" font-weight="bold" font-style="normal">v</text>
+<polyline points="378.0,655.0 334.0,655.0" fill="none" stroke="#1baf7a" stroke-width="2.4" marker-end="url(#mG)"/>
+<text x="340.9" y="675.0" font-size="14" fill="#1baf7a" text-anchor="middle" font-weight="bold" font-style="normal">w</text>
+<circle cx="378" cy="655" r="3.5" fill="#fff" stroke="#1c1f26" stroke-width="1.5"/>
+<path d="M378.0,589.0 A66,66 0 0 1 411.0,597.8" fill="none" stroke="#1c1f26" stroke-width="1.4" marker-end="url(#mK)"/>
+<text x="378.0" y="762.0" font-size="15" fill="#1c1f26" text-anchor="middle" font-weight="bold" font-style="normal">30° = 1 h</text>
+<rect x="490" y="450" width="460" height="420" rx="10" fill="none" stroke="#e1e0d9" stroke-width="1.2"/>
+<text x="510.0" y="482.0" font-size="22" fill="#1c1f26" text-anchor="start" font-weight="bold" font-style="normal">Dy11</text>
+<g transform="translate(0,440)">
+<path d="M560,95 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16" fill="none" stroke="#1baf7a" stroke-width="2"/>
+<path d="M625,95 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16" fill="none" stroke="#1baf7a" stroke-width="2"/>
+<path d="M690,95 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16" fill="none" stroke="#1baf7a" stroke-width="2"/>
+<polyline points="560.0,95.0 560.0,80.0 690.0,80.0 690.0,95.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<circle cx="625.0" cy="80.0" r="3.5" fill="#1c1f26"/>
+<polyline points="625.0,80.0 625.0,95.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<polyline points="560.0,159.0 560.0,200.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<circle cx="560" cy="200" r="4.5" fill="#fff" stroke="#1c1f26" stroke-width="1.5"/>
+<text x="570.0" y="205.0" font-size="14" fill="#1baf7a" text-anchor="start" font-weight="bold" font-style="normal">u</text>
+<polyline points="625.0,159.0 625.0,200.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<circle cx="625" cy="200" r="4.5" fill="#fff" stroke="#1c1f26" stroke-width="1.5"/>
+<text x="635.0" y="205.0" font-size="14" fill="#1baf7a" text-anchor="start" font-weight="bold" font-style="normal">v</text>
+<polyline points="690.0,159.0 690.0,200.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<circle cx="690" cy="200" r="4.5" fill="#fff" stroke="#1c1f26" stroke-width="1.5"/>
+<text x="700.0" y="205.0" font-size="14" fill="#1baf7a" text-anchor="start" font-weight="bold" font-style="normal">w</text>
+<polyline points="520.0,98.0 520.0,154.0" fill="none" stroke="#1c1f26" stroke-width="1.6" marker-end="url(#mK)"/>
+<text x="510.0" y="104.0" font-size="13" fill="#1c1f26" text-anchor="end" font-weight="bold" font-style="normal">Z</text>
+<text x="510.0" y="156.0" font-size="13" fill="#1c1f26" text-anchor="end" font-weight="bold" font-style="normal">K</text>
+<text x="756.0" y="130.0" font-size="14" fill="#1baf7a" text-anchor="start" font-weight="bold" font-style="normal">NN</text>
+<rect x="538" y="185" width="212" height="80" fill="none" stroke="#555" stroke-width="1.2" stroke-dasharray="7 5"/>
+<circle cx="560" cy="250" r="4.5" fill="#fff" stroke="#1c1f26" stroke-width="1.5"/>
+<text x="570.0" y="255.0" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="bold" font-style="normal">U</text>
+<polyline points="560.0,254.0 560.0,295.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<path d="M560,295 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16" fill="none" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="625" cy="250" r="4.5" fill="#fff" stroke="#1c1f26" stroke-width="1.5"/>
+<text x="635.0" y="255.0" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="bold" font-style="normal">V</text>
+<polyline points="625.0,254.0 625.0,295.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<path d="M625,295 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16" fill="none" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="690" cy="250" r="4.5" fill="#fff" stroke="#1c1f26" stroke-width="1.5"/>
+<text x="700.0" y="255.0" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="bold" font-style="normal">W</text>
+<polyline points="690.0,254.0 690.0,295.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<path d="M690,295 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16" fill="none" stroke="#2a78d6" stroke-width="2"/>
+<polyline points="625.0,280.0 593.0,280.0 593.0,376.0 560.0,376.0 560.0,359.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<circle cx="625.0" cy="280.0" r="3.5" fill="#1c1f26"/>
+<polyline points="690.0,280.0 658.0,280.0 658.0,376.0 625.0,376.0 625.0,359.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<circle cx="690.0" cy="280.0" r="3.5" fill="#1c1f26"/>
+<polyline points="560.0,280.0 528.0,280.0 528.0,396.0 690.0,396.0 690.0,359.0" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<circle cx="560.0" cy="280.0" r="3.5" fill="#1c1f26"/>
+<polyline points="510.0,356.0 510.0,300.0" fill="none" stroke="#1c1f26" stroke-width="1.6" marker-end="url(#mK)"/>
+<text x="500.0" y="360.0" font-size="13" fill="#1c1f26" text-anchor="end" font-weight="bold" font-style="normal">Z</text>
+<text x="500.0" y="306.0" font-size="13" fill="#1c1f26" text-anchor="end" font-weight="bold" font-style="normal">K</text>
+<text x="756.0" y="332.0" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="bold" font-style="normal">VN</text>
+</g>
+<polyline points="918.6,690.0 858.0,585.0" fill="none" stroke="#2a78d6" stroke-width="2.4" marker-end="url(#mB)"/>
+<polyline points="797.4,690.0 918.6,690.0" fill="none" stroke="#2a78d6" stroke-width="2.4" marker-end="url(#mB)"/>
+<polyline points="858.0,585.0 797.4,690.0" fill="none" stroke="#2a78d6" stroke-width="2.4" marker-end="url(#mB)"/>
+<polyline points="858.0,655.0 858.0,585.0" fill="none" stroke="#2a78d6" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="909.1" y="630.5" font-size="15" fill="#2a78d6" text-anchor="middle" font-weight="bold" font-style="normal">U</text>
+<text x="858.0" y="719.0" font-size="15" fill="#2a78d6" text-anchor="middle" font-weight="bold" font-style="normal">V</text>
+<text x="806.9" y="630.5" font-size="15" fill="#2a78d6" text-anchor="middle" font-weight="bold" font-style="normal">W</text>
+<polyline points="858.0,655.0 836.0,616.9" fill="none" stroke="#1baf7a" stroke-width="2.4" marker-end="url(#mG)"/>
+<text x="826.5" y="635.4" font-size="14" fill="#1baf7a" text-anchor="middle" font-weight="bold" font-style="normal">u</text>
+<polyline points="858.0,655.0 902.0,655.0" fill="none" stroke="#1baf7a" stroke-width="2.4" marker-end="url(#mG)"/>
+<text x="895.1" y="645.0" font-size="14" fill="#1baf7a" text-anchor="middle" font-weight="bold" font-style="normal">v</text>
+<polyline points="858.0,655.0 836.0,693.1" fill="none" stroke="#1baf7a" stroke-width="2.4" marker-end="url(#mG)"/>
+<text x="852.4" y="699.6" font-size="14" fill="#1baf7a" text-anchor="middle" font-weight="bold" font-style="normal">w</text>
+<circle cx="858" cy="655" r="3.5" fill="#fff" stroke="#1c1f26" stroke-width="1.5"/>
+<path d="M858.0,628.0 A27,27 0 1 1 844.5,631.6" fill="none" stroke="#1c1f26" stroke-width="1.4" marker-end="url(#mK)"/>
+<text x="858.0" y="762.0" font-size="15" fill="#1c1f26" text-anchor="middle" font-weight="bold" font-style="normal">330° = 11 h</text>
+<polyline points="150.0,903.0 185.0,903.0" fill="none" stroke="#2a78d6" stroke-width="3"/>
+<text x="192.0" y="908.0" font-size="13" fill="#555" text-anchor="start" font-weight="normal" font-style="normal">fázory VN (velká ručička, U vždy na 12)</text>
+<polyline points="540.0,903.0 575.0,903.0" fill="none" stroke="#1baf7a" stroke-width="3"/>
+<text x="582.0" y="908.0" font-size="13" fill="#555" text-anchor="start" font-weight="normal" font-style="normal">fázory NN (malá ručička)</text>
+</svg>
