@@ -64,9 +64,9 @@ V síti nízkého napětí je spousta jednofázových spotřebičů zapojených 
 
 ### Yyn
 
-Zátěží teče proud **I** jen cívkou NN na sloupku U. Na straně VN ale uzel hvězdy není vyvedený, takže proud, který přiteče vodičem U, se musí vrátit vodiči V a W. Cívkou VN na sloupku U proto teče jen **⅔ I′** a cívkami na sloupcích V a W po **⅓ I′**.
+Zátěží teče proud **I** jen cívkou NN na sloupku U. Na straně VN ale uzel hvězdy není vyvedený, takže proud, který přiteče vodičem U, se musí **vrátit vodiči V a W**, tedy přes cívky na sloupcích V a W. Na těchto sloupcích ale cívky NN nevedou žádný proud, který by účinek primárního proudu vyrovnal.
 
-Na žádném sloupku se tak magnetická napětí primáru a sekundáru nevyrovnají. Na každém zůstane nevyrovnaná **⅓ I′**, a to na všech třech sloupcích ve stejném směru. Tento proud působí jako další magnetizační proud a vytvoří tok, který se nemůže uzavřít jádrem (všechny tři sloupky ho tlačí stejným směrem), a proto se uzavírá vzduchem a kostrou transformátoru. Důsledkem je **posun uzlu hvězdy**: napětí zatížené fáze **u** klesne a napětí fází **v** a **w** naopak stoupne. Spotřebiče na nezatížených fázích tak mohou dostat vyšší napětí, než je jmenovité.
+Primární a sekundární proud se tak nevyrovnají ani na zatíženém sloupku, ani na nezatížených. Nevyrovnaný proud působí jako další magnetizační proud a vytvoří v jádře tok navíc, který se uzavírá i mimo jádro, vzduchem a kostrou transformátoru. Důsledkem je **posun uzlu hvězdy**: napětí zatížené fáze **u** klesne a napětí fází **v** a **w** naopak stoupne. Zatížení jedné fáze tak ovlivní i zbylé dvě a spotřebiče na nich mohou dostat vyšší napětí, než je jmenovité.
 
 Proto se u zapojení Yyn smí nulový vodič zatěžovat jen malým proudem, v literatuře se uvádí řádově **jednotky procent** jmenovitého proudu (6 až 10 %).
 
