@@ -49,7 +49,7 @@ S jakýmikoli dotazy mě prosím kontaktujte na mailu [tomas.chovanec@frengp.cz]
 - [Rozběh, řízení otáček a brzdění](/lekce/Asynchronni_motor_rozbeh.md)
 - [Jednofázové asynchronní motory](/lekce/Jednofazove_motory.md)
 
-<!---
+
 
 ## Synchronní stroje
 - [Alternátor](/lekce/Synchronni_stroje_alternator.md)
@@ -60,7 +60,7 @@ S jakýmikoli dotazy mě prosím kontaktujte na mailu [tomas.chovanec@frengp.cz]
 - [Konstrukce, komutátor a dynamo](/lekce/Stejnosmerne_stroje_dynamo.md)
 - [Stejnosměrné motory a univerzální motor](/lekce/Stejnosmerne_motory.md)
 
-
+<!---
 
 # Elektroenergetika
 - [Elektroenergetika a elektrizační soustava](/lekce/Elektrizacni_soustava.md)
