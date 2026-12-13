@@ -28,15 +28,29 @@ Hodinový úhel udává, **o kolik je fázor napětí strany NN zpožděný za o
 
 U zapojení **Yy0** je každá cívka NN navinutá na stejném sloupku jako cívka VN a napětí na ní je ve fázi s fázovým napětím VN. Fáze se nemění, posun je 0°. Pokud prohodíme začátky a konce cívek na jedné straně, napětí se obrátí a k posunu se přičte **180°** a dostaneme zapojení Yy6. 
 
-U zapojení **Dy** je cívka VN na sloupku připojená mezi dva vodiče, tedy na **sdružené napětí** (například mezi A a B). Napětí cívky NN na stejném sloupku je s tímto sdruženým napětím ve fázi. Sdružené napětí je ale vůči fázovému napětí posunuté o **30°**. Proto má výstupní fázové napětí vůči vstupnímu fázovému posun 30°. 
+U zapojení **Dy** je cívka VN na sloupku připojená mezi dva vodiče, tedy na **sdružené napětí** (například mezi U a V). Napětí cívky NN na stejném sloupku je s tímto sdruženým napětím ve fázi. Sdružené napětí je ale vůči fázovému napětí posunuté o **30°**. Proto má výstupní fázové napětí vůči vstupnímu fázovému posun 30°. 
 
-Na tom, jestli trojúhelník uzavřeme jako A–B nebo A–C, závisí, zda posun bude +30°, nebo −30°. Pokud navíc prohodíme začátky a konce cívek na jedné straně, napětí se obrátí a k posunu se přičte 180°. Proto existuje Dyn1 i Dyn7, Dyn11 i Dyn5.
+Na tom, jestli trojúhelník uzavřeme jako U–V nebo U–W, závisí, zda posun bude +30°, nebo −30°. Pokud navíc prohodíme začátky a konce cívek na jedné straně, napětí se obrátí a k posunu se přičte 180°. Proto existuje Dyn1 i Dyn7, Dyn11 i Dyn5.
 
 $$
 \large \text{fázový posun} = \text{hodinový úhel} \times 30°
 $$
 
 <img width="800" alt="Zapojení vinutí a fázorové diagramy transformátorů Yy0, Yy6, Dy1 a Dy11" src="../files/trafo_hodinovy_uhel.svg" />
+
+### Proč je sdružené napětí posunuté o 30° proti fázovému
+
+Sdružené napětí je **rozdíl dvou fázových napětí**, například U<sub>UV</sub> = U<sub>U</sub> − U<sub>V</sub>. Odečíst fázor U<sub>V</sub> znamená přičíst fázor −U<sub>V</sub>, tedy U<sub>V</sub> otočený o 180°.
+
+Fázory U<sub>U</sub> a −U<sub>V</sub> mají stejnou velikost a svírají úhel **60°** (120° − 180° = −60°). Jejich součet je úhlopříčka kosočtverce, a proto leží **přesně v polovině** mezi nimi, tedy **30°** od fázoru U<sub>U</sub>.
+
+Stejný vektor posunutý na konce fázorů tvoří stranu trojúhelníku mezi vrcholy V a U. Konce fázorů U<sub>U</sub> a U<sub>V</sub> spolu se společným počátkem tvoří rovnoramenný trojúhelník s úhlem 120° u vrcholu, takže úhly u základny jsou (180° − 120°) / 2 = 30°. Ze stejného trojúhelníku plyne i velikost sdruženého napětí:
+
+$$
+U_s = 2 \cdot U_f \cdot \cos 30° = \sqrt{3} \cdot U_f
+$$
+
+<img width="640" alt="Sdružené napětí U_UV jako součet U_U a −U_V, posunuté o 30° proti fázovému napětí U_U" src="../files/sdruzene_napeti_30.svg" />
 
 ## Nesymetrické zatížení: proč distribuční trafa zapojujeme Dyn, a ne Yyn
 

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif">
+<rect width="640" height="400" fill="#ffffff"/>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a78d6"/></marker>
+<marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#D85A30"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#878787"/></marker>
+</defs>
+<polygon points="220,110 350,335 90,335" fill="none" stroke="#B3B3B3" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="220" y1="110" x2="90" y2="35" stroke="#B3B3B3" stroke-width="1.2" stroke-dasharray="4 4"/>
+<line x1="90" y1="185" x2="90" y2="35" stroke="#B3B3B3" stroke-width="1.2" stroke-dasharray="4 4"/>
+<line x1="220" y1="260" x2="220" y2="113" stroke="#2a78d6" stroke-width="3.5" marker-end="url(#ab)"/>
+<line x1="220" y1="260" x2="347.4" y2="333.5" stroke="#2a78d6" stroke-width="3.5" marker-end="url(#ab)"/>
+<line x1="220" y1="260" x2="92.6" y2="333.5" stroke="#2a78d6" stroke-width="3.5" marker-end="url(#ab)"/>
+<line x1="220" y1="260" x2="92.6" y2="186.5" stroke="#878787" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#ag)"/>
+<line x1="220" y1="260" x2="91.5" y2="37.6" stroke="#D85A30" stroke-width="3.5" marker-end="url(#ac)"/>
+<line x1="350" y1="335" x2="221.5" y2="112.6" stroke="#D85A30" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ac)"/>
+<path d="M220,190 A70,70 0 0 0 185,199.4" fill="none" stroke="#1c1f26" stroke-width="1.6"/>
+<text x="196" y="180" font-size="16" fill="#1c1f26" text-anchor="middle" font-weight="bold">30°</text>
+<circle cx="220" cy="260" r="4" fill="#ffffff" stroke="#1c1f26" stroke-width="1.6"/>
+<text x="230" y="105" font-size="16" fill="#2a78d6" font-weight="bold">U<tspan dy="4" font-size="12">U</tspan></text>
+<text x="356" y="356" font-size="16" fill="#2a78d6" font-weight="bold">U<tspan dy="4" font-size="12">V</tspan></text>
+<text x="60" y="356" font-size="16" fill="#2a78d6" font-weight="bold">U<tspan dy="4" font-size="12">W</tspan></text>
+<text x="80" y="200" font-size="15" fill="#5E5E5E" text-anchor="end" font-weight="bold">−U<tspan dy="4" font-size="11">V</tspan></text>
+<text x="78" y="28" font-size="16" fill="#D85A30" text-anchor="middle" font-weight="bold">U<tspan dy="4" font-size="12">UV</tspan></text>
+<text x="295" y="215" font-size="14" fill="#D85A30" font-weight="bold">U<tspan dy="4" font-size="11">UV</tspan></text>
+<text x="295" y="236" font-size="12" fill="#5E5E5E">strana trojúhelníku</text>
+<g font-size="14" fill="#1c1f26">
+<text x="420" y="80" font-weight="bold">Sdružené napětí</text>
+<text x="420" y="104">U<tspan dy="4" font-size="10">UV</tspan><tspan dy="-4" dx="5">= U</tspan><tspan dy="4" font-size="10">U</tspan><tspan dy="-4" dx="5">− U</tspan><tspan dy="4" font-size="10">V</tspan></text>
+<text x="420" y="126">&#160;&#160;&#160;= U<tspan dy="4" font-size="10">U</tspan><tspan dy="-4" dx="5">+ (−U</tspan><tspan dy="4" font-size="10">V</tspan><tspan dy="-4">)</tspan></text>
+<text x="420" y="166" font-weight="bold">U<tspan dy="4" font-size="10">U</tspan><tspan dy="-4" dx="5">a −U</tspan><tspan dy="4" font-size="10">V</tspan><tspan dy="-4" dx="5">svírají 60°</tspan></text>
+<text x="420" y="188">součet leží v polovině</text>
+<text x="420" y="210">→ posun <tspan font-weight="bold">30°</tspan> od U<tspan dy="4" font-size="10">U</tspan></text>
+<text x="420" y="250" font-weight="bold">Velikost</text>
+<text x="420" y="274">U<tspan dy="4" font-size="10">s</tspan><tspan dy="-4" dx="5">= 2 · U</tspan><tspan dy="4" font-size="10">f</tspan><tspan dy="-4" dx="5">· cos 30°</tspan></text>
+<text x="420" y="296">&#160;&#160;&#160;= √3 · U<tspan dy="4" font-size="10">f</tspan></text>
+<text x="420" y="318" fill="#5E5E5E">(230 V · √3 ≈ 400 V)</text>
+</g>
+</svg>
