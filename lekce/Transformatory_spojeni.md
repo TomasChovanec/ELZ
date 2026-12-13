@@ -48,19 +48,15 @@ V síti nízkého napětí je spousta jednofázových spotřebičů zapojených 
 
 ### Yyn
 
-Zátěží teče proud **I<sub>2</sub>** jen cívkou NN na sloupku U. Na straně VN ale uzel hvězdy není vyvedený, takže proud **I<sub>1</sub>**, který přiteče vodičem U, se musí **vrátit vodiči V a W**, tedy přes cívky na sloupcích V a W. Na těchto sloupcích ale cívky NN nevedou žádný proud, který by účinek primárního proudu vyrovnal.
+Zátěží teče proud **I<sub>2</sub>** jen cívkou NN na sloupku U. Na straně VN ale uzel hvězdy není vyvedený, takže proud **I<sub>1</sub>**, který přiteče vodičem U, se musí **vrátit vodiči V a W**, tedy přes cívky na sloupcích V a W. Na těchto sloupcích ale cívky NN nevedou žádný proud, který by účinek primárního proudu vyrovnal. Důsledkem je, že napětí zatížené fáze **u** klesne a napětí fází **v** a **w** naopak stoupne. Zatížení jedné fáze tak ovlivní i zbylé dvě a spotřebiče na nich mohou dostat vyšší napětí, než je jmenovité.
 
-Primární a sekundární proud se tak nevyrovnají ani na zatíženém sloupku, ani na nezatížených. Nevyrovnaný proud působí jako další magnetizační proud a vytvoří v jádře tok navíc, který se uzavírá i mimo jádro, vzduchem a kostrou transformátoru. Důsledkem je **posun uzlu hvězdy**: napětí zatížené fáze **u** klesne a napětí fází **v** a **w** naopak stoupne. Zatížení jedné fáze tak ovlivní i zbylé dvě a spotřebiče na nich mohou dostat vyšší napětí, než je jmenovité.
-
-Proto se u zapojení Yyn smí nulový vodič zatěžovat jen malým proudem, v literatuře se uvádí řádově **jednotky procent** jmenovitého proudu (6 až 10 %).
+Proto se u zapojení Yyn smí nulový vodič zatěžovat jen malým proudem, řádově **jednotky procent** jmenovitého proudu (6 až 10 %).
 
 ### Dyn
 
 Cívka VN na sloupku U je připojená mezi vodiče U a V. Proud **I<sub>1</sub>** teče jen touto cívkou a do sítě VN se vrací vodičem V. Na sloupku U se magnetická napětí primáru a sekundáru **vyrovnají** a na sloupcích V a W neteče proud v žádném vinutí.
 
-Žádný tok navíc nevzniká, uzel se neposouvá. Klesne jen napětí zatížené fáze **u**, a to o obvyklý úbytek na impedanci nakrátko, stejně jako při souměrném zatížení. Nulový vodič lze proto zatěžovat i velkým proudem. Ze strany VN se jednofázová zátěž projeví proudem ve **dvou** vodičích.
-
-To je hlavní důvod, proč jsou distribuční transformátory 22/0,4 kV v ČR zapojené **Dyn1**.
+Klesne jen napětí zatížené fáze **u**, a to o obvyklý úbytek na impedanci nakrátko, stejně jako při souměrném zatížení. Nulový vodič lze proto zatěžovat i velkým proudem. To je hlavní důvod, proč jsou distribuční transformátory 22/0,4 kV v ČR zapojené **Dyn1**.
 
 <img width="600"  alt="image" src="https://github.com/user-attachments/assets/d5ea30da-4a34-4cb5-bc7d-4175d7b90dec" />
 
