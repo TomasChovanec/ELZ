@@ -54,6 +54,41 @@ $$
 
 Na štítcích skutečných transformátorů najdeme například: olejový distribuční transformátor **630 kVA, 22/0,4 kV, Dyn1** (výrobce BEZ) nebo **630 kVA, 10/0,42 kV, Dyn1, ONAN, uₖ = 4 %** (ELIN, vyrobeno v ČR). Naproti tomu v nabídkách ze zahraničí se objevuje **500 kVA, 10/0,4 kV, Dyn5** (France Transfo) nebo **1000 kVA, 20/0,4 kV, Dy11** (Siemens).
 
+## Nesymetrické zatížení: proč distribuční trafa zapojujeme Dyn, a ne Yyn
+
+V síti nízkého napětí je spousta jednofázových spotřebičů zapojených mezi fázi a nulový vodič, takže zatížení fází není nikdy úplně stejné. Jak transformátor takovou nesymetrii snese, záleží na zapojení strany VN. Nejlépe je to vidět na krajním případu: zatížíme jen fázi **u**.
+
+<img width="800" alt="Proudy ve vinutí transformátoru Yyn a Dyn při jednofázové zátěži mezi fází u a nulovým vodičem" src="../files/trafo_nesymetricka_zatez.svg" />
+
+*I<sub>1</sub> je proud v primárním vinutí (VN), I<sub>2</sub> proud v sekundárním vinutí (NN).*
+
+### Yyn
+
+Zátěží teče proud **I<sub>2</sub>** jen cívkou NN na sloupku U. Na straně VN ale uzel hvězdy není vyvedený, takže proud **I<sub>1</sub>**, který přiteče vodičem U, se musí **vrátit vodiči V a W**, tedy přes cívky na sloupcích V a W. Na těchto sloupcích ale cívky NN nevedou žádný proud, který by účinek primárního proudu vyrovnal.
+
+Primární a sekundární proud se tak nevyrovnají ani na zatíženém sloupku, ani na nezatížených. Nevyrovnaný proud působí jako další magnetizační proud a vytvoří v jádře tok navíc, který se uzavírá i mimo jádro, vzduchem a kostrou transformátoru. Důsledkem je **posun uzlu hvězdy**: napětí zatížené fáze **u** klesne a napětí fází **v** a **w** naopak stoupne. Zatížení jedné fáze tak ovlivní i zbylé dvě a spotřebiče na nich mohou dostat vyšší napětí, než je jmenovité.
+
+Proto se u zapojení Yyn smí nulový vodič zatěžovat jen malým proudem, v literatuře se uvádí řádově **jednotky procent** jmenovitého proudu (6 až 10 %).
+
+### Dyn
+
+Cívka VN na sloupku U je připojená mezi vodiče U a V. Proud **I<sub>1</sub>** teče jen touto cívkou a do sítě VN se vrací vodičem V. Na sloupku U se magnetická napětí primáru a sekundáru **vyrovnají** a na sloupcích V a W neteče proud v žádném vinutí.
+
+Žádný tok navíc nevzniká, uzel se neposouvá. Klesne jen napětí zatížené fáze **u**, a to o obvyklý úbytek na impedanci nakrátko, stejně jako při souměrném zatížení. Nulový vodič lze proto zatěžovat i velkým proudem. Ze strany VN se jednofázová zátěž projeví proudem ve **dvou** vodičích.
+
+To je hlavní důvod, proč jsou distribuční transformátory 22/0,4 kV v ČR zapojené **Dyn1**.
+
+### Srovnání
+
+| | **Yyn** | **Dyn** |
+|---|---|---|
+| napětí na cívce VN | fázové (√3× menší) | sdružené |
+| nároky na izolaci VN | menší | větší |
+| cena | levnější | dražší |
+| nesymetrická zátěž | snáší špatně, posun uzlu | snáší dobře |
+| hodinový úhel | 0 nebo 6 | 1, 5, 7 nebo 11 |
+| typické použití | menší transformátory s malou nesymetrií | distribuční transformátory VN/NN |
+
 ## Paralelní chod transformátorů
 
 Když výkon jednoho transformátoru nestačí nebo když chceme zajistit, aby při poruše či údržbě jednoho z nich dodávka pokračovala, spojujeme transformátory **paralelně**: jejich primární svorky jsou připojené na společné přípojnice VN a sekundární na společné přípojnice NN.
@@ -74,6 +109,8 @@ Když výkon jednoho transformátoru nestačí nebo když chceme zajistit, aby p
 1. Proč vzniká u zapojení Dy fázový posun 30°?
 1. Co je hodinový úhel a jak ho znázorníme pomocí hodin?
 1. Jaký fázový posun má transformátor Yd11? A Dyn5?
+1. Proč při jednofázovém zatížení transformátoru Yyn stoupne napětí nezatížených fází?
+1. Proč transformátor Dyn snáší nesymetrickou zátěž lépe než Yyn? Kterými vodiči VN teče proud při zatížení jedné fáze NN?
 1. Vyjmenujte podmínky paralelního chodu transformátorů.
 
 ### [Zpět na obsah](../README.md)
