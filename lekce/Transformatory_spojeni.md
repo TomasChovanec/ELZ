@@ -41,8 +41,6 @@ $$
 \large \text{fázový posun} = \text{hodinový úhel} \times 30°
 $$
 
-<img width="800" alt="Hodinový úhel pro zapojení Yyn0, Dyn1, Dyn5 a Yd11" src="../files/trafo_hodinovy_uhel.svg" />
-
 ### Nejčastější zapojení transformátorů
 
 | Zapojení | Posun | Kde se používá a proč |
